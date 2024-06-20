@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "充值熊币",
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "wen-tag": "/components/tag-select/tag-select"
+  }
+}

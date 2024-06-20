@@ -1,0 +1,1 @@
+<view class="CustomBackTop"><u-back-top vue-id="1a07b4d4-1" scroll-top="{{scrollTop}}" duration="{{500}}" customStyle="{{backTopStyle}}" iconStyle="{{backTopIconStyle}}" bind:__l="__l"></u-back-top></view>
