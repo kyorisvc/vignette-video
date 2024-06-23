@@ -1,13 +1,11 @@
 <template>
 	<view class="detail">
 		<view class="de_title">
-			awdawdawdwa
+			
+			《{{protocolName}}》
 		</view>
 		<view class="de_content">
-			21111111111111111111111111111111111111111111111111111111111111111111111111113
-		</view>
-		<view class="de_time">
-			2020-09-09
+			<u-parse :content="content"></u-parse>
 		</view>
 	</view>
 </template>
@@ -16,8 +14,30 @@
 	export default {
 		data() {
 			return {
-
+				content: '',
+				protocolName:'',
+				id: null,
 			};
+		},
+		onLoad(options) {
+			this.id = options.id
+			this.handleToAllocatProtocolById()
+		},
+		methods: {
+			//获取详情
+			handleToAllocatProtocolById() {
+				this.$request('wchatapi.allocatProtocolById', {
+					id: this.id
+				}).then(res => {
+					if (res.code == 200) {
+						this.content = res.result.protocolDescribe
+						this.protocolName = res.result.protocolName
+						
+					}
+				}).catch(res => {
+					console.log(res);
+				})
+			},
 		}
 	}
 </script>

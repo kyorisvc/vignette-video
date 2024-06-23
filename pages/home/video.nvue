@@ -42,7 +42,7 @@
 						<view class="content">
 							<u-icon name="play-right-fill" color="#fff" size="18"></u-icon>
 							<text class="text1">{{ item.name }}（共{{ item.video.episodes }}集）</text>
-							<text class="text2" @click="getApp.jumpView('/pages/video/play?id=' + item.video.id)">查看更多剧集</text>
+							<!-- <text class="text2" @click="getApp.jumpView('/pages/video/play?id=' + item.video.id)">查看更多剧集</text> -->
 						</view>
 					</view>
 					<view class="progress" v-if="duration > 0 && videoIndex == index">

@@ -1,22 +1,22 @@
 <template>
 	<view>
 		<view class="act_money">
-			<view class="money" :style="{width:width}" @click="handleToActive(index,item)" v-for="(item,index) in list"
-				:key="index" :class="{ 'active': activeIndex === index }">
+			<view class="money" :style="{width:width}" @click="handleToActive(index,item)"
+				v-for="(item,index) in maxList.list" :key="index" :class="{ 'active': activeIndex === index }">
 				<u-cell :border="false">
 					<view slot="title">
 						<view class="core">
 							<view class="top">
 								<view class="left">
-									{{item.money}}
+									{{item.packageMoney}}元
 								</view>
 								<view class="right">
-									<u--text :text="item.mon" :size="13" :decoration="linethrough"
+									<u--text :text="item.actualReceipt+'熊币'" :size="13" :decoration="linethrough"
 										color="#c6c6c6"></u--text>
 								</view>
 							</view>
 							<view class="bottom">
-								{{item.title}}
+								额外赠送{{item.giftCoins}}熊币
 							</view>
 						</view>
 					</view>
@@ -44,20 +44,123 @@
 
 <script>
 	export default {
-		props: ['list', 'width', 'linethrough'],
+		props: ['memberlist', 'goldlist', 'width', 'linethrough', 'activeIndex', 'activeIndexPay'],
 		data() {
 			return {
-				activeIndex: 0,
-				activeIndexPay: 0
+				maxList:[],
+				type: "",
+				// activeIndex:0,
+				
 			};
 		},
+		computed: {
+			memberList() {
+				return this.memberlist ? this.memberlist.map(item => ({
+					id: item.id,
+					money: item.packageMoney,
+					num: item.packagePrice,
+					title: item.packageDescribe
+				})) : []
+			},
+			goldList() {
+				return this.goldlist ? this.goldlist.map(item => ({
+					id: item.id,
+					money: item.packageMoney,
+					num: item.gold,
+					title: item.packageDescribe
+				})) : []
+			},
+			selectList() {
+				// if (this.memberList.length > 0) {
+				// 	return this.memberList
+				// }
+				// var data = {
+				// 	sysOrgCode:uni.getStorageSync('sysOrgCode'),
+				// 	// tenantId:uni.getStorageSync('tenantId'),
+				// 	tenantId:'1002',
+				// 	id:uni.getStorageSync('id')
+				// }
+				// this.$request('player.rechargePackageList',data).then(res => {
+				// 	console.log(res,"res:1212121212")
+				// 	this.maxList = res.result
+				// })
+				// return this.maxList
+			}
+		},
+		created() {
+			this.selectList1()
+		},
 		methods: {
+			// 充值套餐列表
+			selectList1() {
+				// if (this.memberList.length > 0) {
+				// 	return this.memberList
+				// }
+				var data = {
+					sysOrgCode:uni.getStorageSync('sysOrgCode'),
+					// tenantId:uni.getStorageSync('tenantId'),
+					tenantId:'1002',
+					id:uni.getStorageSync('id')
+				}
+				this.$request('player.rechargePackageList',data).then(res => {
+					this.maxList = res.result
+					console.log(this.maxList,"res:1212121212")
+				})
+			},
+			// 购买虚拟币
 			handleToActive(index, item) {
-				this.activeIndex = index;
-				this.$emit('active', index, item)
+				console.log("index：",index)
+				console.log("item：",item)
+				
+				// this.activeIndex = index;
+				// this.$emit('active', index, item)
+				
+				// let that = this;
+				// uni.showLoading({
+				// 	mask: true,
+				// 	title: "处理中"
+				// })
+				// this.type = "weixin"
+				// this.$request('player.rechargePackage',{
+				// 	memberId:,
+				// 	rechargeId:,
+				// 	sysOrgCode:,
+				// 	tenantId:,
+				// }).then(res => {
+				// 	// this.maxList = res.result
+				// 	console.log(this.maxList,"res:1212121212")
+				// 	uni.requestPayment({
+				// 		provider: 'wxpay',
+				// 		timeStamp: res.data.timeStamp,
+				// 		nonceStr: res.data.nonceStr,
+				// 		package: res.data.package,
+				// 		signType: res.data.signType,
+				// 		paySign: res.data.paySign,
+				// 		success: function(payRes) {
+				// 			uni.showToast({
+				// 				icon: 'none',
+				// 				title: '支付成功'
+				// 			})
+				// 			that.getUserInfo();
+				// 			// uni.navigateTo({
+				// 			// 	url: '/pages/user/vip/vip'
+				// 			// })
+				// 		},
+				// 		fail: function(err) {
+				// 			uni.showToast({
+				// 				icon: 'none',
+				// 				title: '支付取消'
+				// 			})
+				// 			uni.navigateTo({
+				// 				url: '/pages/user/vip/vip'
+				// 			})
+				// 		}
+				// 	})
+				// })
+				
 			},
 			handleToactivePay(index, item) {
-				this.activeIndexPay = index;
+				// this.activeIndexPay = index;
 				// this.$emit('activepay', index, item)
 			}
 		}

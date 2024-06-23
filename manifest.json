@@ -1,6 +1,6 @@
 {
-    "name" : "盼盼短剧-基础版",
-    "appid" : "__UNI__1A38959",
+    "name" : "盼盼短剧",
+    "appid" : "__UNI__CC9E1E2",
     "description" : "",
     "versionName" : "1.0.0",
     "versionCode" : 100,
@@ -97,9 +97,20 @@
             "minified" : true
         },
         "usingComponents" : true,
-        "lazyCodeLoading" : "requiredComponents",
+        // "lazyCodeLoading": "requiredComponents",
         "optimization" : {
             "subPackages" : true
+        },
+        "plugins" : {
+            "playlet-plugin" : {
+                "version" : "latest",
+                "provider" : "wx94a6522b1d640c3b",
+                "genericsImplementation" : {
+                    "playlet" : {
+                        "charge-dialog" : "/components/charge-dialog/charge-dialog"
+                    }
+                }
+            }
         }
     },
     "mp-alipay" : {

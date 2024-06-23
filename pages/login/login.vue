@@ -298,45 +298,45 @@
 				})
 			},
 			// 4.微信小程序授权
-			wxmpAuth() {
-				// #ifdef MP-WEIXIN
-				const loginRequest = () => {
-					uni.login({
-						provider: 'weixin',
-						success: success => {
-							if(success.errMsg === 'login:ok') {
-								this.$request('login.wxmpLogin', { code: success.code }).then(res => {
-									if(res.code === 1) {
-										if(res.data.token) {
-											this.$u.toast("登录成功")
-											this.getUserInfo(res.data.token)
-											this.redirectPath()
-										}
-										if(res.data.user_oauth_id) {
-											this.login.auth = res.data.user_oauth_id
-											if(this.config.system.mobile_switch == 1) {
-												this.login.bind = true
-											} else {
-												this.bindAuthMobile(false)
-											}
-										}
-									}
-								})
-							}
-						}
-					})
-				}
+			// wxmpAuth() {
+			// 	// #ifdef MP-WEIXIN
+			// 	const loginRequest = () => {
+			// 		uni.login({
+			// 			provider: 'weixin',
+			// 			success: success => {
+			// 				if(success.errMsg === 'login:ok') {
+			// 					this.$request('login.wxmpLogin', { code: success.code }).then(res => {
+			// 						if(res.code === 1) {
+			// 							if(res.data.token) {
+			// 								this.$u.toast("登录成功")
+			// 								this.getUserInfo(res.data.token)
+			// 								this.redirectPath()
+			// 							}
+			// 							if(res.data.user_oauth_id) {
+			// 								this.login.auth = res.data.user_oauth_id
+			// 								if(this.config.system.mobile_switch == 1) {
+			// 									this.login.bind = true
+			// 								} else {
+			// 									this.bindAuthMobile(false)
+			// 								}
+			// 							}
+			// 						}
+			// 					})
+			// 				}
+			// 			}
+			// 		})
+			// 	}
 				
-				if(process.env.NODE_ENV === 'development') {
-					console.log("开发环境");
-					// this.getUserInfo("d436e115-c444-491c-afa6-dc36b0ff9421")
-					// this.redirectPath()
-					loginRequest()
-				} else {
-					loginRequest()
-				}
-				// #endif
-			},
+			// 	if(process.env.NODE_ENV === 'development') {
+			// 		console.log("开发环境");
+			// 		// this.getUserInfo("d436e115-c444-491c-afa6-dc36b0ff9421")
+			// 		// this.redirectPath()
+			// 		loginRequest()
+			// 	} else {
+			// 		loginRequest()
+			// 	}
+			// 	// #endif
+			// },
 			// 5.微信公众号授权
 			async wxoaAuth() {
 				// #ifdef H5

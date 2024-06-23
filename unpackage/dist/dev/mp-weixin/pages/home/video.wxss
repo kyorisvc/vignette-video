@@ -113,9 +113,9 @@
 }
 .page_content .main_content .swiper .swiper_item .sidebar.data-v-1d11f1f8 {
   position: absolute;
-  right: 30rpx;
-  bottom: 260rpx;
-  z-index: 1;
+  right: 32rpx;
+  bottom: 120rpx;
+  z-index: 2;
 }
 .page_content .main_content .swiper .swiper_item .sidebar .item.data-v-1d11f1f8 {
   margin-bottom: 40rpx;
@@ -147,24 +147,47 @@
   display: none;
 }
 .page_content .main_content .swiper .swiper_item .infobox.data-v-1d11f1f8 {
-  width: 76%;
+  width: 100%;
   position: absolute;
-  bottom: 60rpx;
-  left: 30rpx;
+  bottom: 0;
+  align-items: center;
   z-index: 1;
   font-size: 32rpx;
 }
 .page_content .main_content .swiper .swiper_item .infobox .title.data-v-1d11f1f8 {
   font-weight: 700;
-  margin-bottom: 20rpx;
+  font-size: 32rpx;
+  color: #fff;
+  padding: 0 32rpx;
+}
+.page_content .main_content .swiper .swiper_item .infobox .content.data-v-1d11f1f8 {
+  padding: 20rpx 32rpx;
+  background-color: rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  /* 盒子两端对齐 */
+}
+.page_content .main_content .swiper .swiper_item .infobox .content .content-left.data-v-1d11f1f8 {
+  display: flex;
+  align-items: center;
+}
+.page_content .main_content .swiper .swiper_item .infobox .content .content-left .moinuns.data-v-1d11f1f8 {
+  width: 46rpx;
+  height: 46rpx;
+}
+.page_content .main_content .swiper .swiper_item .infobox .content .content-left .text1.data-v-1d11f1f8 {
+  margin-left: 16rpx;
 }
 .page_content .main_content .swiper .swiper_item .infobox .textarea.data-v-1d11f1f8 {
-  margin-bottom: 20rpx;
   display: flex;
   flex-direction: row;
   overflow: hidden;
-  font-size: 30rpx;
+  font-size: 28rpx;
   min-height: 80rpx;
+  width: 80%;
+  padding: 20rpx 32rpx;
 }
 .page_content .main_content .swiper .swiper_item .infobox .textarea .text.data-v-1d11f1f8 {
   width: 100%;
@@ -198,21 +221,10 @@
   color: #fff;
   line-height: 40rpx;
 }
-.page_content .main_content .swiper .swiper_item .infobox .content.data-v-1d11f1f8 {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-.page_content .main_content .swiper .swiper_item .infobox .content .text1.data-v-1d11f1f8 {
-  margin-left: 16rpx;
-}
-.page_content .main_content .swiper .swiper_item .infobox .content .text2.data-v-1d11f1f8 {
-  text-decoration: underline;
-}
 .page_content .main_content .swiper .swiper_item .progress.data-v-1d11f1f8 {
   width: 100%;
   position: absolute;
-  bottom: 10rpx;
+  bottom: -15rpx;
   left: 0;
   z-index: 1;
 }

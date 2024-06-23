@@ -110,34 +110,149 @@
 /* 垂直间距 */
 /* 透明度 */
 /* 文章场景相关 */
-.rech {
-  width: 90%;
-  margin: auto;
-}
-.rech .rech_bottom {
+.act_prompt {
   margin-top: 25rpx;
+  padding: 20rpx;
 }
-.rech .rech_bottom .bot_title {
-  color: #888888;
+.act_prompt .pro_title {
+  color: #333;
   margin-bottom: 25rpx;
-}
-.rech .rech_bottom .text {
   font-size: 28rpx;
-  color: #888888;
 }
-.rech .rech_bottom .tt {
+.act_prompt .text {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 12rpx;
+  display: flex;
+}
+.act_prompt .tt {
+  color: #FF0066;
+}
+.centert-lsty {
+  width: 100%;
+  padding: 24rpx 0;
+  padding-top: 0;
+  box-sizing: border-box;
+  position: relative;
+}
+.centert-lsty .c-top {
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  text-align: center;
+  background-color: #fdeaf0;
+}
+.centert-lsty .c-top view {
+  font-size: 28rpx;
+  color: #797979;
+}
+.centert-lsty .c-top .color-az {
+  font-weight: bold;
+  color: #FF0066;
+}
+.centert-lsty .c-yminsoer {
+  width: 100%;
+  padding: 0 24rpx;
+  box-sizing: border-box;
+}
+.centert-lsty .c-yminsoer .solonun {
+  margin-top: 24rpx;
+  font-size: 36rpx;
+  color: #FF0066;
   font-weight: bold;
 }
-.rech .rech_but {
-  margin-top: 60rpx;
-  padding-bottom: 25rpx;
+.centert-lsty .c-yminsoer .moinun {
+  margin-top: 24rpx;
+  font-size: 28rpx;
 }
-.rech .rech_but .but {
-  background-color: #FF0066;
-  color: white;
-  height: 60rpx;
+.centert-lsty .c-yminsoer .moinun ._span {
+  color: #FF0066;
+  font-weight: bold;
+  margin: 0 6rpx;
+}
+.centert-lsty .mon-list {
+  width: 100%;
+  padding: 0 24rpx;
+  box-sizing: border-box;
+  margin-top: 24rpx;
+  display: grid;
+  grid-gap: 24rpx 24rpx;
+  grid-template-columns: 1fr 1fr;
+  justify-content: space-between;
+}
+.centert-lsty .mon-list .moinuns-view {
+  padding: 20rpx;
+  border-radius: 18rpx;
+  border: 1rpx solid #f2f5f7;
+}
+.centert-lsty .mon-list .moinuns-view .mv-two {
+  width: 100%;
+  color: #797979;
+  font-size: 26rpx;
+  margin-top: 4rpx;
+}
+.centert-lsty .mon-list .moinuns-view .mv-ones {
+  width: 100%;
   display: flex;
-  justify-content: center;
-  align-items: center;
+}
+.centert-lsty .mon-list .moinuns-view .mv-ones ._span {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-right: 6rpx;
+}
+.centert-lsty .mon-list .moinuns-view .mv-ones .coloir {
+  margin-left: 6rpx;
+  line-height: 50rpx;
+  color: #999;
+  font-size: 24rpx;
+}
+.centert-lsty .mon-list .m-ativoe {
+  background-color: #fdeaf0;
+  border: 1rpx solid #FF0066;
+}
+.centert-lsty .moinunstile {
+  width: 100%;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+  color: #666;
+  margin-top: 14rpx;
+}
+.centert-lsty .moinunsdiv {
+  width: 100%;
+  margin-top: 24rpx;
+  padding: 0 24rpx;
+  box-sizing: border-box;
+}
+.centert-lsty .moinunsdiv .ouinmino {
+  width: 280rpx;
+  height: 100rpx;
+  display: flex;
+  border-radius: 8rpx;
+  border: 1rpx solid #FF0066;
+  padding: 20rpx 50rpx;
+  box-sizing: border-box;
+}
+.centert-lsty .moinunsdiv .ouinmino image {
+  width: 60rpx;
+  height: 60rpx;
+}
+.centert-lsty .moinunsdiv .ouinmino view {
+  font-size: 28rpx;
+  line-height: 54rpx;
+}
+.centert-lsty .moninsun-button {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100rpx;
+  line-height: 100rpx;
+  text-align: center;
+  color: #FF0066;
+  font-size: 30rpx;
+  background-color: #fdeaf0;
 }
 

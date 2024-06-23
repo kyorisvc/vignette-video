@@ -1,6 +1,7 @@
 {
   "pages": [
     "pages/home/index",
+    "pages/index/playes",
     "pages/home/video",
     "pages/home/watch",
     "pages/home/user",
@@ -62,32 +63,38 @@
       {
         "pagePath": "pages/home/index",
         "text": "剧场",
-        "iconPath": "",
-        "selectedIconPath": ""
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": true
       },
       {
         "pagePath": "pages/home/video",
         "text": "精选",
-        "iconPath": "",
-        "selectedIconPath": ""
+        "navigationStyle": "custom"
       },
       {
         "pagePath": "pages/home/watch",
         "text": "追剧",
-        "iconPath": "",
-        "selectedIconPath": ""
+        "navigationStyle": "custom"
       },
       {
         "pagePath": "pages/home/user",
         "text": "我的",
-        "iconPath": "",
-        "selectedIconPath": ""
+        "navigationStyle": "custom"
       }
     ]
   },
-  "lazyCodeLoading": "requiredComponents",
+  "plugins": {
+    "playlet-plugin": {
+      "version": "latest",
+      "provider": "wx94a6522b1d640c3b",
+      "genericsImplementation": {
+        "playlet": {
+          "charge-dialog": "/components/charge-dialog/charge-dialog"
+        }
+      }
+    }
+  },
   "usingComponents": {
-    "custom-navbar": "/components/CustomNavbar",
-    "custom-back-top": "/components/CustomBackTop"
+    "charge-dialog": "/components/charge-dialog/charge-dialog"
   }
 }

@@ -1,8 +1,10 @@
-
 import Vue from 'vue'
-import App from './App'
+import App from './App.vue'
 
-import { BASE_URL, SIGN } from './env.js'
+import {
+	BASE_URL,
+	SIGN
+} from './env.js'
 Vue.prototype.$BASE_URL = BASE_URL
 Vue.prototype.$SIGN = SIGN
 
@@ -15,6 +17,10 @@ Vue.use(uView)
 
 import request from '@/common/request/index.js'
 Vue.prototype.$request = request
+// import  sayHello  from '@/utils/postins.js';
+// Vue.prototype.$sayHello = sayHello
+import sayHello from '@/utils/postins.js';
+Vue.use(sayHello) // 使用全局模块
 
 import utils from '@/common/utils/index.js'
 Vue.prototype.$utils = utils
@@ -22,11 +28,14 @@ Vue.prototype.$utils = utils
 import store from '@/common/store/index.js'
 Vue.prototype.$store = store
 
-import CustomNavbar from '@/components/CustomNavbar.vue'
-Vue.component('CustomNavbar', CustomNavbar)
+// import CustomNavbar from '@/components/CustomNavbar.vue'
+// Vue.component('CustomNavbar', CustomNavbar)
 
-import CustomBackTop from '@/components/CustomBackTop.vue'
-Vue.component('CustomBackTop', CustomBackTop)
+// import CustomBackTop from '@/components/CustomBackTop.vue'
+// Vue.component('CustomBackTop', CustomBackTop)
+
+import chargedialog from './components/charge-dialog/charge-dialog.vue'
+Vue.component('charge-dialog', chargedialog)
 
 // #ifdef H5
 // import Vconsole from 'vconsole'
@@ -40,10 +49,14 @@ Vue.mixin({
 	data() {
 		return {
 			shareData: {
-				spm: this.$store.state.user.userInfo?.id ? `${this.$store.state.user?.userInfo?.id}.1.0.3.1` : "",
-				title: this.$store.state.app.config?.share?.title ? this.$store.state.app.config?.share?.title : "",
-				imageUrl: this.$store.state.app.config?.share?.image ? this.$store.state.app.config?.share?.image : "",
-				desc: this.$store.state.app.config?.share?.description ? this.$store.state.app.config?.share?.description : ""
+				spm: this.$store.state.user.userInfo?.id ? `${this.$store.state.user?.userInfo?.id}.1.0.3.1` :
+					"",
+				title: this.$store.state.app.config?.share?.title ? this.$store.state.app.config?.share?.title :
+					"",
+				imageUrl: this.$store.state.app.config?.share?.image ? this.$store.state.app.config?.share
+					?.image : "",
+				desc: this.$store.state.app.config?.share?.description ? this.$store.state.app.config?.share
+					?.description : ""
 			}
 		}
 	},
@@ -83,12 +96,18 @@ Vue.mixin({
 	methods: {
 		// 跳转页面
 		jumpView(url) {
-			uni.navigateTo({ url })
+			uni.navigateTo({
+				url
+			})
 		},
 		// 视频详情
 		openVideoDetail(id, title, image, desc) {
 			// #ifdef H5
-			const obj = { title, image, desc }
+			const obj = {
+				title,
+				image,
+				desc
+			}
 			this.jumpView(`/pages/video/play?id=${id}&d=${JSON.stringify(obj)}`)
 			// #endif
 			// #ifndef H5

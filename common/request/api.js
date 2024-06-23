@@ -1,7 +1,11 @@
-
 const api = {
 	// 公用
 	common: {
+		allocatProgram: {
+			url: '/api/wxApi/allocatProgram',
+			method: 'GET',
+			desc: '小程序信息查询'
+		},
 		init: {
 			url: '/addons/drama/index/init',
 			method: 'GET',
@@ -51,45 +55,45 @@ const api = {
 	// 登录
 	login: {
 		wxmpLogin: {
-			url: '/addons/drama/user/wxMinilogin',
-			method: 'POST',
+			url: '/api/wxApi/filmDramaMemberAdd',
+			method: 'GET',
 			desc: '微信小程序登录'
 		},
-		accountLogin: {
-			url: '/addons/drama/user/accountLogin',
-			method: 'POST',
-			desc: '账号密码登录'
-		},
-		codeLogin: {
-			url: '/addons/drama/user/smsLogin',
-			method: 'POST',
-			desc: '验证码登录/注册'
-		},
-		register: {
-			url: '/addons/drama/user/smsRegister',
-			method: 'POST',
-			desc: '注册'
-		},
-		forgotPassword: {
-			url: '/addons/drama/user/forgotPwd',
-			method: 'POST',
-			desc: '找回密码'
-		},
-		sendCode: {
-			url: '/addons/drama/sms/send',
-			method: 'POST',
-			desc: '发送验证码'
-		},
-		wxBind: {
-			url: '/addons/drama/user/register',
-			method: 'POST',
-			desc: '微信授权后绑定手机号'
-		},
-		getWxMobile: {
-			url: '/addons/drama/user/getWxPhone',
-			method: 'POST',
-			desc: '获取微信手机号'
-		}
+		// accountLogin: {
+		// 	url: '/addons/drama/user/accountLogin',
+		// 	method: 'POST',
+		// 	desc: '账号密码登录'
+		// },
+		// codeLogin: {
+		// 	url: '/addons/drama/user/smsLogin',
+		// 	method: 'POST',
+		// 	desc: '验证码登录/注册'
+		// },
+		// register: {
+		// 	url: '/addons/drama/user/smsRegister',
+		// 	method: 'POST',
+		// 	desc: '注册'
+		// },
+		// forgotPassword: {
+		// 	url: '/addons/drama/user/forgotPwd',
+		// 	method: 'POST',
+		// 	desc: '找回密码'
+		// },
+		// sendCode: {
+		// 	url: '/addons/drama/sms/send',
+		// 	method: 'POST',
+		// 	desc: '发送验证码'
+		// },
+		// wxBind: {
+		// 	url: '/addons/drama/user/register',
+		// 	method: 'POST',
+		// 	desc: '微信授权后绑定手机号'
+		// },
+		// getWxMobile: {
+		// 	url: '/addons/drama/user/getWxPhone',
+		// 	method: 'POST',
+		// 	desc: '获取微信手机号'
+		// }
 	},
 	// 用户
 	user: {
@@ -136,15 +140,20 @@ const api = {
 	},
 	// 视频
 	video: {
-		classify: {
-			url: '/addons/drama/category/index',
+		handpickList: {
+			url: '/api/wxApi/handpickList',
 			method: 'GET',
-			desc: '分类'
+			desc: '精选剧集列表'
 		},
-		list: {
-			url: '/addons/drama/video/index',
+		classify: {
+			url: '/api/wxApi/filmDlassifyList',
 			method: 'GET',
-			desc: '列表'
+			desc: '视频分类列表查询'
+		},
+		filmDramaList: {
+			url: '/api/wxApi/filmDramaList',
+			method: 'GET',
+			desc: '剧目列表查询'
 		},
 		menu: {
 			url: '/addons/drama/video/detail',
@@ -157,9 +166,19 @@ const api = {
 			desc: '获取视频播放链接'
 		},
 		recommend: {
-			url: '/addons/drama/video/recommend',
+			url: '/api/wxApi/playLink',
 			method: 'GET',
-			desc: '推荐视频'
+			desc: '获取视频'
+		},
+		filmLikeCollectList: {
+			url: '/api/wxApi/filmLikeCollectList',
+			method: 'GET',
+			desc: '获取收藏追剧列表'
+		},
+		filmViewHistoryList: {
+			url: '/api/wxApi/filmViewHistoryList',
+			method: 'GET',
+			desc: '获取观看历史列表'
 		},
 		addRecord: {
 			url: '/addons/drama/video/log',
@@ -177,9 +196,105 @@ const api = {
 			desc: '获取播放记录'
 		},
 		likes: {
-			url: '/addons/drama/video/favorite',
+			url: '/api/wxApi/filmDramaSeriesSecond',
 			method: 'POST',
 			desc: '点赞'
+		}
+	},
+	//微信充值会员、金币
+	wchatapi: {
+		allocatRechargeList: {
+			url: '/api/wxApi/allocatRechargeList',
+			method: 'GET',
+			desc: '查询充值设置'
+		},
+		rechargePackageList: {
+			url: '/api/wxApi/rechargePackageList',
+			method: 'GET',
+			desc: '金币充值套餐列表'
+		},
+		orderAccountRechargeList: {
+			url: '/api/wxApi/orderAccountRechargeList',
+			method: 'GET',
+			desc: '充值余额订单列表'
+		},
+		rechargePackage: {
+			url: '/api/wxApi/rechargePackage',
+			method: 'POST',
+			desc: '金币充值'
+		},
+		vipPackageList: {
+			url: '/api/wxApi/vipPackageList',
+			method: 'GET',
+			desc: '会员充值套餐列表'
+		},
+		rechargeVip: {
+			url: '/api/wxApi/rechargeVip',
+			method: 'POST',
+			desc: '会员充值'
+		},
+		vipEequityList: {
+			url: '/api/wxApi/vipEequityList',
+			method: 'GET',
+			desc: '权益套餐列表'
+		},
+		orderVipRechargeList: {
+			url: '/api/wxApi/orderVipRechargeList',
+			method: 'GET',
+			desc: '充值订单列表'
+		},
+		orderPayRechargeList: {
+			url: '/api/wxApi/orderPayRechargeList',
+			method: 'GET',
+			desc: '消费订单列表'
+		},
+		allocatProgram: {
+			url: '/api/wxApi/allocatProgram',
+			method: 'GET',
+			desc: '小程序信息'
+		},
+		allocatFunctionList: {
+			url: '/api/wxApi/allocatFunctionList',
+			method: 'GET',
+			desc: '功能管理列表'
+		},
+		filmViewHistoryList: {
+			url: '/api/wxApi/filmViewHistoryList',
+			method: 'GET',
+			desc: '历史记录'
+		},
+		filmDramaMember: {
+			url: '/api/wxApi/filmDramaMember',
+			method: 'GET',
+			desc: '会员信息'
+		},
+		allocatProtocolList: {
+			url: '/api/wxApi/allocatProtocolList',
+			method: 'GET',
+			desc: '协议管理列表'
+		},
+		allocatProtocolById: {
+			url: '/api/wxApi/allocatProtocolById',
+			method: 'GET',
+			desc: '协议内容id查询'
+		},
+	},
+	// 虚拟支付
+	virtualPayment: {
+		virtualPaymentNotifyUrl: {
+			url: '/api/wxApi/virtualPaymentNotifyUrl',
+			method: 'POST',
+			desc: '虚拟支付-充值回调'
+		},
+		virtualPaymentPackage: {
+			url: '/api/wxApi/virtualPaymentPackage',
+			method: 'POST',
+			desc: '虚拟支付-充值虚拟币'
+		},
+		virtualPaymentVip: {
+			url: '/api/wxApi/virtualPaymentVip',
+			method: 'POST',
+			desc: '虚拟支付-充值会员'
 		}
 	},
 	// 案例
@@ -313,6 +428,52 @@ const api = {
 			url: '/addons/drama/user_wallet_apply/rule',
 			method: 'GET',
 			desc: '提现规则'
+		}
+	},
+	// 播放会员充值购买
+	player: {
+		filmDlassifyList: {
+			url: '/api/wxApi/filmDlassifyList',
+			method: 'GET',
+			desc: '分类列表查询'
+		},
+		rechargePackageList: {
+			url: '/api/wxApi/rechargePackageList',
+			method: 'GET',
+			desc: '充值套餐列表'
+		},
+		rechargePackage: {
+			url: '/api/wxApi/rechargePackage',
+			method: 'POST',
+			desc: '购买虚拟币'
+		},
+		filmDramaMember: {
+			url: '/api/wxApi/filmDramaMember',
+			method: 'GET',
+			desc: '查询会员信息'
+		},
+		buyDramaSeries: {
+			url: '/api/wxApi/buyDramaSeries',
+			method: 'POST',
+			desc: '购买剧集'
+		},
+	},
+	// 账户管理
+	accountKeeper:{
+		filmDramaMember:{
+			url: '/api/wxApi/filmDramaMember',
+			method: 'GET',
+			desc: '会员信息查询'
+		},
+		orderVipRechargeList:{
+			url: '/api/wxApi/orderVipRechargeList',
+			method: 'GET',
+			desc: '充值订单列表-充值记录'
+		},
+		orderPayRechargeList:{
+			url: '/api/wxApi/orderPayRechargeList',
+			method: 'GET',
+			desc: '消费订单列表-消费记录'
 		}
 	}
 }

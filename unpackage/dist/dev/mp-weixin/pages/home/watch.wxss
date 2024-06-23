@@ -160,7 +160,8 @@
 .page_content .main_content .content_box .nodata.data-v-dd6d2550 {
   padding: 15vh 0;
 }
-.data-v-dd6d2550 .u-tabs__wrapper__nav, .u-tabs.data-v-dd6d2550 {
+.data-v-dd6d2550 .u-tabs__wrapper__nav,
+.u-tabs.data-v-dd6d2550 {
   flex-direction: unset !important;
 }
 .data-v-dd6d2550 .u-tabs__wrapper__nav__item {

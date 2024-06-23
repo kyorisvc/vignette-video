@@ -1,9 +1,9 @@
 (global["webpackJsonp"] = global["webpackJsonp"] || []).push([["pages/user/common/vendor"],{
 
-/***/ 374:
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/node_modules/image-tools/index.js ***!
-  \*****************************************************************************/
+/***/ 385:
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/node_modules/image-tools/index.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -214,10 +214,10 @@ function base64ToPath(base64) {
 
 /***/ }),
 
-/***/ 375:
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/node_modules/wxml2canvas/index.js ***!
-  \*****************************************************************************/
+/***/ 386:
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/node_modules/wxml2canvas/index.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -229,16 +229,16 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _index = _interopRequireDefault(__webpack_require__(/*! ./src/index */ 376));
+var _index = _interopRequireDefault(__webpack_require__(/*! ./src/index */ 387));
 var _default = _index.default;
 exports.default = _default;
 
 /***/ }),
 
-/***/ 376:
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/node_modules/wxml2canvas/src/index.js ***!
-  \*********************************************************************************/
+/***/ 387:
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/node_modules/wxml2canvas/src/index.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -252,7 +252,7 @@ Object.defineProperty(exports, "__esModule", {
 exports.default = void 0;
 var _classCallCheck2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/classCallCheck */ 23));
 var _createClass2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/createClass */ 24));
-var _util = _interopRequireDefault(__webpack_require__(/*! ./util */ 377));
+var _util = _interopRequireDefault(__webpack_require__(/*! ./util */ 388));
 var imageMode = ['scaleToFill', 'aspectFit', 'aspectFill', 'widthFix', 'top', 'bottom', 'center', 'left', 'right', 'top left', 'top right', 'bottom left', 'bottom right'];
 var Wxml2Canvas = /*#__PURE__*/function () {
   function Wxml2Canvas() {
@@ -1670,10 +1670,10 @@ exports.default = _default;
 
 /***/ }),
 
-/***/ 377:
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/node_modules/wxml2canvas/src/util.js ***!
-  \********************************************************************************/
+/***/ 388:
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/node_modules/wxml2canvas/src/util.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 

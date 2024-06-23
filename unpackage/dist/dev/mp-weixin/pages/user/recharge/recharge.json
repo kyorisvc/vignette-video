@@ -1,6 +1,7 @@
 {
-  "navigationBarTitleText": "充值熊币",
-  "enablePullDownRefresh": false,
+  "navigationBarTitleText": "充值",
+  "navigationStyle": "default",
+  "navigationBarBackgroundColor": "#FFFFFF",
   "usingComponents": {
     "wen-tag": "/components/tag-select/tag-select"
   }

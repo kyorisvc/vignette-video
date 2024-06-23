@@ -1,6 +1,7 @@
 {
   "navigationBarTitleText": "账户详情",
   "enablePullDownRefresh": false,
+  "navigationStyle": "default",
   "usingComponents": {
     "u-list": "/uview-ui/components/u-list/u-list",
     "u-list-item": "/uview-ui/components/u-list-item/u-list-item",

@@ -12,6 +12,14 @@
 			}
 		},
 		{
+			"path": "pages/index/playes",
+			"style": {
+				"navigationBarTitleText": "播放",
+				"enablePullDownRefresh": false,
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
 			"path": "pages/home/video",
 			"style": {
 				"navigationBarTitleText": "",
@@ -83,7 +91,7 @@
 				{
 					"path": "recharge",
 					"style": {
-						"navigationBarTitleText": "",
+						"navigationBarTitleText": "充值熊币",
 						"enablePullDownRefresh": false
 					}
 				},
@@ -217,27 +225,31 @@
 					"path": "seting/seting",
 					"style": {
 						"navigationBarTitleText": "系统设置",
-						"enablePullDownRefresh": false
+						"enablePullDownRefresh": false,
+						"navigationStyle": "default"
 					}
 				},
 				{
 					"path": "account/account",
 					"style": {
 						"navigationBarTitleText": "账户详情",
-						"enablePullDownRefresh": false
+						"enablePullDownRefresh": false,
+						"navigationStyle": "default"
 					}
 				},
 				{
 					"path": "activate/activate",
 					"style": {
 						"navigationBarTitleText": "开通会员",
-						"enablePullDownRefresh": false
+						"enablePullDownRefresh": false,
+						"navigationStyle": "default"
 					}
 				},
 				{
 					"path": "about/about",
 					"style": {
 						"navigationBarTitleText": "关于我们",
+						"navigationStyle": "default",
 						"enablePullDownRefresh": false
 					}
 				},
@@ -245,15 +257,17 @@
 					"path": "about/detail/detail",
 					"style": {
 						"navigationBarTitleText": "",
+						"navigationStyle": "default",
 						"enablePullDownRefresh": false
 					}
 				},
 				{
-					"path" : "recharge/recharge",
-					"style" : 
-					{
-						"navigationBarTitleText" : "充值熊币",
-						"enablePullDownRefresh" : false
+					"path": "recharge/recharge",
+					"style": {
+						"navigationBarTitleText": "充值",
+						// "enablePullDownRefresh": false,
+						"navigationStyle": "default",
+						"navigationBarBackgroundColor": "#FFFFFF"
 					}
 				}
 			]
@@ -276,26 +290,31 @@
 		"list": [{
 				"pagePath": "pages/home/index",
 				"text": "剧场",
-				"iconPath": "",
-				"selectedIconPath": ""
+				// "iconPath": "",
+				// "selectedIconPath": "",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": true
 			},
 			{
 				"pagePath": "pages/home/video",
 				"text": "精选",
-				"iconPath": "",
-				"selectedIconPath": ""
+				// "iconPath": "",
+				// "selectedIconPath": "",
+				"navigationStyle": "custom"
 			},
 			{
 				"pagePath": "pages/home/watch",
 				"text": "追剧",
-				"iconPath": "",
-				"selectedIconPath": ""
+				// "iconPath": "",
+				// "selectedIconPath": "",
+				"navigationStyle": "custom"
 			},
 			{
 				"pagePath": "pages/home/user",
 				"text": "我的",
-				"iconPath": "",
-				"selectedIconPath": ""
+				// "iconPath": "",
+				// "selectedIconPath": "",
+				"navigationStyle": "custom"
 			}
 		]
 	}

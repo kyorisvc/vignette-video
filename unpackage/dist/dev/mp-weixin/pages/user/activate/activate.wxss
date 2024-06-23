@@ -125,43 +125,54 @@
 }
 .act_equity .equity_box.data-v-06402784 {
   margin-top: 25rpx;
-  width: 320rpx;
+  width: 330rpx;
   height: 140rpx;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   background-color: #F2F2F2;
+  border-radius: 18rpx;
 }
 .act_equity .equity_box .right_title.data-v-06402784 {
-  font-size: 34rpx;
+  font-size: 32rpx;
+  color: #333;
 }
 .act_equity .equity_box .right_text.data-v-06402784 {
-  font-size: 26rpx;
-  color: #707070;
+  font-size: 24rpx;
+  color: #999;
 }
 .act_equity .equity .equity_left.data-v-06402784 {
   border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  background-color: red;
+  width: 68rpx;
+  height: 68rpx;
+  background-color: #19B9CC;
   display: flex;
   justify-content: center;
   align-items: center;
   margin-right: 15rpx;
+  margin-left: 28rpx;
+}
+.act_equity .equity .equity_left .img.data-v-06402784 {
+  width: 40rpx;
+  height: 40rpx;
 }
 .act_prompt.data-v-06402784 {
   margin-top: 25rpx;
+  padding: 20rpx;
 }
 .act_prompt .pro_title.data-v-06402784 {
-  color: #888888;
+  color: #333;
   margin-bottom: 25rpx;
+  font-size: 28rpx;
 }
 .act_prompt .text.data-v-06402784 {
-  font-size: 28rpx;
-  color: #888888;
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 12rpx;
+  display: flex;
 }
 .act_prompt .tt.data-v-06402784 {
-  font-weight: bold;
+  color: #FF0066;
 }
 .act_but.data-v-06402784 {
   margin-top: 25rpx;
@@ -174,5 +185,64 @@
   display: flex;
   justify-content: center;
   align-items: center;
+}
+.active.data-v-06402784 {
+  border: 1px solid #ff0066 !important;
+  background-color: #fff2f7;
+}
+.activepay.data-v-06402784 {
+  border: 1px solid #ff0066 !important;
+}
+.act_money.data-v-06402784 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.act_money .money.data-v-06402784 {
+  border: 1px solid #f2f5f7;
+  margin-top: 15rpx;
+  border-radius: 10rpx;
+}
+.act_money .money .core.data-v-06402784 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.act_money .money .top.data-v-06402784 {
+  display: flex;
+  align-items: flex-end;
+}
+.act_money .money .top .left.data-v-06402784 {
+  font-weight: bold;
+  font-size: 34rpx;
+}
+.act_money .money .top .right.data-v-06402784 {
+  margin-left: 10rpx;
+}
+.act_money .money .bottom.data-v-06402784 {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: #686868;
+}
+.act_pay.data-v-06402784 {
+  margin-top: 15rpx;
+}
+.act_pay .pay_box.data-v-06402784 {
+  margin-top: 15rpx;
+  width: 50%;
+  height: 80rpx;
+  border: 1px solid black;
+  border-radius: 8rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.act_pay .pay_title.data-v-06402784 {
+  color: #888888;
+}
+.act_pay .pay_text.data-v-06402784 {
+  font-size: 26rpx;
+  color: #686868;
+  margin-left: 5rpx;
 }
 

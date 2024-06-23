@@ -16,7 +16,7 @@
 						<!-- #ifdef MP-WEIXIN -->
 						<video class="video" :id="'video' + item.id" :ref="'video' + item.id"
 							:loop="false" :controls="false" :autoplay="videoIndex == index" :object-fit="isLandscape ? 'contain' : 'cover'"
-							:enable-progress-gesture="true" :show-center-play-btn="false" :src="item.url"
+							:enable-progress-gesture="true" :show-center-play-btn="false" :src="item.playLink"
 							@play="isPlaying = true, isPlayError = false" @timeupdate="videoTimeUpdate"
 							@ended="videoEnded" @error="videoError" @loadedmetadata="VideoLoadedmetadata">
 						</video>
@@ -36,37 +36,58 @@
 						<u-icon v-if="!isPlaying" name="play-right-fill" color="rgba(255, 255, 255, 0.8)" :size="60" @click="videoPlay"></u-icon>
 					</view>
 					<view class="sidebar" v-if="!isDrag && !isPlayError && videoIndex == index">
-						<view class="item" @click="handleLikes(item.id, index)">
-							<image class="image" :src="`/static/icons/likes_${item.is_like ? 1 : 0 }.png`" mode="widthFix"></image>
-							<text class="text" :class="{ active: item.is_like }">{{ item.likes }}</text>
+						<view class="item" @click="handleLikes(item.dramaId, index)">
+							<!-- 点赞 -->
+							<image class="image" src="https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/jxico/heart-fill.svg" mode="widthFix"></image>
+							<!-- <text class="text" :class="{ active: item.likeCount }">{{ item.likeCount }}</text> -->
+							<text class="text" >{{ item.likeCount || "点赞"}}</text>
 						</view>
-						<view class="item" @click="handleCollect(item.vid, index)">
+						<!-- <view class="item" @click="handleCollect(item.vid, index)">
 							<image class="image" :src="`/static/icons/collect_${item.video.is_favorite ? 1 : 0 }.png`" mode="widthFix"></image>
 							<text class="text" :class="{ active: item.video.is_favorite }">{{ item.video.favorites }}</text>
-						</view>
+						</view> -->
 						<!-- #ifdef MP-WEIXIN -->
 						<view class="item">
 							<button class="btn" open-type="share" >
-								<image class="image" src="/static/icons/share_0.png" mode="widthFix"></image>
-								<text class="text">{{ item.shares }}</text>
+								<!-- 转发 -->
+								<image class="image" src="https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/jxico/share-forward-fill.svg" mode="widthFix"></image>
+								<text class="text">{{ item.transMitCount || "转发" }}</text>
 							</button>
 						</view>
 						<!-- #endif -->
 					</view>
 					<view class="infobox" v-if="!isDrag && videoIndex == index">
-						<view class="title">{{ item.video.title }}</view>
-						<view class="textarea" v-if="!isIos">
+						<view class="title">{{ item.dramaName }}</view>
+						<!-- <view class="textarea" v-if="!isIos">
 							<view class="text" :class="{ active: isUnfold }">
-								<text class="btn" v-if="$utils.countCharacters(item.video.description) > 74" @click="isUnfold = !isUnfold">{{ isUnfold ? '收起' : '展开' }}</text>
-								{{ item.video.description }}
+								<text class="btn" v-if="$utils.countCharacters(item.dramaDescribe) > 74" @click="isUnfold = !isUnfold">{{ isUnfold ? '收起' : '展开' }}</text>
+								{{ item.dramaDescribe }}
+							</view>
+						</view> -->
+						<view class="textarea">
+							<view class="text" :class="{ active: isUnfold }">
+								<text class="btn" v-if="$utils.countCharacters(item.dramaDescribe) > 74" @click="isUnfold = !isUnfold">{{ isUnfold ? '收起' : '展开' }}</text>
+								{{ item.dramaDescribe }}
 							</view>
 						</view>
-						<view class="content">
-							<u-icon name="play-right-fill" color="#fff" size="18"></u-icon>
-							<text class="text1">{{ item.name }}（共{{ item.video.episodes }}集）</text>
-							<text class="text2" @click="openVideoDetail(item.video.id, item.video.title, item.video.image, item.video.description)">查看更多剧集</text>
+						<!-- <view class="title">
+							总裁与保镖
+						</view>
+						<view class="textarea">
+							张三丰，五年前被灭满门，惨遭追杀，侥幸逃生，成为攻无张三丰，五年前被灭满门，惨遭追杀
+						</view> -->
+						<view class="content" @click="skipplay(item)">
+							<!-- <u-icon name="play-right-fill" color="#fff" size="18"></u-icon> -->
+							<view class="content-left">
+								<image class="moinuns" src="https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/jxico/file-copy-fill.svg" mode=""></image>
+								<text class="text1">合集 · 全{{item.totalEpisodes}}集 · 点击观看全集</text>
+							</view>
+							<uni-icons class="arrow" type="right" size="24" color="#fff"></uni-icons>
+							<!-- <image  src="/static/icons/arrow.png" mode=""></image> -->
+							<!-- <text class="text2" @click="openVideoDetail(item.video.id, item.video.title, item.video.image, item.video.description)">查看更多剧集</text> -->
 						</view>
 					</view>
+					<!-- 进度条 -->
 					<view class="progress" v-if="duration > 0 && videoIndex == index">
 						<view class="bartext" v-if="isDrag">
 							<text class="text1">{{ dragStarTime }}</text>
@@ -87,6 +108,8 @@
 </template>
 
 <script>
+	const PlayerManager = require("../../utils/playerManager.js");
+	const playletPlugin = requirePlugin("playlet-plugin");
 	import { mapState, mapGetters, mapMutations, mapActions } from "vuex"
 	export default {
 		data() {
@@ -114,10 +137,13 @@
 				originIndex: 0, // 源数据索引
 				oldIndex: 0, // 源数据上一次索引
 				
-				videoData: [], // 渲染数据
+				videoData: [], // 视频渲染数据
 				videoIndex: 0, // 渲染数据索引
 				
 				isLandscape: false, // 是否横屏
+				
+				isonuns:true,
+				pageNo:1,
 			}
 		},
 		computed: {
@@ -128,15 +154,16 @@
 			
 		},
 		onLoad() {
-			this.getRecommendList()
+			// this.getRecommendList()
+			this.getHandpickList()
 		},
 		onShow() {
-			uni.setTabBarStyle({
-				color: '#999',
-				selectedColor: '#fff',
-				backgroundColor: '#000',
-				borderStyle: 'black'
-			})
+			// uni.setTabBarStyle({
+			// 	color: '#999',
+			// 	selectedColor: '#fff',
+			// 	backgroundColor: '#000',
+			// 	borderStyle: 'black'
+			// })
 			// #ifdef H5
 			if(this.originData.length) {
 				this.videoPlay()
@@ -144,31 +171,95 @@
 			// #endif
 		},
 		onHide() {
-			uni.setTabBarStyle({
-				color: "#999",
-				selectedColor: "#EE7F33",
-				backgroundColor: "#fff",
-				borderStyle: "black",
-			})
+			// uni.setTabBarStyle({
+			// 	color: "#999",
+			// 	selectedColor: "#EE7F33",
+			// 	backgroundColor: "#fff",
+			// 	borderStyle: "black",
+			// })
 		},
 		onShareAppMessage(res) {
+			this.mofenshar()
 			// #ifdef MP-WEIXIN
 			return {
-				title: this.videoData[this.videoIndex].video.title,
-				path: `/pages/video/play?scene=${this.shareData.spm}&id=${this.videoData[this.videoIndex].vid}`,
-				imageUrl: this.videoData[this.videoIndex].image
+				title: this.videoData[this.videoIndex].dramaName,
+				path: `/pages/home/video`,
+				imageUrl: this.videoData[this.videoIndex].dramaPoster
 			}
 			// #endif
 		},
+		// 分享到朋友圈
+		  onShareTimeline(res) {
+		    return {
+		       title: this.videoData[this.videoIndex].dramaName,
+		       path: `/pages/home/video`,
+		       imageUrl: this.videoData[this.videoIndex].dramaPoster
+		      };
+		  },
 		methods: {
+			skipplay(item){
+				console.log("item获取视频列表信息",item);
+				this.$myGlobalMethod(item.dramaId); // 调用全局方法
+			},
+			mofenshar(){
+				console.log(111)
+				const obj = {
+					secondType: 4, //操作分类 1播放、2点赞、3收藏、4转发
+					// calculateType: index, //计算分类 1加、2减
+					memberId: uni.getStorageSync('id'), //会员ID
+					dramaId: this.videoData[this.videoIndex].dramaId, //剧目ID
+					dramaSeries: 1, //剧集集数
+					tenantId: uni.getStorageSync('tenantId'), //租户ID
+					sysOrgCode: uni.getStorageSync('sysOrgCode'), //部门编码
+				}
+				this.$request('video.likes', obj).then(res => {
+					this.videoData[this.videoIndex].transMitCount++
+				})
+			},
 			// 获取推荐视频
-			getRecommendList() {
-				this.$request('video.recommend').then(res => {
-					if(res.code === 1) {
-						if(res.data && res.data.length) {
-							this.originData = this.originData.concat(res.data)
+			// getRecommendList() {
+			// 	var data = {
+			// 		mediaId:'100002',
+			// 		miniId:'1791309043386597376'
+			// 	}
+			// 	this.$request('video.recommend',data).then(res => {
+			// 		console.log("res获取推荐视频:",res)
+			// 		if(res.code === 200) {
+			// 			if(res.result && res.result.length) {
+			// 				this.originData = this.originData.concat(res.result)
+			// 				console.log(this.originData,'this.originData')
+			// 				this.initSwiperData(this.originIndex, 1)
+			// 			}
+			// 			this.originData = this.originData.concat(res.result)
+			// 			console.log(this.originData,'this.originData')
+			// 			this.initSwiperData(this.originIndex, 1)
+			// 		}
+			// 	})
+			// },
+			// 获取精选视频列表
+			getHandpickList() {
+				this.isonuns = false
+				var data = {
+					pageNo:this.pageNo,
+					pageSize:10,
+					sysOrgCode:uni.getStorageSync('sysOrgCode')
+				}
+				this.$request('video.handpickList',data).then(res => {
+					console.log("res精选视频列表:",res)
+					if(res.code === 200) {
+						if(res.result.records && res.result.records.length) {
+							this.originData = this.originData.concat(res.result.records)
+							console.log(this.originData,'this.originData')
 							this.initSwiperData(this.originIndex, 1)
+							if(res.result.records.length == 10){
+								this.isonuns = true
+							}
+							if(res.result.records.length < 10){
+								this.isonuns = false
+							}
 						}
+						// this.originData = this.originData.concat(res.result.records)
+						// this.initSwiperData(this.originIndex, 1)
 					}
 				})
 			},
@@ -179,7 +270,8 @@
 				videoList[this.videoIndex] = this.originData[originIndex];
 				videoList[this.videoIndex - 1 == -1 ? 2 : this.videoIndex - 1] = this.originData[originIndex - 1 == -1 ? originDataLength - 1 : originIndex - 1];
 				videoList[this.videoIndex + 1 == 3 ? 0 : this.videoIndex + 1] = this.originData[originIndex + 1 == originDataLength ? 0 : originIndex + 1];
-				this.videoData = videoList;
+				this.videoData = videoList
+				console.log(this.videoData,'this.videoData')
 				
 				if (this.oldIndex >= this.originData.length) {
 					this.oldIndex = 0
@@ -218,6 +310,7 @@
 			},
 			// swiper切换
 			swiperChange(event) {
+				console.log(event)
 				const { current } = event.detail;
 				const originDataLength = this.originData.length;
 				if (this.videoIndex - current == 2 || this.videoIndex - current == -1) {
@@ -226,7 +319,11 @@
 					this.oldIndex = this.originIndex - 1
 					this.initSwiperData(this.originIndex);
 					if(this.originIndex == this.originData.length - 1) {
-						this.getRecommendList()
+						if(this.isonuns){
+							this.pageNo++
+							this.getHandpickList()
+						}
+						
 					}
 				} else if (this.videoIndex - current == -2 || this.videoIndex - current == 1) {
 					this.originIndex = this.originIndex - 1 == -1 ? originDataLength - 1 : this.originIndex - 1;
@@ -343,12 +440,17 @@
 				return uni.createVideoContext('video'+ this.originData[this.originIndex].id, this)
 			},
 			// 点赞
-			handleLikes(id, index) {
+			handleLikes(dramaId, index) {
 				const obj = {
-					episode_id: id,
-					type: 'like'
+					secondType: 2, //操作分类 1播放、2点赞、3收藏、4转发
+					calculateType: index, //计算分类 1加、2减
+					memberId: uni.getStorageSync('id'), //会员ID
+					dramaId: dramaId, //剧目ID
+					dramaSeries: 1, //剧集集数
+					tenantId: uni.getStorageSync('tenantId'), //租户ID
+					sysOrgCode: uni.getStorageSync('sysOrgCode'), //部门编码
 				}
-				this.$request('video.likes', obj, false).then(res => {
+				this.$request('video.likes', obj).then(res => {
 					if(res.code === 1) {
 						if(this.videoData[index].is_like == 0) {
 							this.videoData[index].is_like = 1
@@ -362,6 +464,7 @@
 			},
 			// 收藏
 			handleCollect(id, index) {
+				
 				if(this.videoData[index].video.is_favorite == 0) {
 					const obj = { vid: id, type: 'favorite' }
 					this.$request('video.addRecord', obj, false).then(res => {
@@ -484,9 +587,9 @@
 					
 					.sidebar {
 						position: absolute;
-						right: 30rpx;
-						bottom: 260rpx;
-						z-index: 1;
+						right: 32rpx;
+						bottom: 120rpx;
+						z-index: 2;
 						
 						.item {
 							margin-bottom: 40rpx;
@@ -526,26 +629,47 @@
 					}
 					
 					.infobox {
-						width: 76%;
+						width: 100%;
 						position: absolute;
-						bottom: 60rpx;
-						left: 30rpx;
+						bottom: 0;
+						align-items: center;
 						z-index: 1;
 						font-size: 32rpx;
-						
 						.title {
 							font-weight: 700;
-							margin-bottom: 20rpx;
+							font-size: 32rpx;
+							color: #fff;
+							padding: 0 32rpx; 
+						}
+						.content {
+							padding:20rpx 32rpx;
+							background-color: rgba(0, 0, 0, 0.1);
+							display: flex;
+							align-items: center;
+							width: 100%;
+							justify-content: space-between; /* 盒子两端对齐 */
+							.content-left{
+								display: flex;
+								align-items: center;
+								.moinuns{
+									width: 46rpx;
+									height: 46rpx;
+								}
+								
+								.text1 {
+									margin-left: 16rpx;
+								}
+							}
 						}
 						
 						.textarea {
-							margin-bottom: 20rpx;
 							display: flex;
 							flex-direction: row;
 							overflow: hidden;
-							font-size: 30rpx;
+							font-size: 28rpx;
 							min-height: 80rpx;
-							
+							width: 80%;
+							padding: 20rpx 32rpx;
 							.text {
 								width: 100%;
 								display: -webkit-box;
@@ -593,25 +717,13 @@
 							}
 						}
 						
-						.content {
-							display: flex;
-							flex-direction: row;
-							align-items: center;
-							
-							.text1 {
-								margin-left: 16rpx;
-							}
-							
-							.text2 {
-								text-decoration: underline;
-							}
-						}
+						
 					}
 					
 					.progress {
 						width: 100%;
 						position: absolute;
-						bottom: 10rpx;
+						bottom: -15rpx;
 						left: 0;
 						z-index: 1;
 						
@@ -686,4 +798,5 @@
 			}
 		}
 	}
+	
 </style>

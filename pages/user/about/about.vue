@@ -5,15 +5,16 @@
 				<u-avatar-group :urls="urls" size="60"></u-avatar-group>
 			</view>
 			<view class="top_name">
-				迅捷剧场
+				{{programName}}
 			</view>
 			<view class="top_version">
-				V1.0.9
+				{{version}}
 			</view>
 		</view>
 		<view class="ab_bottom">
 			<view class="bot">
-				<u-cell size="large" title="单元格" isLink :border="false" v-for="(item,index) in 10" :key="index">
+				<u-cell size="large" :title="item.protocolName" isLink :border="false"
+					v-for="(item,index) in protocolList" :key="index" @click="handleToDeatil(item.id)" v-if="item.protocolStatus == 1">
 				</u-cell>
 			</view>
 		</view>
@@ -24,8 +25,59 @@
 	export default {
 		data() {
 			return {
-				urls: ['https://img2.baidu.com/it/u=1123743540,235942086&fm=253&fmt=auto&app=120&f=JPEG?w=501&h=500']
+				urls: [],
+				version: '',
+				protocolList: [],
+				programName: '',
+				tenantId: null,
+				sysOrgCode: null,
 			};
+		},
+		onLoad() {
+			this.tenantId = uni.getStorageSync('tenantId')
+			this.sysOrgCode = uni.getStorageSync('sysOrgCode')
+			this.handleToWChatInfo()
+			this.handleToAllocatProtocolList()
+		},
+		methods: {
+			//logo、版本、名字
+			handleToWChatInfo() {
+				this.$request('wchatapi.allocatProgram', {
+					tenantId: this.tenantId,
+					sysOrgCode: this.sysOrgCode
+				}).then(res => {
+					if (res.code == 200) {
+						console.log(res);
+						this.urls.push(res.result.brandLogo)
+						this.version = res.result.version
+						this.programName = res.result.programName
+					}
+				}).catch(res => {
+					console.log(res);
+				})
+			},
+			//协议列表
+			handleToAllocatProtocolList() {
+				this.$request('wchatapi.allocatProtocolList', {
+					tenantId: this.tenantId,
+					sysOrgCode: this.sysOrgCode
+				}).then(res => {
+					if (res.code == 200) {
+						this.protocolList = res.result
+
+					}
+					console.log("协议列表",res);
+				}).catch(res => {
+					console.log(res);
+				})
+			},
+			//跳转协议详情
+			handleToDeatil(id) {
+				console.log(id);
+				uni.navigateTo({
+					url: `/pages/user/about/detail/detail?id=${id}`
+				})
+			}
 		}
 	}
 </script>

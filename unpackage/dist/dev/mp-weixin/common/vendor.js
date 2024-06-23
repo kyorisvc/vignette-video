@@ -774,8 +774,8 @@ function populateParameters(result) {
   // wx.getAccountInfoSync
 
   var parameters = {
-    appId: "__UNI__1A38959",
-    appName: "2023付费短剧uniapp模板 微短剧 h5 小程序 app示例",
+    appId: "__UNI__CC9E1E2",
+    appName: "盼盼短剧",
     appVersion: "1.0.0",
     appVersionCode: "100",
     appLanguage: getAppLanguage(hostLanguage),
@@ -873,8 +873,8 @@ var getAppBaseInfo = {
     var _hostName = getHostName(result);
     var hostLanguage = language.replace('_', '-');
     result = sortObject(Object.assign(result, {
-      appId: "__UNI__1A38959",
-      appName: "2023付费短剧uniapp模板 微短剧 h5 小程序 app示例",
+      appId: "__UNI__CC9E1E2",
+      appName: "盼盼短剧",
       appVersion: "1.0.0",
       appVersionCode: "100",
       appLanguage: getAppLanguage(hostLanguage),
@@ -1543,7 +1543,7 @@ function initData(vueOptions, context) {
     try {
       data = data.call(context); // 支持 Vue.prototype 上挂的数据
     } catch (e) {
-      if (Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}).VUE_APP_DEBUG) {
+      if (Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}).VUE_APP_DEBUG) {
         console.warn('根据 Vue 的 data 函数初始化小程序 data 失败，请尽量确保 data 函数中不访问 vm 对象，否则可能影响首次数据渲染速度。', data);
       }
     }
@@ -8897,7 +8897,7 @@ function type(obj) {
 
 function flushCallbacks$1(vm) {
     if (vm.__next_tick_callbacks && vm.__next_tick_callbacks.length) {
-        if (Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}).VUE_APP_DEBUG) {
+        if (Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}).VUE_APP_DEBUG) {
             var mpInstance = vm.$scope;
             console.log('[' + (+new Date) + '][' + (mpInstance.is || mpInstance.route) + '][' + vm._uid +
                 ']:flushCallbacks[' + vm.__next_tick_callbacks.length + ']');
@@ -8918,14 +8918,14 @@ function nextTick$1(vm, cb) {
     //1.nextTick 之前 已 setData 且 setData 还未回调完成
     //2.nextTick 之前存在 render watcher
     if (!vm.__next_tick_pending && !hasRenderWatcher(vm)) {
-        if(Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}).VUE_APP_DEBUG){
+        if(Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}).VUE_APP_DEBUG){
             var mpInstance = vm.$scope;
             console.log('[' + (+new Date) + '][' + (mpInstance.is || mpInstance.route) + '][' + vm._uid +
                 ']:nextVueTick');
         }
         return nextTick(cb, vm)
     }else{
-        if(Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}).VUE_APP_DEBUG){
+        if(Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}).VUE_APP_DEBUG){
             var mpInstance$1 = vm.$scope;
             console.log('[' + (+new Date) + '][' + (mpInstance$1.is || mpInstance$1.route) + '][' + vm._uid +
                 ']:nextMPTick');
@@ -9021,7 +9021,7 @@ var patch = function(oldVnode, vnode) {
     });
     var diffData = this.$shouldDiffData === false ? data : diff(data, mpData);
     if (Object.keys(diffData).length) {
-      if (Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}).VUE_APP_DEBUG) {
+      if (Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}).VUE_APP_DEBUG) {
         console.log('[' + (+new Date) + '][' + (mpInstance.is || mpInstance.route) + '][' + this._uid +
           ']差量更新',
           JSON.stringify(diffData));
@@ -9439,9 +9439,9 @@ internalMixin(Vue);
 
 /***/ }),
 /* 26 */
-/*!******************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/pages.json ***!
-  \******************************************************/
+/*!**************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/pages.json ***!
+  \**************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -9452,6 +9452,42 @@ internalMixin(Vue);
 /* 28 */,
 /* 29 */,
 /* 30 */
+/*!*******************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/utils/config.js ***!
+  \*******************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var apis = {
+  tenantId: 1002,
+  'MPWEIXIN': 'http://47.120.46.16',
+  //线上测试
+  // 'MPWEIXIN': 'http://bxduanju.natapp1.cc', //勇哥
+  // 'MPWEIXIN': 'https://www.bxduanju.com', //正式
+
+  // 盼盼短剧
+  sysOrgCode: "A03A01",
+  appId: 'wxda2c3eef7d7e3413',
+  //盼盼短剧
+  srcAppid: 'wxda2c3eef7d7e3413' //盼盼短剧
+
+  // 迅捷剧场
+  // sysOrgCode: "A03A02",
+  // appId: 'wxd5208bc6883761bd',
+  // srcAppid : 'wxd5208bc6883761bd'
+};
+var _default = apis;
+exports.default = _default;
+
+/***/ }),
+/* 31 */
 /*!**************************************************************************************!*\
   !*** ./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vuex3/dist/vuex.common.js ***!
   \**************************************************************************************/
@@ -10707,9 +10743,451 @@ module.exports = index_cjs;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../../../../../webpack/buildin/global.js */ 3)))
 
 /***/ }),
-/* 31 */,
-/* 32 */,
-/* 33 */
+/* 32 */
+/*!**************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/utils/playerManager.js ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(wx, uni) {
+
+var _interopRequireDefault = __webpack_require__(/*! @babel/runtime/helpers/interopRequireDefault */ 4);
+var _typeof2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/typeof */ 13));
+var _config = _interopRequireDefault(__webpack_require__(/*! ./config.js */ 30));
+var _playerManager = __webpack_require__(/*! ../utils/playerManager.js */ 32);
+var playletPlugin = requirePlugin("playlet-plugin");
+var MYurl = _config.default.MPWEIXIN;
+// 点击按钮触发此函数跳转到播放器页面
+function navigateToPlayer(obj) {
+  // 下面的${dramaId}变量,需要替换成小程序管理后台的媒资管理上传的剧的dramaId
+  // 变量${srcAppid}是提审方appid
+  // 变量${serialNo}是活动的页面路径剧集ID
+  // 变量${extParam}是分享参数，分享的卡片和二维码会在分享的链接上携带此参数
+  var extParam = obj.extParam,
+    dramaId = obj.dramaId,
+    srcAppid = obj.srcAppid,
+    codes = obj.codes;
+  // console.log(obj,'111111111')
+  wx.navigateTo({
+    url: "plugin-private://wx94a6522b1d640c3b/pages/playlet/playlet?dramaId=".concat(dramaId, "&srcAppid=").concat(srcAppid, "&extParam=").concat(extParam || '')
+  });
+}
+function deepClone(obj) {
+  if ((0, _typeof2.default)(obj) !== 'object' || !obj) return obj;
+  var newObj = obj instanceof Array ? [] : {};
+  for (var key in obj) {
+    if ((0, _typeof2.default)(obj[key]) === 'object') {
+      newObj[key] = deepClone(obj[key]);
+    } else {
+      newObj[key] = obj[key];
+    }
+  }
+  return newObj;
+}
+var proto = {
+  data: {
+    // 可通过this.data访问
+    playerId: '',
+    arr: [],
+    b: null
+  },
+  // 注册播放器页面的onLoad事件，接受的参数是函数
+  onLaunch: function onLaunch(options) {
+    // const pp = playletPlugin.onPageLoad(this._onPlayerLoad.bind(this))
+    // console.log('--------------------------pp', pp)
+    // this._onPlayerLoad()
+  },
+  _onPlayerLoad: function _onPlayerLoad(info) {
+    var _this = this;
+    // console.log('onPlayerLoad info', info, 'data', this.data)
+    // console.log('++++++++++++++++++++++onPlayerLoad info1232121515', info, )
+    this.data.playerId = info.playerId;
+    var pm = playletPlugin.PlayletManager.getPageManager(info.playerId);
+    this.pm = pm;
+    this.loncalis();
+    // encryptedData是经过开发者后台加密后(不要在前端加密)的数据，具体实现见下面的加密章节
+    this.getEncryptData({
+      serialNo: info.serialNo
+    }).then(function (res) {
+      // encryptedData是后台加密后的数据，具体实现见下面的加密章节
+      // console.log(res, '121212121212121212')
+      pm.setCanPlaySerialList({
+        data: res.encryptedData,
+        freeList: [{
+          // 1~10集是免费剧,data里面的字段也必须至少设置1~10集可播放
+          start_serial_no: res.start_serial_no,
+          end_serial_no: res.end_serial_no
+        }]
+      });
+    });
+    // 获取当前剧集信息
+    var px = pm.getInfo();
+    // console.log('++++++++++++++++++++++getInfo9999999999999999999999999999999999px', px)
+    // 需要解锁的事件
+    pm.onCheckIsCanPlay(this.onCheckIsCanPlay);
+    this._initShare();
+    // 参考文档章节“数据上报”
+    pm.onDataReport(function (obj) {
+      var _this$pm$getInfo = _this.pm.getInfo(),
+        dramaId = _this$pm$getInfo.dramaId,
+        serialNo = _this$pm$getInfo.serialNo;
+      // if (obj.event === playletPlugin.REPORT_DATA_EVENTS.VIDEO_PLAY ||
+      // 	obj.event === playletPlugin.REPORT_DATA_EVENTS.CHANGE_SERIAL ||
+      // 	obj.event === playletPlugin.REPORT_DATA_EVENTS.VIDEO_PAUSE
+      // ) {
+      // 	console.log('>>>>onDataReport obj', obj)
+
+      // }
+
+      //分享
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.SHARE) {
+        console.log('分享', obj);
+        _this.collection(0, 4);
+      }
+      //点赞
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.LIKE) {
+        console.log('点赞', obj);
+        _this.collection(1, 2);
+      }
+      //取消点赞
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.UNLIKE) {
+        console.log('取消点赞', obj);
+        _this.collection(2, 2);
+      }
+      //在追
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.FAV) {
+        console.log('在追', obj);
+        _this.collection(1, 3);
+      }
+      //取消在追
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.UNFAV) {
+        console.log('取消在追', obj);
+        _this.collection(2, 3);
+      }
+      //切换剧集CHANGE_SERIAL
+      // VIDEO_PLAY 播放事件
+      if (obj.event === playletPlugin.REPORT_DATA_EVENTS.CHANGE_SERIAL) {
+        console.log('切换剧集', obj);
+        uni.request({
+          url: MYurl + '/api/wxApi/memberOverdueState',
+          method: 'GET',
+          header: {
+            'content-type': 'application/json',
+            // 添加 content-type
+            "X-Tenant-Id": uni.getStorageSync('tenantId')
+          },
+          data: {
+            memberId: uni.getStorageSync('id') //用户ID
+          },
+
+          success: function success(res) {
+            if (res.data.result) {
+              _this.getEncryptData({
+                serialNo: serialNo
+              }).then(function (res) {
+                // encryptedData是后台加密后的数据，具体实现见下面的加密章节
+                _this.pm.isCanPlay({
+                  data: res.encryptedData,
+                  serialNo: serialNo
+                });
+              });
+              // this.onCheckIsCanPlay()
+            }
+          }
+        }), _this.loncalis();
+      }
+    });
+    // 设置右侧固定运营位置跳转路径
+    pm.setActivityInfo({
+      url: '/pages/user/account/account',
+      // 活动页面的路径，必填
+      logo: 'https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/glicon/message-3-line.svg',
+      // 显示的icon的url
+      name: '赚钱' // 显示的名称，默认为活动
+    });
+    // 设置运营区域
+    pm.updateOpenArea({
+      showLeft: false,
+      showRight: false,
+      leftsideAreaList: [{
+        left: 16,
+        // 类似绝对定位的样式
+        top: 20,
+        width: 72,
+        height: 32
+      }],
+      ext: 'extInfo'
+    });
+  },
+  //记录播放
+  loncalis: function loncalis() {
+    var _this$pm$getInfo2 = this.pm.getInfo(),
+      dramaId = _this$pm$getInfo2.dramaId,
+      serialNo = _this$pm$getInfo2.serialNo;
+    // return
+    uni.request({
+      url: MYurl + '/api/wxApi/filmDramaSeriesSecond',
+      method: 'POST',
+      header: {
+        'content-type': 'application/json',
+        // 添加 content-type
+        "X-Tenant-Id": uni.getStorageSync('tenantId')
+      },
+      data: {
+        secondType: 1,
+        //操作分类 1播放、2点赞、3收藏、4转发
+        memberId: uni.getStorageSync('id'),
+        //会员ID
+        dramaId: dramaId,
+        //剧目ID
+        dramaSeries: serialNo,
+        //剧集集数
+        tenantId: uni.getStorageSync('tenantId'),
+        //租户ID
+        sysOrgCode: uni.getStorageSync('sysOrgCode') //部门编码
+      },
+
+      success: function success(res) {
+        // console.log(serialNo,'记录')
+      }
+    });
+  },
+  collection: function collection(index, secondType) {
+    var _this$pm$getInfo3 = this.pm.getInfo(),
+      dramaId = _this$pm$getInfo3.dramaId,
+      serialNo = _this$pm$getInfo3.serialNo;
+    if (secondType == 4) {
+      var datas = {
+        secondType: secondType,
+        //操作分类 1播放、2点赞、3收藏、4转发
+        memberId: uni.getStorageSync('id'),
+        //会员ID
+        dramaId: dramaId,
+        //剧目ID
+        dramaSeries: serialNo,
+        //剧集集数
+        tenantId: uni.getStorageSync('tenantId'),
+        //租户ID
+        sysOrgCode: uni.getStorageSync('sysOrgCode') //部门编码
+      };
+    } else {
+      var datas = {
+        secondType: secondType,
+        //操作分类 1播放、2点赞、3收藏、4转发
+        calculateType: index,
+        //计算分类 1加追剧、2减取消追剧
+        memberId: uni.getStorageSync('id'),
+        //会员ID
+        dramaId: dramaId,
+        //剧目ID
+        dramaSeries: serialNo,
+        //剧集集数
+        tenantId: uni.getStorageSync('tenantId'),
+        //租户ID
+        sysOrgCode: uni.getStorageSync('sysOrgCode') //部门编码
+      };
+    }
+
+    uni.request({
+      url: MYurl + '/api/wxApi/filmDramaSeriesSecond',
+      // url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
+      method: 'POST',
+      header: {
+        'content-type': 'application/json',
+        // 添加 content-type
+        // 'X-Access-Token': 1002, // 将 X-Access-Token 添加到请求头部
+        "X-Tenant-Id": uni.getStorageSync('tenantId')
+      },
+      data: datas,
+      success: function success(res) {
+        // console.log(res, '是否收藏')
+      }
+    });
+  },
+  _initShare: function _initShare() {
+    var pm = this.pm;
+    // 关于分享的处理
+    // 开启分享以及withShareTicket
+    pm.setDramaFlag({
+      share: true,
+      withShareTicket: true
+    });
+    // 获取分享参数,页面栈只有短剧播放器一个页面的时候可获取到此参数
+    // 例如从分享卡片进入、从投流广告直接跳转到播放器页面，从二维码直接进入播放器页面等情况
+    playletPlugin.getShareParams().then(function (res) {
+      // console.log('getLaunch options query res', res)
+      // 关于extParam的处理，需要先做decodeURIComponent之后才能得到原值
+      var extParam = decodeURIComponent(res.extParam);
+      // console.log('getLaunch options extParam', extParam)
+      // 如果设置了withShareTicket为true，可通过文档的方法获取更多信息
+      // https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/share.html
+      var enterOptions = wx.getEnterOptionsSync();
+      // console.log('getLaunch options shareTicket', enterOptions.shareTicket)
+    }).catch(function (err) {
+      console.log('getLaunch options query err', err);
+    });
+    // 设置分享参数
+    pm.setExtParam('scene');
+  },
+  onCheckIsCanPlay: function onCheckIsCanPlay(param) {
+    var _this2 = this;
+    console.log('++++++++++++++++++++++getInfo9999999999999999999999999999999999px则提示购买成功1111');
+    var pm = this.pm;
+    var _this$pm$getInfo4 = this.pm.getInfo(),
+      dramaId = _this$pm$getInfo4.dramaId,
+      serialNo = _this$pm$getInfo4.serialNo;
+    // TODO: 碰到不可以解锁的剧集，会触发此事件，这里可以进行扣币解锁逻辑，如果用户无足够的币，可调用下面的this.isCanPlay设置
+    // console.log('onCheckIsCanPlay param', param)
+    // this.certerList()
+    // 获取需要解锁的剧集ID
+    this.getEncryptData({
+      serialNo: serialNo
+    }).then(function (res) {
+      // encryptedData是后台加密后的数据，具体实现见下面的加密章节
+      _this2.pm.isCanPlay({
+        data: res.encryptedData,
+        serialNo: serialNo
+      });
+      // 从加密的数据中获取可以播放结束剧集ID，在这个基础上加1后就是要解锁的剧集，这样可以实现不管用户点击的是
+      var seriesSeries = parseInt(res.end_serial_no) + 1;
+      if (seriesSeries < parseInt(serialNo)) {
+        // console.log("serialNo222222222222222222222222222222222222222", serialNo);
+        uni.showToast({
+          title: '请先解锁第' + seriesSeries + '集',
+          icon: 'success',
+          duration: 2000
+        });
+        return;
+      }
+      // console.log("seriesSeries222222222222222222222222222222222222222", seriesSeries);
+      if (serialNo >= seriesSeries) {
+        // 调用购买剧集接口
+        uni.request({
+          url: MYurl + '/api/wxApi/buyDramaSeries',
+          method: 'POST',
+          header: {
+            'content-type': 'application/json',
+            // 添加 content-type
+            "X-Tenant-Id": uni.getStorageSync('tenantId')
+          },
+          data: {
+            memberId: uni.getStorageSync('id'),
+            //用户ID
+            dramaId: dramaId,
+            //剧集ID
+            sysOrgCode: uni.getStorageSync('sysOrgCode'),
+            //部门ID
+            tenantId: uni.getStorageSync('tenantId'),
+            //租户ID
+            seriesSeries: seriesSeries,
+            //解锁的剧集ID
+            unlockState: false //剧集是否解锁状态
+          },
+
+          success: function success(res) {
+            // 如果余额充足,则提示购买成功
+            if (res.data.code !== 600) {
+              console.log('++++++++++++++++++++++getInfo9999999999999999999999999999999999px则提示购买成功1');
+              if (res.data.message != '') {
+                uni.showToast({
+                  title: res.data.message,
+                  icon: 'success',
+                  duration: 1200
+                });
+              }
+              _this2.getEncryptData({
+                serialNo: serialNo
+              }).then(function (res) {
+                // 购买成功之后重新获取后台加密后的数据
+                _this2.pm.isCanPlay({
+                  data: res.encryptedData,
+                  serialNo: serialNo
+                });
+              });
+            } else {
+              console.log('++++++++++++++++++++++getInfo9999999999999999999999999999999999px则提示购买成功2');
+              if (res.data.message != '') {
+                uni.showToast({
+                  title: res.data.message,
+                  icon: 'success',
+                  duration: 2000
+                });
+              }
+              pm.showChargeDialog();
+            }
+          }
+        });
+      }
+    });
+  },
+  getEncryptData: function getEncryptData(obj) {
+    var serialNo = obj.serialNo;
+    // TODO: 此接口请求后台，返回下面的setCanPlaySerialList接口需要的加密参数
+    var _this$pm$getInfo5 = this.pm.getInfo(),
+      srcAppid = _this$pm$getInfo5.srcAppid,
+      dramaId = _this$pm$getInfo5.dramaId,
+      codes = _this$pm$getInfo5.codes;
+    console.log('getEncryptData start', srcAppid, dramaId, serialNo);
+    return new Promise(function (resolve, reject) {
+      var codes = '';
+      uni.login({
+        provider: "weixin",
+        success: function success(res) {
+          console.log(res);
+          uni.request({
+            // url: MYurl + '/api/noauth/encrypt/demo',
+            url: MYurl + '/api/wxApi/selectUnlockRegion',
+            method: 'GET',
+            data: {
+              memberId: uni.getStorageSync('id'),
+              dramaId: dramaId,
+              sysOrgCode: uni.getStorageSync('sysOrgCode'),
+              tenantId: uni.getStorageSync('tenantId'),
+              code: res.code
+            },
+            success: function success(res) {
+              // console.log('videoPlayer getCanPlayList res', res.data
+              // 	.result.encryptData)
+              resolve({
+                encryptedData: res.data.result.encryptData,
+                start_serial_no: res.data.result.freeList[0].start_serial_no,
+                end_serial_no: res.data.result.freeList[0].end_serial_no
+              });
+              return;
+            },
+            fail: function fail(_fail) {
+              reject(_fail);
+            }
+          });
+        }
+      });
+    });
+  }
+};
+function PlayerManager() {
+  var newProto = Object.assign({}, proto);
+  for (var k in newProto) {
+    if (typeof newProto[k] === 'function') {
+      this[k] = newProto[k].bind(this);
+    } else if ((0, _typeof2.default)(newProto[k]) === 'object') {
+      if (!newProto[k]) {
+        this[k] = newProto[k];
+      } else {
+        this[k] = deepClone(newProto[k]);
+      }
+    }
+  }
+}
+PlayerManager.navigateToPlayer = navigateToPlayer;
+module.exports = PlayerManager;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/wx.js */ 1)["default"], __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
+
+/***/ }),
+/* 33 */,
+/* 34 */,
+/* 35 */
 /*!**********************************************************************************************************!*\
   !*** ./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/runtime/componentNormalizer.js ***!
   \**********************************************************************************************************/
@@ -10840,15 +11318,28 @@ function normalizeComponent (
 
 
 /***/ }),
-/* 34 */
-/*!**************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/env.js ***!
-  \**************************************************/
+/* 36 */
+/*!**********************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/env.js ***!
+  \**********************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
+// // 配置对象，包含不同平台下的 BASE_URL
+// const config = {
+//     'default': '',
+//     'MP-WEIXIN': 'https://47.120.46.16',
+//     // 其他平台的配置可以在这里添加
+// };
 
-//
+// // 根据当前平台获取对应的 BASE_URL
+// let platform = 'MP-WEIXIN'; // 当前平台，这里以 MP-WEIXIN 为例
+// let BASE_URL = config[platform] || config['default'];
+
+// console.log('BASE_URL:', BASE_URL);
+
+// let BASE_URL = ''
+// BASE_URL = 'https://47.120.46.16'
 // let BASE_URL = '', SIGN = ''
 // const extConfig = wx.getExtConfigSync ? wx.getExtConfigSync() : {}
 // if(Object.keys(extConfig).length === 0) {
@@ -10861,10 +11352,9 @@ function normalizeComponent (
 // 			title: '域名信息有误，请联系管理员'
 // 		})
 // 	}
-// 	BASE_URL = 'https://' + extConfig.domain
+// 	BASE_URL = 'http://47.120.46.16' + extConfig.domain
 // 	SIGN = extConfig.sign
 // }
-//
 
 //
 
@@ -10876,10 +11366,10 @@ function normalizeComponent (
 // }
 
 /***/ }),
-/* 35 */
-/*!*************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/index.js ***!
-  \*************************************************************/
+/* 37 */
+/*!*********************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/index.js ***!
+  \*********************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -10892,20 +11382,20 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = void 0;
 var _defineProperty2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/defineProperty */ 11));
-var _mixin = _interopRequireDefault(__webpack_require__(/*! ./libs/mixin/mixin.js */ 36));
-var _mpMixin = _interopRequireDefault(__webpack_require__(/*! ./libs/mixin/mpMixin.js */ 37));
-var _luchRequest = _interopRequireDefault(__webpack_require__(/*! ./libs/luch-request */ 38));
-var _route = _interopRequireDefault(__webpack_require__(/*! ./libs/util/route.js */ 56));
-var _colorGradient = _interopRequireDefault(__webpack_require__(/*! ./libs/function/colorGradient.js */ 60));
-var _test = _interopRequireDefault(__webpack_require__(/*! ./libs/function/test.js */ 61));
-var _debounce = _interopRequireDefault(__webpack_require__(/*! ./libs/function/debounce.js */ 62));
-var _throttle = _interopRequireDefault(__webpack_require__(/*! ./libs/function/throttle.js */ 63));
-var _index = _interopRequireDefault(__webpack_require__(/*! ./libs/function/index.js */ 64));
-var _config = _interopRequireDefault(__webpack_require__(/*! ./libs/config/config.js */ 67));
-var _props = _interopRequireDefault(__webpack_require__(/*! ./libs/config/props.js */ 68));
-var _zIndex = _interopRequireDefault(__webpack_require__(/*! ./libs/config/zIndex.js */ 158));
-var _color = _interopRequireDefault(__webpack_require__(/*! ./libs/config/color.js */ 116));
-var _platform = _interopRequireDefault(__webpack_require__(/*! ./libs/function/platform */ 159));
+var _mixin = _interopRequireDefault(__webpack_require__(/*! ./libs/mixin/mixin.js */ 38));
+var _mpMixin = _interopRequireDefault(__webpack_require__(/*! ./libs/mixin/mpMixin.js */ 39));
+var _luchRequest = _interopRequireDefault(__webpack_require__(/*! ./libs/luch-request */ 40));
+var _route = _interopRequireDefault(__webpack_require__(/*! ./libs/util/route.js */ 58));
+var _colorGradient = _interopRequireDefault(__webpack_require__(/*! ./libs/function/colorGradient.js */ 62));
+var _test = _interopRequireDefault(__webpack_require__(/*! ./libs/function/test.js */ 63));
+var _debounce = _interopRequireDefault(__webpack_require__(/*! ./libs/function/debounce.js */ 64));
+var _throttle = _interopRequireDefault(__webpack_require__(/*! ./libs/function/throttle.js */ 65));
+var _index = _interopRequireDefault(__webpack_require__(/*! ./libs/function/index.js */ 66));
+var _config = _interopRequireDefault(__webpack_require__(/*! ./libs/config/config.js */ 69));
+var _props = _interopRequireDefault(__webpack_require__(/*! ./libs/config/props.js */ 70));
+var _zIndex = _interopRequireDefault(__webpack_require__(/*! ./libs/config/zIndex.js */ 160));
+var _color = _interopRequireDefault(__webpack_require__(/*! ./libs/config/color.js */ 118));
+var _platform = _interopRequireDefault(__webpack_require__(/*! ./libs/function/platform */ 161));
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { (0, _defineProperty2.default)(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 // 看到此报错，是因为没有配置vue.config.js的【transpileDependencies】，详见：https://www.uviewui.com/components/npmSetting.html#_5-cli模式额外配置
@@ -10965,10 +11455,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 36 */
-/*!************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/mixin/mixin.js ***!
-  \************************************************************************/
+/* 38 */
+/*!********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/mixin/mixin.js ***!
+  \********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11133,10 +11623,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 37 */
-/*!**************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/mixin/mpMixin.js ***!
-  \**************************************************************************/
+/* 39 */
+/*!**********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/mixin/mpMixin.js ***!
+  \**********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11156,10 +11646,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 38 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/index.js ***!
-  \*******************************************************************************/
+/* 40 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/index.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11171,15 +11661,15 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _Request = _interopRequireDefault(__webpack_require__(/*! ./core/Request */ 39));
+var _Request = _interopRequireDefault(__webpack_require__(/*! ./core/Request */ 41));
 var _default = _Request.default;
 exports.default = _default;
 
 /***/ }),
-/* 39 */
-/*!**************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/Request.js ***!
-  \**************************************************************************************/
+/* 41 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/Request.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11194,12 +11684,12 @@ exports.default = void 0;
 var _defineProperty2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/defineProperty */ 11));
 var _classCallCheck2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/classCallCheck */ 23));
 var _createClass2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/createClass */ 24));
-var _dispatchRequest = _interopRequireDefault(__webpack_require__(/*! ./dispatchRequest */ 40));
-var _InterceptorManager = _interopRequireDefault(__webpack_require__(/*! ./InterceptorManager */ 48));
-var _mergeConfig = _interopRequireDefault(__webpack_require__(/*! ./mergeConfig */ 49));
-var _defaults = _interopRequireDefault(__webpack_require__(/*! ./defaults */ 50));
-var _utils = __webpack_require__(/*! ../utils */ 43);
-var _clone = _interopRequireDefault(__webpack_require__(/*! ../utils/clone */ 51));
+var _dispatchRequest = _interopRequireDefault(__webpack_require__(/*! ./dispatchRequest */ 42));
+var _InterceptorManager = _interopRequireDefault(__webpack_require__(/*! ./InterceptorManager */ 50));
+var _mergeConfig = _interopRequireDefault(__webpack_require__(/*! ./mergeConfig */ 51));
+var _defaults = _interopRequireDefault(__webpack_require__(/*! ./defaults */ 52));
+var _utils = __webpack_require__(/*! ../utils */ 45);
+var _clone = _interopRequireDefault(__webpack_require__(/*! ../utils/clone */ 53));
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { (0, _defineProperty2.default)(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 var Request = /*#__PURE__*/function () {
@@ -11382,10 +11872,10 @@ var Request = /*#__PURE__*/function () {
 exports.default = Request;
 
 /***/ }),
-/* 40 */
-/*!**********************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/dispatchRequest.js ***!
-  \**********************************************************************************************/
+/* 42 */
+/*!******************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/dispatchRequest.js ***!
+  \******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11397,17 +11887,17 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _index = _interopRequireDefault(__webpack_require__(/*! ../adapters/index */ 41));
+var _index = _interopRequireDefault(__webpack_require__(/*! ../adapters/index */ 43));
 var _default = function _default(config) {
   return (0, _index.default)(config);
 };
 exports.default = _default;
 
 /***/ }),
-/* 41 */
-/*!****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/adapters/index.js ***!
-  \****************************************************************************************/
+/* 43 */
+/*!************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/adapters/index.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11420,10 +11910,10 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = void 0;
 var _defineProperty2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/defineProperty */ 11));
-var _buildURL = _interopRequireDefault(__webpack_require__(/*! ../helpers/buildURL */ 42));
-var _buildFullPath = _interopRequireDefault(__webpack_require__(/*! ../core/buildFullPath */ 44));
-var _settle = _interopRequireDefault(__webpack_require__(/*! ../core/settle */ 47));
-var _utils = __webpack_require__(/*! ../utils */ 43);
+var _buildURL = _interopRequireDefault(__webpack_require__(/*! ../helpers/buildURL */ 44));
+var _buildFullPath = _interopRequireDefault(__webpack_require__(/*! ../core/buildFullPath */ 46));
+var _settle = _interopRequireDefault(__webpack_require__(/*! ../core/settle */ 49));
+var _utils = __webpack_require__(/*! ../utils */ 45);
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { (0, _defineProperty2.default)(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 /**
@@ -11485,10 +11975,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 42 */
-/*!******************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/helpers/buildURL.js ***!
-  \******************************************************************************************/
+/* 44 */
+/*!**************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/helpers/buildURL.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11500,7 +11990,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = buildURL;
-var utils = _interopRequireWildcard(__webpack_require__(/*! ../utils */ 43));
+var utils = _interopRequireWildcard(__webpack_require__(/*! ../utils */ 45));
 function _getRequireWildcardCache(nodeInterop) { if (typeof WeakMap !== "function") return null; var cacheBabelInterop = new WeakMap(); var cacheNodeInterop = new WeakMap(); return (_getRequireWildcardCache = function _getRequireWildcardCache(nodeInterop) { return nodeInterop ? cacheNodeInterop : cacheBabelInterop; })(nodeInterop); }
 function _interopRequireWildcard(obj, nodeInterop) { if (!nodeInterop && obj && obj.__esModule) { return obj; } if (obj === null || _typeof(obj) !== "object" && typeof obj !== "function") { return { default: obj }; } var cache = _getRequireWildcardCache(nodeInterop); if (cache && cache.has(obj)) { return cache.get(obj); } var newObj = {}; var hasPropertyDescriptor = Object.defineProperty && Object.getOwnPropertyDescriptor; for (var key in obj) { if (key !== "default" && Object.prototype.hasOwnProperty.call(obj, key)) { var desc = hasPropertyDescriptor ? Object.getOwnPropertyDescriptor(obj, key) : null; if (desc && (desc.get || desc.set)) { Object.defineProperty(newObj, key, desc); } else { newObj[key] = obj[key]; } } } newObj.default = obj; if (cache) { cache.set(obj, newObj); } return newObj; }
 function encode(val) {
@@ -11555,10 +12045,10 @@ function buildURL(url, params) {
 }
 
 /***/ }),
-/* 43 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/utils.js ***!
-  \*******************************************************************************/
+/* 45 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/utils.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11708,10 +12198,10 @@ function isUndefined(val) {
 }
 
 /***/ }),
-/* 44 */
-/*!********************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/buildFullPath.js ***!
-  \********************************************************************************************/
+/* 46 */
+/*!****************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/buildFullPath.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11723,8 +12213,8 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = buildFullPath;
-var _isAbsoluteURL = _interopRequireDefault(__webpack_require__(/*! ../helpers/isAbsoluteURL */ 45));
-var _combineURLs = _interopRequireDefault(__webpack_require__(/*! ../helpers/combineURLs */ 46));
+var _isAbsoluteURL = _interopRequireDefault(__webpack_require__(/*! ../helpers/isAbsoluteURL */ 47));
+var _combineURLs = _interopRequireDefault(__webpack_require__(/*! ../helpers/combineURLs */ 48));
 /**
  * Creates a new URL by combining the baseURL with the requestedURL,
  * only when the requestedURL is not already an absolute URL.
@@ -11742,10 +12232,10 @@ function buildFullPath(baseURL, requestedURL) {
 }
 
 /***/ }),
-/* 45 */
-/*!***********************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/helpers/isAbsoluteURL.js ***!
-  \***********************************************************************************************/
+/* 47 */
+/*!*******************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/helpers/isAbsoluteURL.js ***!
+  \*******************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11770,10 +12260,10 @@ function isAbsoluteURL(url) {
 }
 
 /***/ }),
-/* 46 */
-/*!*********************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/helpers/combineURLs.js ***!
-  \*********************************************************************************************/
+/* 48 */
+/*!*****************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/helpers/combineURLs.js ***!
+  \*****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11796,10 +12286,10 @@ function combineURLs(baseURL, relativeURL) {
 }
 
 /***/ }),
-/* 47 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/settle.js ***!
-  \*************************************************************************************/
+/* 49 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/settle.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11828,10 +12318,10 @@ function settle(resolve, reject, response) {
 }
 
 /***/ }),
-/* 48 */
-/*!*************************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/InterceptorManager.js ***!
-  \*************************************************************************************************/
+/* 50 */
+/*!*********************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/InterceptorManager.js ***!
+  \*********************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11892,10 +12382,10 @@ var _default = InterceptorManager;
 exports.default = _default;
 
 /***/ }),
-/* 49 */
-/*!******************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/mergeConfig.js ***!
-  \******************************************************************************************/
+/* 51 */
+/*!**************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/mergeConfig.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -11908,7 +12398,7 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = void 0;
 var _defineProperty2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/defineProperty */ 11));
-var _utils = __webpack_require__(/*! ../utils */ 43);
+var _utils = __webpack_require__(/*! ../utils */ 45);
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { (0, _defineProperty2.default)(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 /**
@@ -11968,10 +12458,10 @@ var _default = function _default(globalsConfig) {
 exports.default = _default;
 
 /***/ }),
-/* 50 */
-/*!***************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/core/defaults.js ***!
-  \***************************************************************************************/
+/* 52 */
+/*!***********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/core/defaults.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -12000,10 +12490,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 51 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/luch-request/utils/clone.js ***!
-  \*************************************************************************************/
+/* 53 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/luch-request/utils/clone.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -12249,10 +12739,10 @@ var clone = function () {
 }();
 var _default = clone;
 exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../../../../../../../../../软件下载/Hbx/HBuilderX/plugins/uniapp-cli/node_modules/buffer/index.js */ 52).Buffer))
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../../../../../../../../../软件下载/Hbx/HBuilderX/plugins/uniapp-cli/node_modules/buffer/index.js */ 54).Buffer))
 
 /***/ }),
-/* 52 */
+/* 54 */
 /*!**************************************!*\
   !*** ./node_modules/buffer/index.js ***!
   \**************************************/
@@ -12270,9 +12760,9 @@ exports.default = _default;
 
 
 
-var base64 = __webpack_require__(/*! base64-js */ 53)
-var ieee754 = __webpack_require__(/*! ieee754 */ 54)
-var isArray = __webpack_require__(/*! isarray */ 55)
+var base64 = __webpack_require__(/*! base64-js */ 55)
+var ieee754 = __webpack_require__(/*! ieee754 */ 56)
+var isArray = __webpack_require__(/*! isarray */ 57)
 
 exports.Buffer = Buffer
 exports.SlowBuffer = SlowBuffer
@@ -14053,7 +14543,7 @@ function isnan (val) {
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../webpack/buildin/global.js */ 3)))
 
 /***/ }),
-/* 53 */
+/* 55 */
 /*!*****************************************!*\
   !*** ./node_modules/base64-js/index.js ***!
   \*****************************************/
@@ -14214,7 +14704,7 @@ function fromByteArray (uint8) {
 
 
 /***/ }),
-/* 54 */
+/* 56 */
 /*!***************************************!*\
   !*** ./node_modules/ieee754/index.js ***!
   \***************************************/
@@ -14309,7 +14799,7 @@ exports.write = function (buffer, value, offset, isLE, mLen, nBytes) {
 
 
 /***/ }),
-/* 55 */
+/* 57 */
 /*!***************************************!*\
   !*** ./node_modules/isarray/index.js ***!
   \***************************************/
@@ -14324,10 +14814,10 @@ module.exports = Array.isArray || function (arr) {
 
 
 /***/ }),
-/* 56 */
-/*!***********************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/util/route.js ***!
-  \***********************************************************************/
+/* 58 */
+/*!*******************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/util/route.js ***!
+  \*******************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -14339,8 +14829,8 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 57));
-var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 59));
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 59));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 61));
 var _classCallCheck2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/classCallCheck */ 23));
 var _createClass2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/createClass */ 24));
 /**
@@ -14512,7 +15002,7 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 57 */
+/* 59 */
 /*!************************************************************************************************!*\
   !*** ./node_modules/@dcloudio/vue-cli-plugin-uni/packages/@babel/runtime/regenerator/index.js ***!
   \************************************************************************************************/
@@ -14521,11 +15011,11 @@ exports.default = _default;
 
 // TODO(Babel 8): Remove this file.
 
-var runtime = __webpack_require__(/*! @babel/runtime/helpers/regeneratorRuntime */ 58)();
+var runtime = __webpack_require__(/*! @babel/runtime/helpers/regeneratorRuntime */ 60)();
 module.exports = runtime;
 
 /***/ }),
-/* 58 */
+/* 60 */
 /*!*******************************************************************!*\
   !*** ./node_modules/@babel/runtime/helpers/regeneratorRuntime.js ***!
   \*******************************************************************/
@@ -14846,7 +15336,7 @@ function _regeneratorRuntime() {
 module.exports = _regeneratorRuntime, module.exports.__esModule = true, module.exports["default"] = module.exports;
 
 /***/ }),
-/* 59 */
+/* 61 */
 /*!*****************************************************************!*\
   !*** ./node_modules/@babel/runtime/helpers/asyncToGenerator.js ***!
   \*****************************************************************/
@@ -14886,10 +15376,10 @@ function _asyncToGenerator(fn) {
 module.exports = _asyncToGenerator, module.exports.__esModule = true, module.exports["default"] = module.exports;
 
 /***/ }),
-/* 60 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/colorGradient.js ***!
-  \***********************************************************************************/
+/* 62 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/colorGradient.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15041,10 +15531,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 61 */
-/*!**************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/test.js ***!
-  \**************************************************************************/
+/* 63 */
+/*!**********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/test.js ***!
+  \**********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15346,10 +15836,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 62 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/debounce.js ***!
-  \******************************************************************************/
+/* 64 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/debounce.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15393,10 +15883,10 @@ var _default = debounce;
 exports.default = _default;
 
 /***/ }),
-/* 63 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/throttle.js ***!
-  \******************************************************************************/
+/* 65 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/throttle.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15442,10 +15932,10 @@ var _default = throttle;
 exports.default = _default;
 
 /***/ }),
-/* 64 */
-/*!***************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/index.js ***!
-  \***************************************************************************/
+/* 66 */
+/*!***********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/index.js ***!
+  \***********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15459,8 +15949,8 @@ Object.defineProperty(exports, "__esModule", {
 exports.default = void 0;
 var _slicedToArray2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/slicedToArray */ 5));
 var _typeof2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/typeof */ 13));
-var _test = _interopRequireDefault(__webpack_require__(/*! ./test.js */ 61));
-var _digit = __webpack_require__(/*! ./digit.js */ 65);
+var _test = _interopRequireDefault(__webpack_require__(/*! ./test.js */ 63));
+var _digit = __webpack_require__(/*! ./digit.js */ 67);
 /**
  * @description 如果value小于min，取min；如果value大于max，取max
  * @param {number} min 
@@ -16203,10 +16693,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 65 */
-/*!***************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/digit.js ***!
-  \***************************************************************************/
+/* 67 */
+/*!***********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/digit.js ***!
+  \***********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16224,7 +16714,7 @@ exports.minus = minus;
 exports.plus = plus;
 exports.round = round;
 exports.times = times;
-var _toArray2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/toArray */ 66));
+var _toArray2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/toArray */ 68));
 var _boundaryCheckingState = true; // 是否进行越界检查的全局开关
 
 /**
@@ -16405,7 +16895,7 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 66 */
+/* 68 */
 /*!********************************************************!*\
   !*** ./node_modules/@babel/runtime/helpers/toArray.js ***!
   \********************************************************/
@@ -16422,10 +16912,10 @@ function _toArray(arr) {
 module.exports = _toArray, module.exports.__esModule = true, module.exports["default"] = module.exports;
 
 /***/ }),
-/* 67 */
-/*!**************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/config.js ***!
-  \**************************************************************************/
+/* 69 */
+/*!**********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/config.js ***!
+  \**********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16466,10 +16956,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 68 */
-/*!*************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props.js ***!
-  \*************************************************************************/
+/* 70 */
+/*!*********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props.js ***!
+  \*********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16482,95 +16972,95 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = void 0;
 var _defineProperty2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/defineProperty */ 11));
-var _config = _interopRequireDefault(__webpack_require__(/*! ./config */ 67));
-var _actionSheet = _interopRequireDefault(__webpack_require__(/*! ./props/actionSheet.js */ 69));
-var _album = _interopRequireDefault(__webpack_require__(/*! ./props/album.js */ 70));
-var _alert = _interopRequireDefault(__webpack_require__(/*! ./props/alert.js */ 71));
-var _avatar = _interopRequireDefault(__webpack_require__(/*! ./props/avatar */ 72));
-var _avatarGroup = _interopRequireDefault(__webpack_require__(/*! ./props/avatarGroup */ 73));
-var _backtop = _interopRequireDefault(__webpack_require__(/*! ./props/backtop */ 74));
-var _badge = _interopRequireDefault(__webpack_require__(/*! ./props/badge */ 75));
-var _button = _interopRequireDefault(__webpack_require__(/*! ./props/button */ 76));
-var _calendar = _interopRequireDefault(__webpack_require__(/*! ./props/calendar */ 77));
-var _carKeyboard = _interopRequireDefault(__webpack_require__(/*! ./props/carKeyboard */ 78));
-var _cell = _interopRequireDefault(__webpack_require__(/*! ./props/cell */ 79));
-var _cellGroup = _interopRequireDefault(__webpack_require__(/*! ./props/cellGroup */ 80));
-var _checkbox = _interopRequireDefault(__webpack_require__(/*! ./props/checkbox */ 81));
-var _checkboxGroup = _interopRequireDefault(__webpack_require__(/*! ./props/checkboxGroup */ 82));
-var _circleProgress = _interopRequireDefault(__webpack_require__(/*! ./props/circleProgress */ 83));
-var _code = _interopRequireDefault(__webpack_require__(/*! ./props/code */ 84));
-var _codeInput = _interopRequireDefault(__webpack_require__(/*! ./props/codeInput */ 85));
-var _col = _interopRequireDefault(__webpack_require__(/*! ./props/col */ 86));
-var _collapse = _interopRequireDefault(__webpack_require__(/*! ./props/collapse */ 87));
-var _collapseItem = _interopRequireDefault(__webpack_require__(/*! ./props/collapseItem */ 88));
-var _columnNotice = _interopRequireDefault(__webpack_require__(/*! ./props/columnNotice */ 89));
-var _countDown = _interopRequireDefault(__webpack_require__(/*! ./props/countDown */ 90));
-var _countTo = _interopRequireDefault(__webpack_require__(/*! ./props/countTo */ 91));
-var _datetimePicker = _interopRequireDefault(__webpack_require__(/*! ./props/datetimePicker */ 92));
-var _divider = _interopRequireDefault(__webpack_require__(/*! ./props/divider */ 93));
-var _empty = _interopRequireDefault(__webpack_require__(/*! ./props/empty */ 94));
-var _form = _interopRequireDefault(__webpack_require__(/*! ./props/form */ 95));
-var _formItem = _interopRequireDefault(__webpack_require__(/*! ./props/formItem */ 96));
-var _gap = _interopRequireDefault(__webpack_require__(/*! ./props/gap */ 97));
-var _grid = _interopRequireDefault(__webpack_require__(/*! ./props/grid */ 98));
-var _gridItem = _interopRequireDefault(__webpack_require__(/*! ./props/gridItem */ 99));
-var _icon = _interopRequireDefault(__webpack_require__(/*! ./props/icon */ 100));
-var _image = _interopRequireDefault(__webpack_require__(/*! ./props/image */ 101));
-var _indexAnchor = _interopRequireDefault(__webpack_require__(/*! ./props/indexAnchor */ 102));
-var _indexList = _interopRequireDefault(__webpack_require__(/*! ./props/indexList */ 103));
-var _input = _interopRequireDefault(__webpack_require__(/*! ./props/input */ 104));
-var _keyboard = _interopRequireDefault(__webpack_require__(/*! ./props/keyboard */ 105));
-var _line = _interopRequireDefault(__webpack_require__(/*! ./props/line */ 106));
-var _lineProgress = _interopRequireDefault(__webpack_require__(/*! ./props/lineProgress */ 107));
-var _link = _interopRequireDefault(__webpack_require__(/*! ./props/link */ 108));
-var _list = _interopRequireDefault(__webpack_require__(/*! ./props/list */ 109));
-var _listItem = _interopRequireDefault(__webpack_require__(/*! ./props/listItem */ 110));
-var _loadingIcon = _interopRequireDefault(__webpack_require__(/*! ./props/loadingIcon */ 111));
-var _loadingPage = _interopRequireDefault(__webpack_require__(/*! ./props/loadingPage */ 112));
-var _loadmore = _interopRequireDefault(__webpack_require__(/*! ./props/loadmore */ 113));
-var _modal = _interopRequireDefault(__webpack_require__(/*! ./props/modal */ 114));
-var _navbar = _interopRequireDefault(__webpack_require__(/*! ./props/navbar */ 115));
-var _noNetwork = _interopRequireDefault(__webpack_require__(/*! ./props/noNetwork */ 117));
-var _noticeBar = _interopRequireDefault(__webpack_require__(/*! ./props/noticeBar */ 118));
-var _notify = _interopRequireDefault(__webpack_require__(/*! ./props/notify */ 119));
-var _numberBox = _interopRequireDefault(__webpack_require__(/*! ./props/numberBox */ 120));
-var _numberKeyboard = _interopRequireDefault(__webpack_require__(/*! ./props/numberKeyboard */ 121));
-var _overlay = _interopRequireDefault(__webpack_require__(/*! ./props/overlay */ 122));
-var _parse = _interopRequireDefault(__webpack_require__(/*! ./props/parse */ 123));
-var _picker = _interopRequireDefault(__webpack_require__(/*! ./props/picker */ 124));
-var _popup = _interopRequireDefault(__webpack_require__(/*! ./props/popup */ 125));
-var _radio = _interopRequireDefault(__webpack_require__(/*! ./props/radio */ 126));
-var _radioGroup = _interopRequireDefault(__webpack_require__(/*! ./props/radioGroup */ 127));
-var _rate = _interopRequireDefault(__webpack_require__(/*! ./props/rate */ 128));
-var _readMore = _interopRequireDefault(__webpack_require__(/*! ./props/readMore */ 129));
-var _row = _interopRequireDefault(__webpack_require__(/*! ./props/row */ 130));
-var _rowNotice = _interopRequireDefault(__webpack_require__(/*! ./props/rowNotice */ 131));
-var _scrollList = _interopRequireDefault(__webpack_require__(/*! ./props/scrollList */ 132));
-var _search = _interopRequireDefault(__webpack_require__(/*! ./props/search */ 133));
-var _section = _interopRequireDefault(__webpack_require__(/*! ./props/section */ 134));
-var _skeleton = _interopRequireDefault(__webpack_require__(/*! ./props/skeleton */ 135));
-var _slider = _interopRequireDefault(__webpack_require__(/*! ./props/slider */ 136));
-var _statusBar = _interopRequireDefault(__webpack_require__(/*! ./props/statusBar */ 137));
-var _steps = _interopRequireDefault(__webpack_require__(/*! ./props/steps */ 138));
-var _stepsItem = _interopRequireDefault(__webpack_require__(/*! ./props/stepsItem */ 139));
-var _sticky = _interopRequireDefault(__webpack_require__(/*! ./props/sticky */ 140));
-var _subsection = _interopRequireDefault(__webpack_require__(/*! ./props/subsection */ 141));
-var _swipeAction = _interopRequireDefault(__webpack_require__(/*! ./props/swipeAction */ 142));
-var _swipeActionItem = _interopRequireDefault(__webpack_require__(/*! ./props/swipeActionItem */ 143));
-var _swiper = _interopRequireDefault(__webpack_require__(/*! ./props/swiper */ 144));
-var _swipterIndicator = _interopRequireDefault(__webpack_require__(/*! ./props/swipterIndicator */ 145));
-var _switch2 = _interopRequireDefault(__webpack_require__(/*! ./props/switch */ 146));
-var _tabbar = _interopRequireDefault(__webpack_require__(/*! ./props/tabbar */ 147));
-var _tabbarItem = _interopRequireDefault(__webpack_require__(/*! ./props/tabbarItem */ 148));
-var _tabs = _interopRequireDefault(__webpack_require__(/*! ./props/tabs */ 149));
-var _tag = _interopRequireDefault(__webpack_require__(/*! ./props/tag */ 150));
-var _text = _interopRequireDefault(__webpack_require__(/*! ./props/text */ 151));
-var _textarea = _interopRequireDefault(__webpack_require__(/*! ./props/textarea */ 152));
-var _toast = _interopRequireDefault(__webpack_require__(/*! ./props/toast */ 153));
-var _toolbar = _interopRequireDefault(__webpack_require__(/*! ./props/toolbar */ 154));
-var _tooltip = _interopRequireDefault(__webpack_require__(/*! ./props/tooltip */ 155));
-var _transition = _interopRequireDefault(__webpack_require__(/*! ./props/transition */ 156));
-var _upload = _interopRequireDefault(__webpack_require__(/*! ./props/upload */ 157));
+var _config = _interopRequireDefault(__webpack_require__(/*! ./config */ 69));
+var _actionSheet = _interopRequireDefault(__webpack_require__(/*! ./props/actionSheet.js */ 71));
+var _album = _interopRequireDefault(__webpack_require__(/*! ./props/album.js */ 72));
+var _alert = _interopRequireDefault(__webpack_require__(/*! ./props/alert.js */ 73));
+var _avatar = _interopRequireDefault(__webpack_require__(/*! ./props/avatar */ 74));
+var _avatarGroup = _interopRequireDefault(__webpack_require__(/*! ./props/avatarGroup */ 75));
+var _backtop = _interopRequireDefault(__webpack_require__(/*! ./props/backtop */ 76));
+var _badge = _interopRequireDefault(__webpack_require__(/*! ./props/badge */ 77));
+var _button = _interopRequireDefault(__webpack_require__(/*! ./props/button */ 78));
+var _calendar = _interopRequireDefault(__webpack_require__(/*! ./props/calendar */ 79));
+var _carKeyboard = _interopRequireDefault(__webpack_require__(/*! ./props/carKeyboard */ 80));
+var _cell = _interopRequireDefault(__webpack_require__(/*! ./props/cell */ 81));
+var _cellGroup = _interopRequireDefault(__webpack_require__(/*! ./props/cellGroup */ 82));
+var _checkbox = _interopRequireDefault(__webpack_require__(/*! ./props/checkbox */ 83));
+var _checkboxGroup = _interopRequireDefault(__webpack_require__(/*! ./props/checkboxGroup */ 84));
+var _circleProgress = _interopRequireDefault(__webpack_require__(/*! ./props/circleProgress */ 85));
+var _code = _interopRequireDefault(__webpack_require__(/*! ./props/code */ 86));
+var _codeInput = _interopRequireDefault(__webpack_require__(/*! ./props/codeInput */ 87));
+var _col = _interopRequireDefault(__webpack_require__(/*! ./props/col */ 88));
+var _collapse = _interopRequireDefault(__webpack_require__(/*! ./props/collapse */ 89));
+var _collapseItem = _interopRequireDefault(__webpack_require__(/*! ./props/collapseItem */ 90));
+var _columnNotice = _interopRequireDefault(__webpack_require__(/*! ./props/columnNotice */ 91));
+var _countDown = _interopRequireDefault(__webpack_require__(/*! ./props/countDown */ 92));
+var _countTo = _interopRequireDefault(__webpack_require__(/*! ./props/countTo */ 93));
+var _datetimePicker = _interopRequireDefault(__webpack_require__(/*! ./props/datetimePicker */ 94));
+var _divider = _interopRequireDefault(__webpack_require__(/*! ./props/divider */ 95));
+var _empty = _interopRequireDefault(__webpack_require__(/*! ./props/empty */ 96));
+var _form = _interopRequireDefault(__webpack_require__(/*! ./props/form */ 97));
+var _formItem = _interopRequireDefault(__webpack_require__(/*! ./props/formItem */ 98));
+var _gap = _interopRequireDefault(__webpack_require__(/*! ./props/gap */ 99));
+var _grid = _interopRequireDefault(__webpack_require__(/*! ./props/grid */ 100));
+var _gridItem = _interopRequireDefault(__webpack_require__(/*! ./props/gridItem */ 101));
+var _icon = _interopRequireDefault(__webpack_require__(/*! ./props/icon */ 102));
+var _image = _interopRequireDefault(__webpack_require__(/*! ./props/image */ 103));
+var _indexAnchor = _interopRequireDefault(__webpack_require__(/*! ./props/indexAnchor */ 104));
+var _indexList = _interopRequireDefault(__webpack_require__(/*! ./props/indexList */ 105));
+var _input = _interopRequireDefault(__webpack_require__(/*! ./props/input */ 106));
+var _keyboard = _interopRequireDefault(__webpack_require__(/*! ./props/keyboard */ 107));
+var _line = _interopRequireDefault(__webpack_require__(/*! ./props/line */ 108));
+var _lineProgress = _interopRequireDefault(__webpack_require__(/*! ./props/lineProgress */ 109));
+var _link = _interopRequireDefault(__webpack_require__(/*! ./props/link */ 110));
+var _list = _interopRequireDefault(__webpack_require__(/*! ./props/list */ 111));
+var _listItem = _interopRequireDefault(__webpack_require__(/*! ./props/listItem */ 112));
+var _loadingIcon = _interopRequireDefault(__webpack_require__(/*! ./props/loadingIcon */ 113));
+var _loadingPage = _interopRequireDefault(__webpack_require__(/*! ./props/loadingPage */ 114));
+var _loadmore = _interopRequireDefault(__webpack_require__(/*! ./props/loadmore */ 115));
+var _modal = _interopRequireDefault(__webpack_require__(/*! ./props/modal */ 116));
+var _navbar = _interopRequireDefault(__webpack_require__(/*! ./props/navbar */ 117));
+var _noNetwork = _interopRequireDefault(__webpack_require__(/*! ./props/noNetwork */ 119));
+var _noticeBar = _interopRequireDefault(__webpack_require__(/*! ./props/noticeBar */ 120));
+var _notify = _interopRequireDefault(__webpack_require__(/*! ./props/notify */ 121));
+var _numberBox = _interopRequireDefault(__webpack_require__(/*! ./props/numberBox */ 122));
+var _numberKeyboard = _interopRequireDefault(__webpack_require__(/*! ./props/numberKeyboard */ 123));
+var _overlay = _interopRequireDefault(__webpack_require__(/*! ./props/overlay */ 124));
+var _parse = _interopRequireDefault(__webpack_require__(/*! ./props/parse */ 125));
+var _picker = _interopRequireDefault(__webpack_require__(/*! ./props/picker */ 126));
+var _popup = _interopRequireDefault(__webpack_require__(/*! ./props/popup */ 127));
+var _radio = _interopRequireDefault(__webpack_require__(/*! ./props/radio */ 128));
+var _radioGroup = _interopRequireDefault(__webpack_require__(/*! ./props/radioGroup */ 129));
+var _rate = _interopRequireDefault(__webpack_require__(/*! ./props/rate */ 130));
+var _readMore = _interopRequireDefault(__webpack_require__(/*! ./props/readMore */ 131));
+var _row = _interopRequireDefault(__webpack_require__(/*! ./props/row */ 132));
+var _rowNotice = _interopRequireDefault(__webpack_require__(/*! ./props/rowNotice */ 133));
+var _scrollList = _interopRequireDefault(__webpack_require__(/*! ./props/scrollList */ 134));
+var _search = _interopRequireDefault(__webpack_require__(/*! ./props/search */ 135));
+var _section = _interopRequireDefault(__webpack_require__(/*! ./props/section */ 136));
+var _skeleton = _interopRequireDefault(__webpack_require__(/*! ./props/skeleton */ 137));
+var _slider = _interopRequireDefault(__webpack_require__(/*! ./props/slider */ 138));
+var _statusBar = _interopRequireDefault(__webpack_require__(/*! ./props/statusBar */ 139));
+var _steps = _interopRequireDefault(__webpack_require__(/*! ./props/steps */ 140));
+var _stepsItem = _interopRequireDefault(__webpack_require__(/*! ./props/stepsItem */ 141));
+var _sticky = _interopRequireDefault(__webpack_require__(/*! ./props/sticky */ 142));
+var _subsection = _interopRequireDefault(__webpack_require__(/*! ./props/subsection */ 143));
+var _swipeAction = _interopRequireDefault(__webpack_require__(/*! ./props/swipeAction */ 144));
+var _swipeActionItem = _interopRequireDefault(__webpack_require__(/*! ./props/swipeActionItem */ 145));
+var _swiper = _interopRequireDefault(__webpack_require__(/*! ./props/swiper */ 146));
+var _swipterIndicator = _interopRequireDefault(__webpack_require__(/*! ./props/swipterIndicator */ 147));
+var _switch2 = _interopRequireDefault(__webpack_require__(/*! ./props/switch */ 148));
+var _tabbar = _interopRequireDefault(__webpack_require__(/*! ./props/tabbar */ 149));
+var _tabbarItem = _interopRequireDefault(__webpack_require__(/*! ./props/tabbarItem */ 150));
+var _tabs = _interopRequireDefault(__webpack_require__(/*! ./props/tabs */ 151));
+var _tag = _interopRequireDefault(__webpack_require__(/*! ./props/tag */ 152));
+var _text = _interopRequireDefault(__webpack_require__(/*! ./props/text */ 153));
+var _textarea = _interopRequireDefault(__webpack_require__(/*! ./props/textarea */ 154));
+var _toast = _interopRequireDefault(__webpack_require__(/*! ./props/toast */ 155));
+var _toolbar = _interopRequireDefault(__webpack_require__(/*! ./props/toolbar */ 156));
+var _tooltip = _interopRequireDefault(__webpack_require__(/*! ./props/tooltip */ 157));
+var _transition = _interopRequireDefault(__webpack_require__(/*! ./props/transition */ 158));
+var _upload = _interopRequireDefault(__webpack_require__(/*! ./props/upload */ 159));
 function ownKeys(object, enumerableOnly) { var keys = Object.keys(object); if (Object.getOwnPropertySymbols) { var symbols = Object.getOwnPropertySymbols(object); enumerableOnly && (symbols = symbols.filter(function (sym) { return Object.getOwnPropertyDescriptor(object, sym).enumerable; })), keys.push.apply(keys, symbols); } return keys; }
 function _objectSpread(target) { for (var i = 1; i < arguments.length; i++) { var source = null != arguments[i] ? arguments[i] : {}; i % 2 ? ownKeys(Object(source), !0).forEach(function (key) { (0, _defineProperty2.default)(target, key, source[key]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(target, Object.getOwnPropertyDescriptors(source)) : ownKeys(Object(source)).forEach(function (key) { Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key)); }); } return target; }
 var color = _config.default.color;
@@ -16578,10 +17068,10 @@ var _default = _objectSpread(_objectSpread(_objectSpread(_objectSpread(_objectSp
 exports.default = _default;
 
 /***/ }),
-/* 69 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/actionSheet.js ***!
-  \*************************************************************************************/
+/* 71 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/actionSheet.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16622,10 +17112,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 70 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/album.js ***!
-  \*******************************************************************************/
+/* 72 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/album.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16666,10 +17156,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 71 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/alert.js ***!
-  \*******************************************************************************/
+/* 73 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/alert.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16705,10 +17195,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 72 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/avatar.js ***!
-  \********************************************************************************/
+/* 74 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/avatar.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16750,10 +17240,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 73 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/avatarGroup.js ***!
-  \*************************************************************************************/
+/* 75 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/avatarGroup.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16792,10 +17282,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 74 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/backtop.js ***!
-  \*********************************************************************************/
+/* 76 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/backtop.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16838,10 +17328,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 75 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/badge.js ***!
-  \*******************************************************************************/
+/* 77 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/badge.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16884,10 +17374,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 76 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/button.js ***!
-  \********************************************************************************/
+/* 78 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/button.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -16943,10 +17433,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 77 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/calendar.js ***!
-  \**********************************************************************************/
+/* 79 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/calendar.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17006,10 +17496,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 78 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/carKeyboard.js ***!
-  \*************************************************************************************/
+/* 80 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/carKeyboard.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17038,10 +17528,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 79 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/cell.js ***!
-  \******************************************************************************/
+/* 81 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/cell.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17090,10 +17580,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 80 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/cellGroup.js ***!
-  \***********************************************************************************/
+/* 82 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/cellGroup.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17124,10 +17614,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 81 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/checkbox.js ***!
-  \**********************************************************************************/
+/* 83 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/checkbox.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17168,10 +17658,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 82 */
-/*!***************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/checkboxGroup.js ***!
-  \***************************************************************************************/
+/* 84 */
+/*!***********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/checkboxGroup.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17216,10 +17706,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 83 */
-/*!****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/circleProgress.js ***!
-  \****************************************************************************************/
+/* 85 */
+/*!************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/circleProgress.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17248,10 +17738,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 84 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/code.js ***!
-  \******************************************************************************/
+/* 86 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/code.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17285,10 +17775,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 85 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/codeInput.js ***!
-  \***********************************************************************************/
+/* 87 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/codeInput.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17331,10 +17821,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 86 */
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/col.js ***!
-  \*****************************************************************************/
+/* 88 */
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/col.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17367,10 +17857,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 87 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/collapse.js ***!
-  \**********************************************************************************/
+/* 89 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/collapse.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17401,10 +17891,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 88 */
-/*!**************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/collapseItem.js ***!
-  \**************************************************************************************/
+/* 90 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/collapseItem.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17443,10 +17933,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 89 */
-/*!**************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/columnNotice.js ***!
-  \**************************************************************************************/
+/* 91 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/columnNotice.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17484,10 +17974,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 90 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/countDown.js ***!
-  \***********************************************************************************/
+/* 92 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/countDown.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17519,10 +18009,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 91 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/countTo.js ***!
-  \*********************************************************************************/
+/* 93 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/countTo.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17561,10 +18051,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 92 */
-/*!****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/datetimePicker.js ***!
-  \****************************************************************************************/
+/* 94 */
+/*!************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/datetimePicker.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17616,10 +18106,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 93 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/divider.js ***!
-  \*********************************************************************************/
+/* 95 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/divider.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17655,10 +18145,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 94 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/empty.js ***!
-  \*******************************************************************************/
+/* 96 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/empty.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17697,10 +18187,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 95 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/form.js ***!
-  \******************************************************************************/
+/* 97 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/form.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17742,10 +18232,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 96 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/formItem.js ***!
-  \**********************************************************************************/
+/* 98 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/formItem.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17782,10 +18272,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 97 */
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/gap.js ***!
-  \*****************************************************************************/
+/* 99 */
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/gap.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17818,10 +18308,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 98 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/grid.js ***!
-  \******************************************************************************/
+/* 100 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/grid.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17852,10 +18342,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 99 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/gridItem.js ***!
-  \**********************************************************************************/
+/* 101 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/gridItem.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17885,10 +18375,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 100 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/icon.js ***!
-  \******************************************************************************/
+/* 102 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/icon.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17900,7 +18390,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 67));
+var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 69));
 /*
  * @Author       : LQ
  * @Description  :
@@ -17937,10 +18427,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 101 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/image.js ***!
-  \*******************************************************************************/
+/* 103 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/image.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -17984,10 +18474,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 102 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/indexAnchor.js ***!
-  \*************************************************************************************/
+/* 104 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/indexAnchor.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18020,10 +18510,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 103 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/indexList.js ***!
-  \***********************************************************************************/
+/* 105 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/indexList.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18058,10 +18548,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 104 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/input.js ***!
-  \*******************************************************************************/
+/* 106 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/input.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18123,10 +18613,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 105 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/keyboard.js ***!
-  \**********************************************************************************/
+/* 107 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/keyboard.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18170,10 +18660,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 106 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/line.js ***!
-  \******************************************************************************/
+/* 108 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/line.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18207,10 +18697,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 107 */
-/*!**************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/lineProgress.js ***!
-  \**************************************************************************************/
+/* 109 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/lineProgress.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18243,10 +18733,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 108 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/link.js ***!
-  \******************************************************************************/
+/* 110 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/link.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18258,7 +18748,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 67));
+var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 69));
 /*
  * @Author       : LQ
  * @Description  :
@@ -18285,10 +18775,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 109 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/list.js ***!
-  \******************************************************************************/
+/* 111 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/list.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18330,10 +18820,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 110 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/listItem.js ***!
-  \**********************************************************************************/
+/* 112 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/listItem.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18362,10 +18852,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 111 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/loadingIcon.js ***!
-  \*************************************************************************************/
+/* 113 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/loadingIcon.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18377,7 +18867,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 67));
+var _config = _interopRequireDefault(__webpack_require__(/*! ../config */ 69));
 /*
  * @Author       : LQ
  * @Description  :
@@ -18408,10 +18898,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 112 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/loadingPage.js ***!
-  \*************************************************************************************/
+/* 114 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/loadingPage.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18448,10 +18938,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 113 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/loadmore.js ***!
-  \**********************************************************************************/
+/* 115 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/loadmore.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18497,10 +18987,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 114 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/modal.js ***!
-  \*******************************************************************************/
+/* 116 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/modal.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18544,10 +19034,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 115 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/navbar.js ***!
-  \********************************************************************************/
+/* 117 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/navbar.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18559,7 +19049,7 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _color = _interopRequireDefault(__webpack_require__(/*! ../color */ 116));
+var _color = _interopRequireDefault(__webpack_require__(/*! ../color */ 118));
 /*
  * @Author       : LQ
  * @Description  :
@@ -18593,10 +19083,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 116 */
-/*!*************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/color.js ***!
-  \*************************************************************************/
+/* 118 */
+/*!*********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/color.js ***!
+  \*********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18626,10 +19116,10 @@ var _default = color;
 exports.default = _default;
 
 /***/ }),
-/* 117 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/noNetwork.js ***!
-  \***********************************************************************************/
+/* 119 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/noNetwork.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18660,10 +19150,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 118 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/noticeBar.js ***!
-  \***********************************************************************************/
+/* 120 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/noticeBar.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18706,10 +19196,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 119 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/notify.js ***!
-  \********************************************************************************/
+/* 121 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/notify.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18745,10 +19235,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 120 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/numberBox.js ***!
-  \***********************************************************************************/
+/* 122 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/numberBox.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18797,10 +19287,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 121 */
-/*!****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/numberKeyboard.js ***!
-  \****************************************************************************************/
+/* 123 */
+/*!************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/numberKeyboard.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18831,10 +19321,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 122 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/overlay.js ***!
-  \*********************************************************************************/
+/* 124 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/overlay.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18866,10 +19356,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 123 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/parse.js ***!
-  \*******************************************************************************/
+/* 125 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/parse.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18905,10 +19395,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 124 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/picker.js ***!
-  \********************************************************************************/
+/* 126 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/picker.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -18955,10 +19445,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 125 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/popup.js ***!
-  \*******************************************************************************/
+/* 127 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/popup.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19001,10 +19491,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 126 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/radio.js ***!
-  \*******************************************************************************/
+/* 128 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/radio.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19045,10 +19535,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 127 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/radioGroup.js ***!
-  \************************************************************************************/
+/* 129 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/radioGroup.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19092,10 +19582,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 128 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/rate.js ***!
-  \******************************************************************************/
+/* 130 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/rate.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19135,10 +19625,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 129 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/readMore.js ***!
-  \**********************************************************************************/
+/* 131 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/readMore.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19174,10 +19664,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 130 */
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/row.js ***!
-  \*****************************************************************************/
+/* 132 */
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/row.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19208,10 +19698,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 131 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/rowNotice.js ***!
-  \***********************************************************************************/
+/* 133 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/rowNotice.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19246,10 +19736,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 132 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/scrollList.js ***!
-  \************************************************************************************/
+/* 134 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/scrollList.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19283,10 +19773,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 133 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/search.js ***!
-  \********************************************************************************/
+/* 135 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/search.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19341,10 +19831,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 134 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/section.js ***!
-  \*********************************************************************************/
+/* 136 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/section.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19382,10 +19872,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 135 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/skeleton.js ***!
-  \**********************************************************************************/
+/* 137 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/skeleton.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19424,10 +19914,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 136 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/slider.js ***!
-  \********************************************************************************/
+/* 138 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/slider.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19466,10 +19956,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 137 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/statusBar.js ***!
-  \***********************************************************************************/
+/* 139 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/statusBar.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19498,10 +19988,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 138 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/steps.js ***!
-  \*******************************************************************************/
+/* 140 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/steps.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19536,10 +20026,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 139 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/stepsItem.js ***!
-  \***********************************************************************************/
+/* 141 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/stepsItem.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19571,10 +20061,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 140 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/sticky.js ***!
-  \********************************************************************************/
+/* 142 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/sticky.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19608,10 +20098,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 141 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/subsection.js ***!
-  \************************************************************************************/
+/* 143 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/subsection.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19648,10 +20138,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 142 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/swipeAction.js ***!
-  \*************************************************************************************/
+/* 144 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/swipeAction.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19680,10 +20170,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 143 */
-/*!*****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/swipeActionItem.js ***!
-  \*****************************************************************************************/
+/* 145 */
+/*!*************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/swipeActionItem.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19718,10 +20208,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 144 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/swiper.js ***!
-  \********************************************************************************/
+/* 146 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/swiper.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19775,10 +20265,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 145 */
-/*!******************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/swipterIndicator.js ***!
-  \******************************************************************************************/
+/* 147 */
+/*!**************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/swipterIndicator.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19811,10 +20301,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 146 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/switch.js ***!
-  \********************************************************************************/
+/* 148 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/switch.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19852,10 +20342,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 147 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/tabbar.js ***!
-  \********************************************************************************/
+/* 149 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/tabbar.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19891,10 +20381,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 148 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/tabbarItem.js ***!
-  \************************************************************************************/
+/* 150 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/tabbarItem.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19928,10 +20418,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 149 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/tabs.js ***!
-  \******************************************************************************/
+/* 151 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/tabs.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -19985,10 +20475,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 150 */
-/*!*****************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/tag.js ***!
-  \*****************************************************************************/
+/* 152 */
+/*!*************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/tag.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20031,10 +20521,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 151 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/text.js ***!
-  \******************************************************************************/
+/* 153 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/text.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20087,10 +20577,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 152 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/textarea.js ***!
-  \**********************************************************************************/
+/* 154 */
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/textarea.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20140,10 +20630,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 153 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/toast.js ***!
-  \*******************************************************************************/
+/* 155 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/toast.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20186,10 +20676,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 154 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/toolbar.js ***!
-  \*********************************************************************************/
+/* 156 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/toolbar.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20223,10 +20713,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 155 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/tooltip.js ***!
-  \*********************************************************************************/
+/* 157 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/tooltip.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20267,10 +20757,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 156 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/transition.js ***!
-  \************************************************************************************/
+/* 158 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/transition.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20302,10 +20792,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 157 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/props/upload.js ***!
-  \********************************************************************************/
+/* 159 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/props/upload.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20361,10 +20851,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 158 */
-/*!**************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/config/zIndex.js ***!
-  \**************************************************************************/
+/* 160 */
+/*!**********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/config/zIndex.js ***!
+  \**********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20397,10 +20887,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 159 */
-/*!******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/function/platform.js ***!
-  \******************************************************************************/
+/* 161 */
+/*!**************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/function/platform.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20427,10 +20917,10 @@ var _default = platform;
 exports.default = _default;
 
 /***/ }),
-/* 160 */
-/*!*******************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/request/index.js ***!
-  \*******************************************************************/
+/* 162 */
+/*!***************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/request/index.js ***!
+  \***************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20442,11 +20932,12 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 57));
-var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 59));
-var _api = _interopRequireDefault(__webpack_require__(/*! ./api.js */ 161));
-var _env = __webpack_require__(/*! @/env.js */ 34);
-var _index = _interopRequireDefault(__webpack_require__(/*! @/common/store/index.js */ 162));
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 59));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 61));
+var _api = _interopRequireDefault(__webpack_require__(/*! ./api.js */ 163));
+var _config = _interopRequireDefault(__webpack_require__(/*! ../../utils/config.js */ 30));
+var _env = __webpack_require__(/*! @/env.js */ 36);
+var _index = _interopRequireDefault(__webpack_require__(/*! @/common/store/index.js */ 164));
 // 组装接口路径
 var getApiPath = function getApiPath(path) {
   var apiArray = path.split("."),
@@ -20460,7 +20951,17 @@ var getApiPath = function getApiPath(path) {
 // 发起请求的函数
 var request = function request(path, data) {
   var error = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : true;
-  if (!_env.BASE_URL) {
+  var config = {
+    'default': '',
+    'MP-WEIXIN': _config.default.MPWEIXIN //线上测试
+    // 其他平台的配置可以在这里添加
+  };
+
+  // 根据当前平台获取对应的 BASE_URL
+  var platform = 'MP-WEIXIN'; // 当前平台，这里以 MP-WEIXIN 为例
+  var BASE_URL = config[platform] || config['default'];
+  console.log('BASE_URL:', BASE_URL);
+  if (!BASE_URL) {
     uni.showModal({
       title: '未检测到域名地址，请联系管理员'
     });
@@ -20468,55 +20969,66 @@ var request = function request(path, data) {
   }
   var api = getApiPath(path);
   if (!api) throw "\u63A5\u53E3\u672A\u5B9A\u4E49, \u5DF2\u963B\u6B62\u6B64\u6B21API\u8BF7\u6C42";
-  var url = _env.BASE_URL + api.url,
+  var url = BASE_URL + api.url,
     method = api.method;
   // 通过Promise封装请求, 返回异步请求结果
   return new Promise( /*#__PURE__*/function () {
     var _ref = (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee(resolve, reject) {
+      var sysOrgCode, tenantId;
       return _regenerator.default.wrap(function _callee$(_context) {
         while (1) {
           switch (_context.prev = _context.next) {
             case 0:
+              sysOrgCode = uni.getStorageSync('sysOrgCode');
+              tenantId = uni.getStorageSync('tenantId');
               uni.request({
                 url: url,
                 data: data,
                 method: method,
                 header: {
-                  'Content-Type': method === 'GET' ? 'application/json' : 'application/x-www-form-urlencoded',
-                  'Token': _index.default.state.user.token || '',
-                  'Sign': _env.SIGN || ''
+                  // 'sysOrgCode': sysOrgCode,
+                  // 'tenantId': tenantId,
+                  // 'Content-Type': method === 'GET' ? 'application/json' :
+                  // 	'application/json; charset=UTF-8',
+                  // 'Token': store.state.user.token || '',
+                  // 'Sign': SIGN || '',
+                  'X-Tenant-Id': uni.getStorageSync('tenantId')
+                  // 'X-Access-Token': uni.getStorageSync('tenantId')
                 },
+
                 success: function success(res) {
-                  if (res.statusCode === 200) {
-                    if (res.data.code != 1 && res.data.code != 1314 && error) {
-                      uni.showToast({
-                        title: res.data.msg || "error => ".concat(_env.BASE_URL || 'NULL', " => ").concat(_env.SIGN || 'NULL'),
-                        icon: 'none',
-                        mask: true,
-                        duration: 3000
-                      });
-                    }
-                  } else if (res.statusCode === 401) {
-                    if (res.data.code === 401) {
-                      _index.default.dispatch('user/logout');
-                      uni.showModal({
-                        title: '系统提示',
-                        content: '本操作需要您进行登录验证',
-                        success: function success(res) {
-                          if (res.confirm) {
-                            uni.navigateTo({
-                              url: '/pages/login/login'
-                            });
-                          }
-                        }
-                      });
-                    }
-                  } else {
-                    uni.showToast({
-                      title: res.statusCode.toString(),
-                      icon: 'none'
-                    });
-                  }
+                  // if(res.statusCode === 200) {
+                  // 	if(res.data.code != 1 && res.data.code != 1314 && error) {
+                  // 		uni.showToast({
+                  // 			title: res.data.msg || `error => ${BASE_URL || 'NULL'} => ${SIGN || 'NULL'}`,
+                  // 			icon: 'none',
+                  // 			mask: true,
+                  // 			duration: 3000
+                  // 		})
+                  // 	}
+                  // } else if (res.statusCode === 401){
+                  // 	if(res.data.code === 401) {
+                  // 		store.dispatch('user/logout')
+
+                  // 		uni.showModal({
+                  // 			title: '系统提示',
+                  // 			content: '本操作需要您进行登录验证',
+                  // 			success: res => {
+                  // 				if(res.confirm) {
+                  // 					uni.navigateTo({
+                  // 						url: '/pages/login/login'
+                  // 					})
+                  // 				}
+                  // 			}
+                  // 		})
+                  // 	}
+                  // } else {
+                  // 	uni.showToast({
+                  // 		title: res.statusCode.toString(),
+                  // 		icon: 'none'
+                  // 	})
+                  // }
+
                   resolve(res.data);
                 },
                 fail: function fail(err) {
@@ -20525,14 +21037,14 @@ var request = function request(path, data) {
                     icon: 'none',
                     duration: 3000
                   });
-                  // uni.showToast({
-                  // 	title: `服务器开小差 => ${BASE_URL || 'NULL'} => ${SIGN || 'NULL'}`,
-                  // 	icon: 'none'
-                  // })
+                  uni.showToast({
+                    title: "\u670D\u52A1\u5668\u5F00\u5C0F\u5DEE => ".concat(BASE_URL || 'NULL', " => ").concat(_env.SIGN || 'NULL'),
+                    icon: 'none'
+                  });
                   reject(err);
                 }
               });
-            case 1:
+            case 3:
             case "end":
               return _context.stop();
           }
@@ -20549,10 +21061,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 161 */
-/*!*****************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/request/api.js ***!
-  \*****************************************************************/
+/* 163 */
+/*!*************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/request/api.js ***!
+  \*************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20566,6 +21078,11 @@ exports.default = void 0;
 var api = {
   // 公用
   common: {
+    allocatProgram: {
+      url: '/api/wxApi/allocatProgram',
+      method: 'GET',
+      desc: '小程序信息查询'
+    },
     init: {
       url: '/addons/drama/index/init',
       method: 'GET',
@@ -20615,46 +21132,47 @@ var api = {
   // 登录
   login: {
     wxmpLogin: {
-      url: '/addons/drama/user/wxMinilogin',
-      method: 'POST',
+      url: '/api/wxApi/filmDramaMemberAdd',
+      method: 'GET',
       desc: '微信小程序登录'
-    },
-    accountLogin: {
-      url: '/addons/drama/user/accountLogin',
-      method: 'POST',
-      desc: '账号密码登录'
-    },
-    codeLogin: {
-      url: '/addons/drama/user/smsLogin',
-      method: 'POST',
-      desc: '验证码登录/注册'
-    },
-    register: {
-      url: '/addons/drama/user/smsRegister',
-      method: 'POST',
-      desc: '注册'
-    },
-    forgotPassword: {
-      url: '/addons/drama/user/forgotPwd',
-      method: 'POST',
-      desc: '找回密码'
-    },
-    sendCode: {
-      url: '/addons/drama/sms/send',
-      method: 'POST',
-      desc: '发送验证码'
-    },
-    wxBind: {
-      url: '/addons/drama/user/register',
-      method: 'POST',
-      desc: '微信授权后绑定手机号'
-    },
-    getWxMobile: {
-      url: '/addons/drama/user/getWxPhone',
-      method: 'POST',
-      desc: '获取微信手机号'
     }
+    // accountLogin: {
+    // 	url: '/addons/drama/user/accountLogin',
+    // 	method: 'POST',
+    // 	desc: '账号密码登录'
+    // },
+    // codeLogin: {
+    // 	url: '/addons/drama/user/smsLogin',
+    // 	method: 'POST',
+    // 	desc: '验证码登录/注册'
+    // },
+    // register: {
+    // 	url: '/addons/drama/user/smsRegister',
+    // 	method: 'POST',
+    // 	desc: '注册'
+    // },
+    // forgotPassword: {
+    // 	url: '/addons/drama/user/forgotPwd',
+    // 	method: 'POST',
+    // 	desc: '找回密码'
+    // },
+    // sendCode: {
+    // 	url: '/addons/drama/sms/send',
+    // 	method: 'POST',
+    // 	desc: '发送验证码'
+    // },
+    // wxBind: {
+    // 	url: '/addons/drama/user/register',
+    // 	method: 'POST',
+    // 	desc: '微信授权后绑定手机号'
+    // },
+    // getWxMobile: {
+    // 	url: '/addons/drama/user/getWxPhone',
+    // 	method: 'POST',
+    // 	desc: '获取微信手机号'
+    // }
   },
+
   // 用户
   user: {
     info: {
@@ -20700,15 +21218,20 @@ var api = {
   },
   // 视频
   video: {
-    classify: {
-      url: '/addons/drama/category/index',
+    handpickList: {
+      url: '/api/wxApi/handpickList',
       method: 'GET',
-      desc: '分类'
+      desc: '精选剧集列表'
     },
-    list: {
-      url: '/addons/drama/video/index',
+    classify: {
+      url: '/api/wxApi/filmDlassifyList',
       method: 'GET',
-      desc: '列表'
+      desc: '视频分类列表查询'
+    },
+    filmDramaList: {
+      url: '/api/wxApi/filmDramaList',
+      method: 'GET',
+      desc: '剧目列表查询'
     },
     menu: {
       url: '/addons/drama/video/detail',
@@ -20721,9 +21244,19 @@ var api = {
       desc: '获取视频播放链接'
     },
     recommend: {
-      url: '/addons/drama/video/recommend',
+      url: '/api/wxApi/playLink',
       method: 'GET',
-      desc: '推荐视频'
+      desc: '获取视频'
+    },
+    filmLikeCollectList: {
+      url: '/api/wxApi/filmLikeCollectList',
+      method: 'GET',
+      desc: '获取收藏追剧列表'
+    },
+    filmViewHistoryList: {
+      url: '/api/wxApi/filmViewHistoryList',
+      method: 'GET',
+      desc: '获取观看历史列表'
     },
     addRecord: {
       url: '/addons/drama/video/log',
@@ -20741,9 +21274,105 @@ var api = {
       desc: '获取播放记录'
     },
     likes: {
-      url: '/addons/drama/video/favorite',
+      url: '/api/wxApi/filmDramaSeriesSecond',
       method: 'POST',
       desc: '点赞'
+    }
+  },
+  //微信充值会员、金币
+  wchatapi: {
+    allocatRechargeList: {
+      url: '/api/wxApi/allocatRechargeList',
+      method: 'GET',
+      desc: '查询充值设置'
+    },
+    rechargePackageList: {
+      url: '/api/wxApi/rechargePackageList',
+      method: 'GET',
+      desc: '金币充值套餐列表'
+    },
+    orderAccountRechargeList: {
+      url: '/api/wxApi/orderAccountRechargeList',
+      method: 'GET',
+      desc: '充值余额订单列表'
+    },
+    rechargePackage: {
+      url: '/api/wxApi/rechargePackage',
+      method: 'POST',
+      desc: '金币充值'
+    },
+    vipPackageList: {
+      url: '/api/wxApi/vipPackageList',
+      method: 'GET',
+      desc: '会员充值套餐列表'
+    },
+    rechargeVip: {
+      url: '/api/wxApi/rechargeVip',
+      method: 'POST',
+      desc: '会员充值'
+    },
+    vipEequityList: {
+      url: '/api/wxApi/vipEequityList',
+      method: 'GET',
+      desc: '权益套餐列表'
+    },
+    orderVipRechargeList: {
+      url: '/api/wxApi/orderVipRechargeList',
+      method: 'GET',
+      desc: '充值订单列表'
+    },
+    orderPayRechargeList: {
+      url: '/api/wxApi/orderPayRechargeList',
+      method: 'GET',
+      desc: '消费订单列表'
+    },
+    allocatProgram: {
+      url: '/api/wxApi/allocatProgram',
+      method: 'GET',
+      desc: '小程序信息'
+    },
+    allocatFunctionList: {
+      url: '/api/wxApi/allocatFunctionList',
+      method: 'GET',
+      desc: '功能管理列表'
+    },
+    filmViewHistoryList: {
+      url: '/api/wxApi/filmViewHistoryList',
+      method: 'GET',
+      desc: '历史记录'
+    },
+    filmDramaMember: {
+      url: '/api/wxApi/filmDramaMember',
+      method: 'GET',
+      desc: '会员信息'
+    },
+    allocatProtocolList: {
+      url: '/api/wxApi/allocatProtocolList',
+      method: 'GET',
+      desc: '协议管理列表'
+    },
+    allocatProtocolById: {
+      url: '/api/wxApi/allocatProtocolById',
+      method: 'GET',
+      desc: '协议内容id查询'
+    }
+  },
+  // 虚拟支付
+  virtualPayment: {
+    virtualPaymentNotifyUrl: {
+      url: '/api/wxApi/virtualPaymentNotifyUrl',
+      method: 'POST',
+      desc: '虚拟支付-充值回调'
+    },
+    virtualPaymentPackage: {
+      url: '/api/wxApi/virtualPaymentPackage',
+      method: 'POST',
+      desc: '虚拟支付-充值虚拟币'
+    },
+    virtualPaymentVip: {
+      url: '/api/wxApi/virtualPaymentVip',
+      method: 'POST',
+      desc: '虚拟支付-充值会员'
     }
   },
   // 案例
@@ -20878,16 +21507,62 @@ var api = {
       method: 'GET',
       desc: '提现规则'
     }
+  },
+  // 播放会员充值购买
+  player: {
+    filmDlassifyList: {
+      url: '/api/wxApi/filmDlassifyList',
+      method: 'GET',
+      desc: '分类列表查询'
+    },
+    rechargePackageList: {
+      url: '/api/wxApi/rechargePackageList',
+      method: 'GET',
+      desc: '充值套餐列表'
+    },
+    rechargePackage: {
+      url: '/api/wxApi/rechargePackage',
+      method: 'POST',
+      desc: '购买虚拟币'
+    },
+    filmDramaMember: {
+      url: '/api/wxApi/filmDramaMember',
+      method: 'GET',
+      desc: '查询会员信息'
+    },
+    buyDramaSeries: {
+      url: '/api/wxApi/buyDramaSeries',
+      method: 'POST',
+      desc: '购买剧集'
+    }
+  },
+  // 账户管理
+  accountKeeper: {
+    filmDramaMember: {
+      url: '/api/wxApi/filmDramaMember',
+      method: 'GET',
+      desc: '会员信息查询'
+    },
+    orderVipRechargeList: {
+      url: '/api/wxApi/orderVipRechargeList',
+      method: 'GET',
+      desc: '充值订单列表-充值记录'
+    },
+    orderPayRechargeList: {
+      url: '/api/wxApi/orderPayRechargeList',
+      method: 'GET',
+      desc: '消费订单列表-消费记录'
+    }
   }
 };
 var _default = api;
 exports.default = _default;
 
 /***/ }),
-/* 162 */
-/*!*****************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/store/index.js ***!
-  \*****************************************************************/
+/* 164 */
+/*!*************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/store/index.js ***!
+  \*************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -20900,10 +21575,10 @@ Object.defineProperty(exports, "__esModule", {
 });
 exports.default = void 0;
 var _vue = _interopRequireDefault(__webpack_require__(/*! vue */ 25));
-var _vuex = _interopRequireDefault(__webpack_require__(/*! vuex */ 30));
-var _vuexPersistedstate = _interopRequireDefault(__webpack_require__(/*! vuex-persistedstate */ 163));
+var _vuex = _interopRequireDefault(__webpack_require__(/*! vuex */ 31));
+var _vuexPersistedstate = _interopRequireDefault(__webpack_require__(/*! vuex-persistedstate */ 165));
 _vue.default.use(_vuex.default);
-var modulesFiles = __webpack_require__(164);
+var modulesFiles = __webpack_require__(166);
 var modules = modulesFiles.keys().reduce(function (modules, modulePath) {
   var moduleName = modulePath.replace(/^\.\/(.*)\.\w+$/, "$1");
   var value = modulesFiles(modulePath);
@@ -20945,10 +21620,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 163 */
-/*!***********************************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/node_modules/vuex-persistedstate/dist/vuex-persistedstate.es.js ***!
-  \***********************************************************************************************************/
+/* 165 */
+/*!*******************************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/node_modules/vuex-persistedstate/dist/vuex-persistedstate.es.js ***!
+  \*******************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -21073,16 +21748,16 @@ var _default = a;
 exports.default = _default;
 
 /***/ }),
-/* 164 */
-/*!***************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/store/modules sync \.js$ ***!
-  \***************************************************************************/
+/* 166 */
+/*!***********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/store/modules sync \.js$ ***!
+  \***********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
-	"./app.js": 165,
-	"./user.js": 167
+	"./app.js": 167,
+	"./user.js": 169
 };
 
 
@@ -21103,13 +21778,13 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 164;
+webpackContext.id = 166;
 
 /***/ }),
-/* 165 */
-/*!***********************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/store/modules/app.js ***!
-  \***********************************************************************/
+/* 167 */
+/*!*******************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/store/modules/app.js ***!
+  \*******************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -21121,12 +21796,12 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 57));
-var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 59));
-var _index = _interopRequireDefault(__webpack_require__(/*! common/request/index.js */ 160));
-var _index2 = _interopRequireDefault(__webpack_require__(/*! common/utils/index.js */ 166));
-var _ = _interopRequireDefault(__webpack_require__(/*! .. */ 162));
-var _env = __webpack_require__(/*! @/env.js */ 34);
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 59));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 61));
+var _index = _interopRequireDefault(__webpack_require__(/*! common/request/index.js */ 162));
+var _index2 = _interopRequireDefault(__webpack_require__(/*! common/utils/index.js */ 168));
+var _ = _interopRequireDefault(__webpack_require__(/*! .. */ 164));
+var _env = __webpack_require__(/*! @/env.js */ 36);
 var _default = {
   namespaced: true,
   state: {
@@ -21282,10 +21957,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 166 */
-/*!*****************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/utils/index.js ***!
-  \*****************************************************************/
+/* 168 */
+/*!*************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/utils/index.js ***!
+  \*************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -21499,10 +22174,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 167 */
-/*!************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/common/store/modules/user.js ***!
-  \************************************************************************/
+/* 169 */
+/*!********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/common/store/modules/user.js ***!
+  \********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -21514,11 +22189,11 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 57));
-var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 59));
-var _index = _interopRequireDefault(__webpack_require__(/*! common/request/index.js */ 160));
-var _env = __webpack_require__(/*! @/env.js */ 34);
-var _ = _interopRequireDefault(__webpack_require__(/*! .. */ 162));
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 59));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 61));
+var _index = _interopRequireDefault(__webpack_require__(/*! common/request/index.js */ 162));
+var _env = __webpack_require__(/*! @/env.js */ 36);
+var _ = _interopRequireDefault(__webpack_require__(/*! .. */ 164));
 var _default = {
   namespaced: true,
   state: {
@@ -21624,9 +22299,51 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 168 */,
-/* 169 */,
-/* 170 */,
+/* 170 */
+/*!********************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/utils/postins.js ***!
+  \********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(wx) {
+
+var _interopRequireDefault = __webpack_require__(/*! @babel/runtime/helpers/interopRequireDefault */ 4);
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _config = _interopRequireDefault(__webpack_require__(/*! ./config.js */ 30));
+// global.js
+var PlayerManager = __webpack_require__(/*! ./playerManager.js */ 32);
+var playletPlugin = requirePlugin("playlet-plugin");
+var _default = {
+  install: function install(Vue, options) {
+    // 添加全局方法或属性
+    Vue.prototype.$myGlobalMethod = function (dramaIds) {
+      // console.log('This is a global method!',typeof dramaIds);
+      var srcAppid = _config.default.srcAppid;
+      var dramaId = dramaIds;
+      if (!srcAppid || !dramaId) {
+        wx.showToast({
+          icon: 'none',
+          title: '请输入参数'
+        });
+        return;
+      }
+      PlayerManager.navigateToPlayer({
+        srcAppid: srcAppid,
+        dramaId: dramaId
+        // extParam: encodeURIComponent('a=b&c=d'), // 分享会携带的参数，可自定义
+      });
+    };
+  }
+};
+exports.default = _default;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/wx.js */ 1)["default"]))
+
+/***/ }),
 /* 171 */,
 /* 172 */,
 /* 173 */,
@@ -21899,10 +22616,16 @@ exports.default = _default;
 /* 440 */,
 /* 441 */,
 /* 442 */,
-/* 443 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-icon/icons.js ***!
-  \*******************************************************************************/
+/* 443 */,
+/* 444 */,
+/* 445 */,
+/* 446 */,
+/* 447 */,
+/* 448 */,
+/* 449 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-icon/icons.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22130,10 +22853,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 444 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-icon/props.js ***!
-  \*******************************************************************************/
+/* 450 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-icon/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22237,17 +22960,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 445 */,
-/* 446 */,
-/* 447 */,
-/* 448 */,
-/* 449 */,
-/* 450 */,
 /* 451 */,
-/* 452 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-empty/props.js ***!
-  \********************************************************************************/
+/* 452 */,
+/* 453 */,
+/* 454 */,
+/* 455 */,
+/* 456 */,
+/* 457 */,
+/* 458 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-empty/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22321,17 +23044,527 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 453 */,
-/* 454 */,
-/* 455 */,
-/* 456 */,
-/* 457 */,
-/* 458 */,
 /* 459 */,
-/* 460 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-tabs/props.js ***!
-  \*******************************************************************************/
+/* 460 */,
+/* 461 */,
+/* 462 */,
+/* 463 */,
+/* 464 */,
+/* 465 */,
+/* 466 */
+/*!*******************************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uni_modules/uni-icons/components/uni-icons/uniicons_file_vue.js ***!
+  \*******************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.fontData = void 0;
+var fontData = [{
+  "font_class": "arrow-down",
+  "unicode": "\uE6BE"
+}, {
+  "font_class": "arrow-left",
+  "unicode": "\uE6BC"
+}, {
+  "font_class": "arrow-right",
+  "unicode": "\uE6BB"
+}, {
+  "font_class": "arrow-up",
+  "unicode": "\uE6BD"
+}, {
+  "font_class": "auth",
+  "unicode": "\uE6AB"
+}, {
+  "font_class": "auth-filled",
+  "unicode": "\uE6CC"
+}, {
+  "font_class": "back",
+  "unicode": "\uE6B9"
+}, {
+  "font_class": "bars",
+  "unicode": "\uE627"
+}, {
+  "font_class": "calendar",
+  "unicode": "\uE6A0"
+}, {
+  "font_class": "calendar-filled",
+  "unicode": "\uE6C0"
+}, {
+  "font_class": "camera",
+  "unicode": "\uE65A"
+}, {
+  "font_class": "camera-filled",
+  "unicode": "\uE658"
+}, {
+  "font_class": "cart",
+  "unicode": "\uE631"
+}, {
+  "font_class": "cart-filled",
+  "unicode": "\uE6D0"
+}, {
+  "font_class": "chat",
+  "unicode": "\uE65D"
+}, {
+  "font_class": "chat-filled",
+  "unicode": "\uE659"
+}, {
+  "font_class": "chatboxes",
+  "unicode": "\uE696"
+}, {
+  "font_class": "chatboxes-filled",
+  "unicode": "\uE692"
+}, {
+  "font_class": "chatbubble",
+  "unicode": "\uE697"
+}, {
+  "font_class": "chatbubble-filled",
+  "unicode": "\uE694"
+}, {
+  "font_class": "checkbox",
+  "unicode": "\uE62B"
+}, {
+  "font_class": "checkbox-filled",
+  "unicode": "\uE62C"
+}, {
+  "font_class": "checkmarkempty",
+  "unicode": "\uE65C"
+}, {
+  "font_class": "circle",
+  "unicode": "\uE65B"
+}, {
+  "font_class": "circle-filled",
+  "unicode": "\uE65E"
+}, {
+  "font_class": "clear",
+  "unicode": "\uE66D"
+}, {
+  "font_class": "close",
+  "unicode": "\uE673"
+}, {
+  "font_class": "closeempty",
+  "unicode": "\uE66C"
+}, {
+  "font_class": "cloud-download",
+  "unicode": "\uE647"
+}, {
+  "font_class": "cloud-download-filled",
+  "unicode": "\uE646"
+}, {
+  "font_class": "cloud-upload",
+  "unicode": "\uE645"
+}, {
+  "font_class": "cloud-upload-filled",
+  "unicode": "\uE648"
+}, {
+  "font_class": "color",
+  "unicode": "\uE6CF"
+}, {
+  "font_class": "color-filled",
+  "unicode": "\uE6C9"
+}, {
+  "font_class": "compose",
+  "unicode": "\uE67F"
+}, {
+  "font_class": "contact",
+  "unicode": "\uE693"
+}, {
+  "font_class": "contact-filled",
+  "unicode": "\uE695"
+}, {
+  "font_class": "down",
+  "unicode": "\uE6B8"
+}, {
+  "font_class": "bottom",
+  "unicode": "\uE6B8"
+}, {
+  "font_class": "download",
+  "unicode": "\uE68D"
+}, {
+  "font_class": "download-filled",
+  "unicode": "\uE681"
+}, {
+  "font_class": "email",
+  "unicode": "\uE69E"
+}, {
+  "font_class": "email-filled",
+  "unicode": "\uE69A"
+}, {
+  "font_class": "eye",
+  "unicode": "\uE651"
+}, {
+  "font_class": "eye-filled",
+  "unicode": "\uE66A"
+}, {
+  "font_class": "eye-slash",
+  "unicode": "\uE6B3"
+}, {
+  "font_class": "eye-slash-filled",
+  "unicode": "\uE6B4"
+}, {
+  "font_class": "fire",
+  "unicode": "\uE6A1"
+}, {
+  "font_class": "fire-filled",
+  "unicode": "\uE6C5"
+}, {
+  "font_class": "flag",
+  "unicode": "\uE65F"
+}, {
+  "font_class": "flag-filled",
+  "unicode": "\uE660"
+}, {
+  "font_class": "folder-add",
+  "unicode": "\uE6A9"
+}, {
+  "font_class": "folder-add-filled",
+  "unicode": "\uE6C8"
+}, {
+  "font_class": "font",
+  "unicode": "\uE6A3"
+}, {
+  "font_class": "forward",
+  "unicode": "\uE6BA"
+}, {
+  "font_class": "gear",
+  "unicode": "\uE664"
+}, {
+  "font_class": "gear-filled",
+  "unicode": "\uE661"
+}, {
+  "font_class": "gift",
+  "unicode": "\uE6A4"
+}, {
+  "font_class": "gift-filled",
+  "unicode": "\uE6C4"
+}, {
+  "font_class": "hand-down",
+  "unicode": "\uE63D"
+}, {
+  "font_class": "hand-down-filled",
+  "unicode": "\uE63C"
+}, {
+  "font_class": "hand-up",
+  "unicode": "\uE63F"
+}, {
+  "font_class": "hand-up-filled",
+  "unicode": "\uE63E"
+}, {
+  "font_class": "headphones",
+  "unicode": "\uE630"
+}, {
+  "font_class": "heart",
+  "unicode": "\uE639"
+}, {
+  "font_class": "heart-filled",
+  "unicode": "\uE641"
+}, {
+  "font_class": "help",
+  "unicode": "\uE679"
+}, {
+  "font_class": "help-filled",
+  "unicode": "\uE674"
+}, {
+  "font_class": "home",
+  "unicode": "\uE662"
+}, {
+  "font_class": "home-filled",
+  "unicode": "\uE663"
+}, {
+  "font_class": "image",
+  "unicode": "\uE670"
+}, {
+  "font_class": "image-filled",
+  "unicode": "\uE678"
+}, {
+  "font_class": "images",
+  "unicode": "\uE650"
+}, {
+  "font_class": "images-filled",
+  "unicode": "\uE64B"
+}, {
+  "font_class": "info",
+  "unicode": "\uE669"
+}, {
+  "font_class": "info-filled",
+  "unicode": "\uE649"
+}, {
+  "font_class": "left",
+  "unicode": "\uE6B7"
+}, {
+  "font_class": "link",
+  "unicode": "\uE6A5"
+}, {
+  "font_class": "list",
+  "unicode": "\uE644"
+}, {
+  "font_class": "location",
+  "unicode": "\uE6AE"
+}, {
+  "font_class": "location-filled",
+  "unicode": "\uE6AF"
+}, {
+  "font_class": "locked",
+  "unicode": "\uE66B"
+}, {
+  "font_class": "locked-filled",
+  "unicode": "\uE668"
+}, {
+  "font_class": "loop",
+  "unicode": "\uE633"
+}, {
+  "font_class": "mail-open",
+  "unicode": "\uE643"
+}, {
+  "font_class": "mail-open-filled",
+  "unicode": "\uE63A"
+}, {
+  "font_class": "map",
+  "unicode": "\uE667"
+}, {
+  "font_class": "map-filled",
+  "unicode": "\uE666"
+}, {
+  "font_class": "map-pin",
+  "unicode": "\uE6AD"
+}, {
+  "font_class": "map-pin-ellipse",
+  "unicode": "\uE6AC"
+}, {
+  "font_class": "medal",
+  "unicode": "\uE6A2"
+}, {
+  "font_class": "medal-filled",
+  "unicode": "\uE6C3"
+}, {
+  "font_class": "mic",
+  "unicode": "\uE671"
+}, {
+  "font_class": "mic-filled",
+  "unicode": "\uE677"
+}, {
+  "font_class": "micoff",
+  "unicode": "\uE67E"
+}, {
+  "font_class": "micoff-filled",
+  "unicode": "\uE6B0"
+}, {
+  "font_class": "minus",
+  "unicode": "\uE66F"
+}, {
+  "font_class": "minus-filled",
+  "unicode": "\uE67D"
+}, {
+  "font_class": "more",
+  "unicode": "\uE64D"
+}, {
+  "font_class": "more-filled",
+  "unicode": "\uE64E"
+}, {
+  "font_class": "navigate",
+  "unicode": "\uE66E"
+}, {
+  "font_class": "navigate-filled",
+  "unicode": "\uE67A"
+}, {
+  "font_class": "notification",
+  "unicode": "\uE6A6"
+}, {
+  "font_class": "notification-filled",
+  "unicode": "\uE6C1"
+}, {
+  "font_class": "paperclip",
+  "unicode": "\uE652"
+}, {
+  "font_class": "paperplane",
+  "unicode": "\uE672"
+}, {
+  "font_class": "paperplane-filled",
+  "unicode": "\uE675"
+}, {
+  "font_class": "person",
+  "unicode": "\uE699"
+}, {
+  "font_class": "person-filled",
+  "unicode": "\uE69D"
+}, {
+  "font_class": "personadd",
+  "unicode": "\uE69F"
+}, {
+  "font_class": "personadd-filled",
+  "unicode": "\uE698"
+}, {
+  "font_class": "personadd-filled-copy",
+  "unicode": "\uE6D1"
+}, {
+  "font_class": "phone",
+  "unicode": "\uE69C"
+}, {
+  "font_class": "phone-filled",
+  "unicode": "\uE69B"
+}, {
+  "font_class": "plus",
+  "unicode": "\uE676"
+}, {
+  "font_class": "plus-filled",
+  "unicode": "\uE6C7"
+}, {
+  "font_class": "plusempty",
+  "unicode": "\uE67B"
+}, {
+  "font_class": "pulldown",
+  "unicode": "\uE632"
+}, {
+  "font_class": "pyq",
+  "unicode": "\uE682"
+}, {
+  "font_class": "qq",
+  "unicode": "\uE680"
+}, {
+  "font_class": "redo",
+  "unicode": "\uE64A"
+}, {
+  "font_class": "redo-filled",
+  "unicode": "\uE655"
+}, {
+  "font_class": "refresh",
+  "unicode": "\uE657"
+}, {
+  "font_class": "refresh-filled",
+  "unicode": "\uE656"
+}, {
+  "font_class": "refreshempty",
+  "unicode": "\uE6BF"
+}, {
+  "font_class": "reload",
+  "unicode": "\uE6B2"
+}, {
+  "font_class": "right",
+  "unicode": "\uE6B5"
+}, {
+  "font_class": "scan",
+  "unicode": "\uE62A"
+}, {
+  "font_class": "search",
+  "unicode": "\uE654"
+}, {
+  "font_class": "settings",
+  "unicode": "\uE653"
+}, {
+  "font_class": "settings-filled",
+  "unicode": "\uE6CE"
+}, {
+  "font_class": "shop",
+  "unicode": "\uE62F"
+}, {
+  "font_class": "shop-filled",
+  "unicode": "\uE6CD"
+}, {
+  "font_class": "smallcircle",
+  "unicode": "\uE67C"
+}, {
+  "font_class": "smallcircle-filled",
+  "unicode": "\uE665"
+}, {
+  "font_class": "sound",
+  "unicode": "\uE684"
+}, {
+  "font_class": "sound-filled",
+  "unicode": "\uE686"
+}, {
+  "font_class": "spinner-cycle",
+  "unicode": "\uE68A"
+}, {
+  "font_class": "staff",
+  "unicode": "\uE6A7"
+}, {
+  "font_class": "staff-filled",
+  "unicode": "\uE6CB"
+}, {
+  "font_class": "star",
+  "unicode": "\uE688"
+}, {
+  "font_class": "star-filled",
+  "unicode": "\uE68F"
+}, {
+  "font_class": "starhalf",
+  "unicode": "\uE683"
+}, {
+  "font_class": "trash",
+  "unicode": "\uE687"
+}, {
+  "font_class": "trash-filled",
+  "unicode": "\uE685"
+}, {
+  "font_class": "tune",
+  "unicode": "\uE6AA"
+}, {
+  "font_class": "tune-filled",
+  "unicode": "\uE6CA"
+}, {
+  "font_class": "undo",
+  "unicode": "\uE64F"
+}, {
+  "font_class": "undo-filled",
+  "unicode": "\uE64C"
+}, {
+  "font_class": "up",
+  "unicode": "\uE6B6"
+}, {
+  "font_class": "top",
+  "unicode": "\uE6B6"
+}, {
+  "font_class": "upload",
+  "unicode": "\uE690"
+}, {
+  "font_class": "upload-filled",
+  "unicode": "\uE68E"
+}, {
+  "font_class": "videocam",
+  "unicode": "\uE68C"
+}, {
+  "font_class": "videocam-filled",
+  "unicode": "\uE689"
+}, {
+  "font_class": "vip",
+  "unicode": "\uE6A8"
+}, {
+  "font_class": "vip-filled",
+  "unicode": "\uE6C6"
+}, {
+  "font_class": "wallet",
+  "unicode": "\uE6B1"
+}, {
+  "font_class": "wallet-filled",
+  "unicode": "\uE6C2"
+}, {
+  "font_class": "weibo",
+  "unicode": "\uE68B"
+}, {
+  "font_class": "weixin",
+  "unicode": "\uE691"
+}];
+
+// export const fontData = JSON.parse<IconsDataItem>(fontDataJson)
+exports.fontData = fontData;
+
+/***/ }),
+/* 467 */,
+/* 468 */,
+/* 469 */,
+/* 470 */,
+/* 471 */,
+/* 472 */,
+/* 473 */,
+/* 474 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-tabs/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22410,17 +23643,211 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 461 */,
-/* 462 */,
-/* 463 */,
-/* 464 */,
-/* 465 */,
-/* 466 */,
-/* 467 */,
-/* 468 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-modal/props.js ***!
-  \********************************************************************************/
+/* 475 */,
+/* 476 */,
+/* 477 */,
+/* 478 */,
+/* 479 */,
+/* 480 */,
+/* 481 */,
+/* 482 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-scroll-list/props.js ***!
+  \**********************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(uni) {
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _default = {
+  props: {
+    // 指示器的整体宽度
+    indicatorWidth: {
+      type: [String, Number],
+      default: uni.$u.props.scrollList.indicatorWidth
+    },
+    // 滑块的宽度
+    indicatorBarWidth: {
+      type: [String, Number],
+      default: uni.$u.props.scrollList.indicatorBarWidth
+    },
+    // 是否显示面板指示器
+    indicator: {
+      type: Boolean,
+      default: uni.$u.props.scrollList.indicator
+    },
+    // 指示器非激活颜色
+    indicatorColor: {
+      type: String,
+      default: uni.$u.props.scrollList.indicatorColor
+    },
+    // 指示器的激活颜色
+    indicatorActiveColor: {
+      type: String,
+      default: uni.$u.props.scrollList.indicatorActiveColor
+    },
+    // 指示器样式，可通过bottom，left，right进行定位
+    indicatorStyle: {
+      type: [String, Object],
+      default: uni.$u.props.scrollList.indicatorStyle
+    }
+  }
+};
+exports.default = _default;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
+
+/***/ }),
+/* 483 */,
+/* 484 */,
+/* 485 */,
+/* 486 */,
+/* 487 */,
+/* 488 */,
+/* 489 */,
+/* 490 */,
+/* 491 */,
+/* 492 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-text/props.js ***!
+  \***************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(uni) {
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _default = {
+  props: {
+    // 主题颜色
+    type: {
+      type: String,
+      default: uni.$u.props.text.type
+    },
+    // 是否显示
+    show: {
+      type: Boolean,
+      default: uni.$u.props.text.show
+    },
+    // 显示的值
+    text: {
+      type: [String, Number],
+      default: uni.$u.props.text.text
+    },
+    // 前置图标
+    prefixIcon: {
+      type: String,
+      default: uni.$u.props.text.prefixIcon
+    },
+    // 后置图标
+    suffixIcon: {
+      type: String,
+      default: uni.$u.props.text.suffixIcon
+    },
+    // 文本处理的匹配模式
+    // text-普通文本，price-价格，phone-手机号，name-姓名，date-日期，link-超链接
+    mode: {
+      type: String,
+      default: uni.$u.props.text.mode
+    },
+    // mode=link下，配置的链接
+    href: {
+      type: String,
+      default: uni.$u.props.text.href
+    },
+    // 格式化规则
+    format: {
+      type: [String, Function],
+      default: uni.$u.props.text.format
+    },
+    // mode=phone时，点击文本是否拨打电话
+    call: {
+      type: Boolean,
+      default: uni.$u.props.text.call
+    },
+    // 小程序的打开方式
+    openType: {
+      type: String,
+      default: uni.$u.props.text.openType
+    },
+    // 是否粗体，默认normal
+    bold: {
+      type: Boolean,
+      default: uni.$u.props.text.bold
+    },
+    // 是否块状
+    block: {
+      type: Boolean,
+      default: uni.$u.props.text.block
+    },
+    // 文本显示的行数，如果设置，超出此行数，将会显示省略号
+    lines: {
+      type: [String, Number],
+      default: uni.$u.props.text.lines
+    },
+    // 文本颜色
+    color: {
+      type: String,
+      default: uni.$u.props.text.color
+    },
+    // 字体大小
+    size: {
+      type: [String, Number],
+      default: uni.$u.props.text.size
+    },
+    // 图标的样式
+    iconStyle: {
+      type: [Object, String],
+      default: uni.$u.props.text.iconStyle
+    },
+    // 文字装饰，下划线，中划线等，可选值 none|underline|line-through
+    decoration: {
+      tepe: String,
+      default: uni.$u.props.text.decoration
+    },
+    // 外边距，对象、字符串，数值形式均可
+    margin: {
+      type: [Object, String, Number],
+      default: uni.$u.props.text.margin
+    },
+    // 文本行高
+    lineHeight: {
+      type: [String, Number],
+      default: uni.$u.props.text.lineHeight
+    },
+    // 文本对齐方式，可选值left|center|right
+    align: {
+      type: String,
+      default: uni.$u.props.text.align
+    },
+    // 文字换行，可选值break-word|normal|anywhere
+    wordWrap: {
+      type: String,
+      default: uni.$u.props.text.wordWrap
+    }
+  }
+};
+exports.default = _default;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
+
+/***/ }),
+/* 493 */,
+/* 494 */,
+/* 495 */,
+/* 496 */,
+/* 497 */,
+/* 498 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-modal/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22519,17 +23946,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 469 */,
-/* 470 */,
-/* 471 */,
-/* 472 */,
-/* 473 */,
-/* 474 */,
-/* 475 */,
-/* 476 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-input/props.js ***!
-  \********************************************************************************/
+/* 499 */,
+/* 500 */,
+/* 501 */,
+/* 502 */,
+/* 503 */,
+/* 504 */,
+/* 505 */,
+/* 506 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-input/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22731,17 +24158,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 477 */,
-/* 478 */,
-/* 479 */,
-/* 480 */,
-/* 481 */,
-/* 482 */,
-/* 483 */,
-/* 484 */
-/*!****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-line-progress/props.js ***!
-  \****************************************************************************************/
+/* 507 */,
+/* 508 */,
+/* 509 */,
+/* 510 */,
+/* 511 */,
+/* 512 */,
+/* 513 */,
+/* 514 */
+/*!************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-line-progress/props.js ***!
+  \************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22784,17 +24211,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 485 */,
-/* 486 */,
-/* 487 */,
-/* 488 */,
-/* 489 */,
-/* 490 */,
-/* 491 */,
-/* 492 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-form/props.js ***!
-  \*******************************************************************************/
+/* 515 */,
+/* 516 */,
+/* 517 */,
+/* 518 */,
+/* 519 */,
+/* 520 */,
+/* 521 */,
+/* 522 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-form/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22854,10 +24281,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 493 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/util/async-validator.js ***!
-  \*********************************************************************************/
+/* 523 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/util/async-validator.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -22892,7 +24319,7 @@ function _extends() {
 var formatRegExp = /%[sdj%]/g;
 var warning = function warning() {}; // don't print warning message when in production env or node runtime
 
-if (typeof process !== 'undefined' && Object({"NODE_ENV":"development","VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"2023付费短剧uniapp模板 微短剧 h5 小程序 app示例","VUE_APP_PLATFORM":"mp-weixin","BASE_URL":"/"}) && "development" !== 'production' && typeof window !== 'undefined' && typeof document !== 'undefined') {
+if (typeof process !== 'undefined' && Object({"VUE_APP_DARK_MODE":"false","VUE_APP_NAME":"盼盼短剧","VUE_APP_PLATFORM":"mp-weixin","NODE_ENV":"development","BASE_URL":"/"}) && "development" !== 'production' && typeof window !== 'undefined' && typeof document !== 'undefined') {
   warning = function warning(type, errors) {
     if (typeof console !== 'undefined' && console.warn) {
       if (errors.every(function (e) {
@@ -24035,10 +25462,10 @@ Schema.warning = warning;
 Schema.messages = messages;
 var _default = Schema; // # sourceMappingURL=index.js.map
 exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../../../../../../../../软件下载/Hbx/HBuilderX/plugins/uniapp-cli/node_modules/node-libs-browser/mock/process.js */ 494)))
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../../../../../../../../软件下载/Hbx/HBuilderX/plugins/uniapp-cli/node_modules/node-libs-browser/mock/process.js */ 524)))
 
 /***/ }),
-/* 494 */
+/* 524 */
 /*!********************************************************!*\
   !*** ./node_modules/node-libs-browser/mock/process.js ***!
   \********************************************************/
@@ -24069,7 +25496,7 @@ exports.binding = function (name) {
     var path;
     exports.cwd = function () { return cwd };
     exports.chdir = function (dir) {
-        if (!path) path = __webpack_require__(/*! path */ 495);
+        if (!path) path = __webpack_require__(/*! path */ 525);
         cwd = path.resolve(dir, cwd);
     };
 })();
@@ -24082,7 +25509,7 @@ exports.features = {};
 
 
 /***/ }),
-/* 495 */
+/* 525 */
 /*!***********************************************!*\
   !*** ./node_modules/path-browserify/index.js ***!
   \***********************************************/
@@ -24392,18 +25819,18 @@ var substr = 'ab'.substr(-1) === 'b'
     }
 ;
 
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../node-libs-browser/mock/process.js */ 494)))
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./../node-libs-browser/mock/process.js */ 524)))
 
 /***/ }),
-/* 496 */,
-/* 497 */,
-/* 498 */,
-/* 499 */,
-/* 500 */,
-/* 501 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-form-item/props.js ***!
-  \************************************************************************************/
+/* 526 */,
+/* 527 */,
+/* 528 */,
+/* 529 */,
+/* 530 */,
+/* 531 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-form-item/props.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24466,17 +25893,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 502 */,
-/* 503 */,
-/* 504 */,
-/* 505 */,
-/* 506 */,
-/* 507 */,
-/* 508 */,
-/* 509 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-code/props.js ***!
-  \*******************************************************************************/
+/* 532 */,
+/* 533 */,
+/* 534 */,
+/* 535 */,
+/* 536 */,
+/* 537 */,
+/* 538 */,
+/* 539 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-code/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24525,17 +25952,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 510 */,
-/* 511 */,
-/* 512 */,
-/* 513 */,
-/* 514 */,
-/* 515 */,
-/* 516 */,
-/* 517 */
-/*!*************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/mixin/button.js ***!
-  \*************************************************************************/
+/* 540 */,
+/* 541 */,
+/* 542 */,
+/* 543 */,
+/* 544 */,
+/* 545 */,
+/* 546 */,
+/* 547 */
+/*!*********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/mixin/button.js ***!
+  \*********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24562,10 +25989,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 518 */
-/*!***************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/libs/mixin/openType.js ***!
-  \***************************************************************************/
+/* 548 */
+/*!***********************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/libs/mixin/openType.js ***!
+  \***********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24604,10 +26031,10 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 519 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-button/props.js ***!
-  \*********************************************************************************/
+/* 549 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-button/props.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24783,17 +26210,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 520 */,
-/* 521 */,
-/* 522 */,
-/* 523 */,
-/* 524 */,
-/* 525 */,
-/* 526 */,
-/* 527 */
-/*!*****************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-checkbox-group/props.js ***!
-  \*****************************************************************************************/
+/* 550 */,
+/* 551 */,
+/* 552 */,
+/* 553 */,
+/* 554 */,
+/* 555 */,
+/* 556 */,
+/* 557 */
+/*!*************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-checkbox-group/props.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24887,17 +26314,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 528 */,
-/* 529 */,
-/* 530 */,
-/* 531 */,
-/* 532 */,
-/* 533 */,
-/* 534 */,
-/* 535 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-checkbox/props.js ***!
-  \***********************************************************************************/
+/* 558 */,
+/* 559 */,
+/* 560 */,
+/* 561 */,
+/* 562 */,
+/* 563 */,
+/* 564 */,
+/* 565 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-checkbox/props.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24981,17 +26408,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 536 */,
-/* 537 */,
-/* 538 */,
-/* 539 */,
-/* 540 */,
-/* 541 */,
-/* 542 */,
-/* 543 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-cell/props.js ***!
-  \*******************************************************************************/
+/* 566 */,
+/* 567 */,
+/* 568 */,
+/* 569 */,
+/* 570 */,
+/* 571 */,
+/* 572 */,
+/* 573 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-cell/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25116,150 +26543,17 @@ exports.default = _default2;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 544 */,
-/* 545 */,
-/* 546 */,
-/* 547 */,
-/* 548 */,
-/* 549 */,
-/* 550 */,
-/* 551 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-text/props.js ***!
-  \*******************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(uni) {
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var _default = {
-  props: {
-    // 主题颜色
-    type: {
-      type: String,
-      default: uni.$u.props.text.type
-    },
-    // 是否显示
-    show: {
-      type: Boolean,
-      default: uni.$u.props.text.show
-    },
-    // 显示的值
-    text: {
-      type: [String, Number],
-      default: uni.$u.props.text.text
-    },
-    // 前置图标
-    prefixIcon: {
-      type: String,
-      default: uni.$u.props.text.prefixIcon
-    },
-    // 后置图标
-    suffixIcon: {
-      type: String,
-      default: uni.$u.props.text.suffixIcon
-    },
-    // 文本处理的匹配模式
-    // text-普通文本，price-价格，phone-手机号，name-姓名，date-日期，link-超链接
-    mode: {
-      type: String,
-      default: uni.$u.props.text.mode
-    },
-    // mode=link下，配置的链接
-    href: {
-      type: String,
-      default: uni.$u.props.text.href
-    },
-    // 格式化规则
-    format: {
-      type: [String, Function],
-      default: uni.$u.props.text.format
-    },
-    // mode=phone时，点击文本是否拨打电话
-    call: {
-      type: Boolean,
-      default: uni.$u.props.text.call
-    },
-    // 小程序的打开方式
-    openType: {
-      type: String,
-      default: uni.$u.props.text.openType
-    },
-    // 是否粗体，默认normal
-    bold: {
-      type: Boolean,
-      default: uni.$u.props.text.bold
-    },
-    // 是否块状
-    block: {
-      type: Boolean,
-      default: uni.$u.props.text.block
-    },
-    // 文本显示的行数，如果设置，超出此行数，将会显示省略号
-    lines: {
-      type: [String, Number],
-      default: uni.$u.props.text.lines
-    },
-    // 文本颜色
-    color: {
-      type: String,
-      default: uni.$u.props.text.color
-    },
-    // 字体大小
-    size: {
-      type: [String, Number],
-      default: uni.$u.props.text.size
-    },
-    // 图标的样式
-    iconStyle: {
-      type: [Object, String],
-      default: uni.$u.props.text.iconStyle
-    },
-    // 文字装饰，下划线，中划线等，可选值 none|underline|line-through
-    decoration: {
-      tepe: String,
-      default: uni.$u.props.text.decoration
-    },
-    // 外边距，对象、字符串，数值形式均可
-    margin: {
-      type: [Object, String, Number],
-      default: uni.$u.props.text.margin
-    },
-    // 文本行高
-    lineHeight: {
-      type: [String, Number],
-      default: uni.$u.props.text.lineHeight
-    },
-    // 文本对齐方式，可选值left|center|right
-    align: {
-      type: String,
-      default: uni.$u.props.text.align
-    },
-    // 文字换行，可选值break-word|normal|anywhere
-    wordWrap: {
-      type: String,
-      default: uni.$u.props.text.wordWrap
-    }
-  }
-};
-exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
-
-/***/ }),
-/* 552 */,
-/* 553 */,
-/* 554 */,
-/* 555 */,
-/* 556 */,
-/* 557 */
-/*!***************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-loading-icon/props.js ***!
-  \***************************************************************************************/
+/* 574 */,
+/* 575 */,
+/* 576 */,
+/* 577 */,
+/* 578 */,
+/* 579 */,
+/* 580 */,
+/* 581 */
+/*!***********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-loading-icon/props.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25333,17 +26627,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 558 */,
-/* 559 */,
-/* 560 */,
-/* 561 */,
-/* 562 */,
-/* 563 */,
-/* 564 */,
-/* 565 */
-/*!**************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-safe-bottom/props.js ***!
-  \**************************************************************************************/
+/* 582 */,
+/* 583 */,
+/* 584 */,
+/* 585 */,
+/* 586 */,
+/* 587 */,
+/* 588 */,
+/* 589 */
+/*!**********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-safe-bottom/props.js ***!
+  \**********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25360,17 +26654,17 @@ var _default = {
 exports.default = _default;
 
 /***/ }),
-/* 566 */,
-/* 567 */,
-/* 568 */,
-/* 569 */,
-/* 570 */,
-/* 571 */,
-/* 572 */,
-/* 573 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-notify/props.js ***!
-  \*********************************************************************************/
+/* 590 */,
+/* 591 */,
+/* 592 */,
+/* 593 */,
+/* 594 */,
+/* 595 */,
+/* 596 */,
+/* 597 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-notify/props.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25434,31 +26728,31 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 574 */,
-/* 575 */,
-/* 576 */,
-/* 577 */,
-/* 578 */,
-/* 579 */,
-/* 580 */,
-/* 581 */,
-/* 582 */,
-/* 583 */,
-/* 584 */,
-/* 585 */,
-/* 586 */,
-/* 587 */,
-/* 588 */,
-/* 589 */,
-/* 590 */,
-/* 591 */,
-/* 592 */,
-/* 593 */,
-/* 594 */,
-/* 595 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-loadmore/props.js ***!
-  \***********************************************************************************/
+/* 598 */,
+/* 599 */,
+/* 600 */,
+/* 601 */,
+/* 602 */,
+/* 603 */,
+/* 604 */,
+/* 605 */,
+/* 606 */,
+/* 607 */,
+/* 608 */,
+/* 609 */,
+/* 610 */,
+/* 611 */,
+/* 612 */,
+/* 613 */,
+/* 614 */,
+/* 615 */,
+/* 616 */,
+/* 617 */,
+/* 618 */,
+/* 619 */
+/*!*******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-loadmore/props.js ***!
+  \*******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25567,17 +26861,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 596 */,
-/* 597 */,
-/* 598 */,
-/* 599 */,
-/* 600 */,
-/* 601 */,
-/* 602 */,
-/* 603 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-search/props.js ***!
-  \*********************************************************************************/
+/* 620 */,
+/* 621 */,
+/* 622 */,
+/* 623 */,
+/* 624 */,
+/* 625 */,
+/* 626 */,
+/* 627 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-search/props.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25710,17 +27004,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 604 */,
-/* 605 */,
-/* 606 */,
-/* 607 */,
-/* 608 */,
-/* 609 */,
-/* 610 */,
-/* 611 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-parse/props.js ***!
-  \********************************************************************************/
+/* 628 */,
+/* 629 */,
+/* 630 */,
+/* 631 */,
+/* 632 */,
+/* 633 */,
+/* 634 */,
+/* 635 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-parse/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25777,10 +27071,10 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 612 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-parse/parser.js ***!
-  \*********************************************************************************/
+/* 636 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-parse/parser.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -26708,17 +28002,17 @@ module.exports = parser;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"], __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/wx.js */ 1)["default"]))
 
 /***/ }),
-/* 613 */,
-/* 614 */,
-/* 615 */,
-/* 616 */,
-/* 617 */,
-/* 618 */,
-/* 619 */,
-/* 620 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-popup/props.js ***!
-  \********************************************************************************/
+/* 637 */,
+/* 638 */,
+/* 639 */,
+/* 640 */,
+/* 641 */,
+/* 642 */,
+/* 643 */,
+/* 644 */
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-popup/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -26812,17 +28106,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 621 */,
-/* 622 */,
-/* 623 */,
-/* 624 */,
-/* 625 */,
-/* 626 */,
-/* 627 */,
-/* 628 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-picker/props.js ***!
-  \*********************************************************************************/
+/* 645 */,
+/* 646 */,
+/* 647 */,
+/* 648 */,
+/* 649 */,
+/* 650 */,
+/* 651 */,
+/* 652 */
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-picker/props.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -26916,17 +28210,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 629 */,
-/* 630 */,
-/* 631 */,
-/* 632 */,
-/* 633 */,
-/* 634 */,
-/* 635 */,
-/* 636 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-cell-group/props.js ***!
-  \*************************************************************************************/
+/* 653 */,
+/* 654 */,
+/* 655 */,
+/* 656 */,
+/* 657 */,
+/* 658 */,
+/* 659 */,
+/* 660 */
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-cell-group/props.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -26955,96 +28249,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 637 */,
-/* 638 */,
-/* 639 */,
-/* 640 */,
-/* 641 */,
-/* 642 */,
-/* 643 */,
-/* 644 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-switch/props.js ***!
-  \*********************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(uni) {
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var _default = {
-  props: {
-    // 是否为加载中状态
-    loading: {
-      type: Boolean,
-      default: uni.$u.props.switch.loading
-    },
-    // 是否为禁用装填
-    disabled: {
-      type: Boolean,
-      default: uni.$u.props.switch.disabled
-    },
-    // 开关尺寸，单位px
-    size: {
-      type: [String, Number],
-      default: uni.$u.props.switch.size
-    },
-    // 打开时的背景颜色
-    activeColor: {
-      type: String,
-      default: uni.$u.props.switch.activeColor
-    },
-    // 关闭时的背景颜色
-    inactiveColor: {
-      type: String,
-      default: uni.$u.props.switch.inactiveColor
-    },
-    // 通过v-model双向绑定的值
-    value: {
-      type: [Boolean, String, Number],
-      default: uni.$u.props.switch.value
-    },
-    // switch打开时的值
-    activeValue: {
-      type: [String, Number, Boolean],
-      default: uni.$u.props.switch.activeValue
-    },
-    // switch关闭时的值
-    inactiveValue: {
-      type: [String, Number, Boolean],
-      default: uni.$u.props.switch.inactiveValue
-    },
-    // 是否开启异步变更，开启后需要手动控制输入值
-    asyncChange: {
-      type: Boolean,
-      default: uni.$u.props.switch.asyncChange
-    },
-    // 圆点与外边框的距离
-    space: {
-      type: [String, Number],
-      default: uni.$u.props.switch.space
-    }
-  }
-};
-exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
-
-/***/ }),
-/* 645 */,
-/* 646 */,
-/* 647 */,
-/* 648 */,
-/* 649 */,
-/* 650 */,
-/* 651 */,
-/* 652 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-list/props.js ***!
-  \*******************************************************************************/
+/* 661 */,
+/* 662 */,
+/* 663 */,
+/* 664 */,
+/* 665 */,
+/* 666 */,
+/* 667 */,
+/* 668 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-list/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27134,17 +28349,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 653 */,
-/* 654 */,
-/* 655 */,
-/* 656 */,
-/* 657 */,
-/* 658 */,
-/* 659 */,
-/* 660 */
-/*!************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-list-item/props.js ***!
-  \************************************************************************************/
+/* 669 */,
+/* 670 */,
+/* 671 */,
+/* 672 */,
+/* 673 */,
+/* 674 */,
+/* 675 */,
+/* 676 */
+/*!********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-list-item/props.js ***!
+  \********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27168,24 +28383,24 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 661 */,
-/* 662 */,
-/* 663 */,
-/* 664 */,
-/* 665 */,
-/* 666 */,
-/* 667 */,
-/* 668 */,
-/* 669 */,
-/* 670 */,
-/* 671 */,
-/* 672 */,
-/* 673 */,
-/* 674 */,
-/* 675 */
-/*!***************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-avatar-group/props.js ***!
-  \***************************************************************************************/
+/* 677 */,
+/* 678 */,
+/* 679 */,
+/* 680 */,
+/* 681 */,
+/* 682 */,
+/* 683 */,
+/* 684 */,
+/* 685 */,
+/* 686 */,
+/* 687 */,
+/* 688 */,
+/* 689 */,
+/* 690 */,
+/* 691 */
+/*!***********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-avatar-group/props.js ***!
+  \***********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27252,173 +28467,6 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 676 */,
-/* 677 */,
-/* 678 */,
-/* 679 */,
-/* 680 */,
-/* 681 */,
-/* 682 */,
-/* 683 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-navbar/props.js ***!
-  \*********************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(uni) {
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var _default = {
-  props: {
-    // 是否开启顶部安全区适配
-    safeAreaInsetTop: {
-      type: Boolean,
-      default: uni.$u.props.navbar.safeAreaInsetTop
-    },
-    // 固定在顶部时，是否生成一个等高元素，以防止塌陷
-    placeholder: {
-      type: Boolean,
-      default: uni.$u.props.navbar.placeholder
-    },
-    // 是否固定在顶部
-    fixed: {
-      type: Boolean,
-      default: uni.$u.props.navbar.fixed
-    },
-    // 是否显示下边框
-    border: {
-      type: Boolean,
-      default: uni.$u.props.navbar.border
-    },
-    // 左边的图标
-    leftIcon: {
-      type: String,
-      default: uni.$u.props.navbar.leftIcon
-    },
-    // 左边的提示文字
-    leftText: {
-      type: String,
-      default: uni.$u.props.navbar.leftText
-    },
-    // 左右的提示文字
-    rightText: {
-      type: String,
-      default: uni.$u.props.navbar.rightText
-    },
-    // 右边的图标
-    rightIcon: {
-      type: String,
-      default: uni.$u.props.navbar.rightIcon
-    },
-    // 标题
-    title: {
-      type: [String, Number],
-      default: uni.$u.props.navbar.title
-    },
-    // 背景颜色
-    bgColor: {
-      type: String,
-      default: uni.$u.props.navbar.bgColor
-    },
-    // 标题的宽度
-    titleWidth: {
-      type: [String, Number],
-      default: uni.$u.props.navbar.titleWidth
-    },
-    // 导航栏高度
-    height: {
-      type: [String, Number],
-      default: uni.$u.props.navbar.height
-    },
-    // 左侧返回图标的大小
-    leftIconSize: {
-      type: [String, Number],
-      default: uni.$u.props.navbar.leftIconSize
-    },
-    // 左侧返回图标的颜色
-    leftIconColor: {
-      type: String,
-      default: uni.$u.props.navbar.leftIconColor
-    },
-    // 点击左侧区域(返回图标)，是否自动返回上一页
-    autoBack: {
-      type: Boolean,
-      default: uni.$u.props.navbar.autoBack
-    },
-    // 标题的样式，对象或字符串
-    titleStyle: {
-      type: [String, Object],
-      default: uni.$u.props.navbar.titleStyle
-    }
-  }
-};
-exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
-
-/***/ }),
-/* 684 */,
-/* 685 */,
-/* 686 */,
-/* 687 */,
-/* 688 */,
-/* 689 */,
-/* 690 */,
-/* 691 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-line/props.js ***!
-  \*******************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(uni) {
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var _default = {
-  props: {
-    color: {
-      type: String,
-      default: uni.$u.props.line.color
-    },
-    // 长度，竖向时表现为高度，横向时表现为长度，可以为百分比，带px单位的值等
-    length: {
-      type: [String, Number],
-      default: uni.$u.props.line.length
-    },
-    // 线条方向，col-竖向，row-横向
-    direction: {
-      type: String,
-      default: uni.$u.props.line.direction
-    },
-    // 是否显示细边框
-    hairline: {
-      type: Boolean,
-      default: uni.$u.props.line.hairline
-    },
-    // 线条与上下左右元素的间距，字符串形式，如"30px"、"20px 30px"
-    margin: {
-      type: [String, Number],
-      default: uni.$u.props.line.margin
-    },
-    // 是否虚线，true-虚线，false-实线
-    dashed: {
-      type: Boolean,
-      default: uni.$u.props.line.dashed
-    }
-  }
-};
-exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
-
-/***/ }),
 /* 692 */,
 /* 693 */,
 /* 694 */,
@@ -27427,88 +28475,9 @@ exports.default = _default;
 /* 697 */,
 /* 698 */,
 /* 699 */
-/*!***********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-back-top/props.js ***!
-  \***********************************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-/* WEBPACK VAR INJECTION */(function(uni) {
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var _default = {
-  props: {
-    // 返回顶部的形状，circle-圆形，square-方形
-    mode: {
-      type: String,
-      default: uni.$u.props.backtop.mode
-    },
-    // 自定义图标
-    icon: {
-      type: String,
-      default: uni.$u.props.backtop.icon
-    },
-    // 提示文字
-    text: {
-      type: String,
-      default: uni.$u.props.backtop.text
-    },
-    // 返回顶部滚动时间
-    duration: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.duration
-    },
-    // 滚动距离
-    scrollTop: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.scrollTop
-    },
-    // 距离顶部多少距离显示，单位px
-    top: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.top
-    },
-    // 返回顶部按钮到底部的距离，单位px
-    bottom: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.bottom
-    },
-    // 返回顶部按钮到右边的距离，单位px
-    right: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.right
-    },
-    // 层级
-    zIndex: {
-      type: [String, Number],
-      default: uni.$u.props.backtop.zIndex
-    },
-    // 图标的样式，对象形式
-    iconStyle: {
-      type: Object,
-      default: uni.$u.props.backtop.iconStyle
-    }
-  }
-};
-exports.default = _default;
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
-
-/***/ }),
-/* 700 */,
-/* 701 */,
-/* 702 */,
-/* 703 */,
-/* 704 */,
-/* 705 */,
-/* 706 */,
-/* 707 */
-/*!********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-badge/props.js ***!
-  \********************************************************************************/
+/*!****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-badge/props.js ***!
+  \****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27595,17 +28564,17 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
-/* 708 */,
-/* 709 */,
-/* 710 */,
-/* 711 */,
-/* 712 */,
-/* 713 */,
-/* 714 */,
-/* 715 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-text/value.js ***!
-  \*******************************************************************************/
+/* 700 */,
+/* 701 */,
+/* 702 */,
+/* 703 */,
+/* 704 */,
+/* 705 */,
+/* 706 */,
+/* 707 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-text/value.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27710,6 +28679,64 @@ exports.default = _default;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
 
 /***/ }),
+/* 708 */,
+/* 709 */,
+/* 710 */,
+/* 711 */,
+/* 712 */,
+/* 713 */,
+/* 714 */,
+/* 715 */
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-line/props.js ***!
+  \***************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(uni) {
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _default = {
+  props: {
+    color: {
+      type: String,
+      default: uni.$u.props.line.color
+    },
+    // 长度，竖向时表现为高度，横向时表现为长度，可以为百分比，带px单位的值等
+    length: {
+      type: [String, Number],
+      default: uni.$u.props.line.length
+    },
+    // 线条方向，col-竖向，row-横向
+    direction: {
+      type: String,
+      default: uni.$u.props.line.direction
+    },
+    // 是否显示细边框
+    hairline: {
+      type: Boolean,
+      default: uni.$u.props.line.hairline
+    },
+    // 线条与上下左右元素的间距，字符串形式，如"30px"、"20px 30px"
+    margin: {
+      type: [String, Number],
+      default: uni.$u.props.line.margin
+    },
+    // 是否虚线，true-虚线，false-实线
+    dashed: {
+      type: Boolean,
+      default: uni.$u.props.line.dashed
+    }
+  }
+};
+exports.default = _default;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
+
+/***/ }),
 /* 716 */,
 /* 717 */,
 /* 718 */,
@@ -27718,9 +28745,9 @@ exports.default = _default;
 /* 721 */,
 /* 722 */,
 /* 723 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-transition/props.js ***!
-  \*************************************************************************************/
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-transition/props.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27760,9 +28787,9 @@ exports.default = _default;
 
 /***/ }),
 /* 724 */
-/*!******************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-transition/transition.js ***!
-  \******************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-transition/transition.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -27774,8 +28801,8 @@ Object.defineProperty(exports, "__esModule", {
   value: true
 });
 exports.default = void 0;
-var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 57));
-var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 59));
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 59));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 61));
 var _nvueAniMap = _interopRequireDefault(__webpack_require__(/*! ./nvue.ani-map.js */ 725));
 // 定义一个一定时间后自动成功的promise，让调用nextTick方法处，进入下一个then方法
 var nextTick = function nextTick() {
@@ -27869,9 +28896,9 @@ exports.default = _default;
 
 /***/ }),
 /* 725 */
-/*!********************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-transition/nvue.ani-map.js ***!
-  \********************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-transition/nvue.ani-map.js ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28069,9 +29096,9 @@ exports.default = _default;
 /* 731 */,
 /* 732 */,
 /* 733 */
-/*!*************************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-status-bar/props.js ***!
-  \*************************************************************************************/
+/*!*********************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-status-bar/props.js ***!
+  \*********************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28111,9 +29138,9 @@ exports.default = _default;
 /* 748 */,
 /* 749 */,
 /* 750 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-overlay/props.js ***!
-  \**********************************************************************************/
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-overlay/props.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28160,9 +29187,9 @@ exports.default = _default;
 /* 756 */,
 /* 757 */,
 /* 758 */
-/*!**********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-toolbar/props.js ***!
-  \**********************************************************************************/
+/*!******************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-toolbar/props.js ***!
+  \******************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28219,9 +29246,9 @@ exports.default = _default;
 /* 764 */,
 /* 765 */,
 /* 766 */
-/*!*********************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-avatar/props.js ***!
-  \*********************************************************************************/
+/*!*****************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-avatar/props.js ***!
+  \*****************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28322,9 +29349,9 @@ exports.default = _default;
 /* 772 */,
 /* 773 */,
 /* 774 */
-/*!*******************************************************************************!*\
-  !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/uview-ui/components/u-link/props.js ***!
-  \*******************************************************************************/
+/*!***************************************************************************!*\
+  !*** E:/柏萱/项目管理/盼盼短剧/代码管理/short-play/uview-ui/components/u-link/props.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 

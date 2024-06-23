@@ -32,10 +32,12 @@ page {
   width: 100%;
 }
 .acc_top {
+  border-radius: 16rpx;
   width: 90%;
-  height: 400rpx;
+  height: auto;
   margin: auto;
   background-color: white;
+  padding-bottom: 32rpx;
 }
 .acc_top .top_core {
   height: 200rpx;
@@ -75,14 +77,20 @@ page {
   padding-top: 20rpx;
   width: 90%;
   margin: auto;
+  text-align: justify;
   font-size: 26rpx;
+  color: #686868;
 }
 .acc_bot {
   width: 90%;
   margin: auto;
-  height: 600rpx;
+  min-height: 600rpx;
+  height: auto;
   background-color: white;
   margin-top: 30rpx;
+  padding-bottom: 32rpx;
+  margin-bottom: 32rpx;
+  border-radius: 16rpx;
 }
 .acc_bot .bot_sub {
   width: 60%;

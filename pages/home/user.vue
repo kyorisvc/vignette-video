@@ -5,84 +5,92 @@
 			
 		</view> -->
 		<view class="infoBox">
-			<view class="navbar">个人中心</view>
-			<view class="userinfo_box" v-if="userInfoStore" @click="jumpView('/pages/user/info/index')">
+			<image class="imagess" v-if="userInfoStore.avatarLogo" :src="userInfoStore.avatarLogo" mode="aspectFill"></image>
+			<view class="navbar">{{allocatProgram.programName || '剧友'}}</view>
+			<view class="userinfo_box" v-if="userInfoStore">
 				<view class="avatar">
-					<image class="image" :src="userInfoStore.avatar" mode="aspectFill"></image>
+					<image class="imageloog" v-if="userInfoStore.backgLogo" :src="userInfoStore.backgLogo" mode=""></image>
+					<!-- <image class="imageloog"  src="/static/images/avatar.png" mode=""></image> -->
+					<image class="image" v-if="userInfoStore.themeLogo" :src="userInfoStore.themeLogo" mode="aspectFill"></image>
+					<image class="image" v-else src="/static/images/avatar.png" mode="aspectFill"></image>
 				</view>
 				<view class="info">
-					<view class="nickname">
+					<!-- <view class="nickname">
 						<text class="text">{{ userInfoStore.nickname }}</text>
-						<image class="image" v-if="userInfoStore.is_vip == 1" src="/static/icons/vip.png"
+						<image class="image" v-if="userInfoStore.backgLogo" :src="userInfoStore.backgLogo"
 							mode="widthFix" @click="openVip"></image>
+					</view> -->
+					<view class="msg">
+						<text class="membername">{{ userInfoStore.memberName || '剧友'}}</text>
+						<!-- <text class="copy" @click.stop="copyText(userInfoStore.user_id)">复制</text> -->
 					</view>
-					<view class="msg" v-if="iosIsPay">
-						<text class="text">ID：{{ userInfoStore.user_id }}</text>
-						<text class="copy" @click.stop="copyText(userInfoStore.user_id)">复制</text>
-					</view>
-					<view class="msg" v-else>
-						<text class="text">ID：{{ userInfoStore.user_id }} | VIP会员2023-22-22到期</text>
-						<text class="copy" @click.stop="copyText(userInfoStore.user_id)">复制</text>
+					<view class="msg">
+						<text class="text" v-if="userInfoStore.activate !='已开通'">ID：{{ userInfoStore.memberId || '000001'}}</text>
+						<!-- <text class="text" style="margin: 0 16rpx;" v-if="userInfoStore.activate=='已开通'"></text> -->
+						<text class="text" v-if="userInfoStore.activate=='已开通' && userInfoStore.rechargeVal">VIP会员{{userInfoStore.expireTime}}到期</text>
+						<!-- <text class="copy" @click.stop="copyText(userInfoStore.user_id)">复制</text> -->
 					</view>
 				</view>
-				<image class="arrow" src="/static/icons/arrow.png" mode="widthFix"></image>
+				<!-- <image class="arrow" src="/static/icons/arrow.png" mode="widthFix"></image> -->
 			</view>
-			<view class="userinfo_box" v-else @click="jumpView('/pages/login/login')">
+			<view class="userinfo_box" v-else >
 				<view class="avatar">
 					<image class="image" src="/static/images/avatar.png" mode="aspectFill"></image>
 				</view>
 				<view class="info">
 					<view class="nickname">
-						<text class="text">未登录</text>
+						<text class="text">{{memberName}}</text>
 					</view>
 					<view class="msg"></view>
 				</view>
 			</view>
 		</view>
 		<view class="main_content">
-			<view class="vip_card">
+			<!-- VIP充值 -->
+			<view class="vip_card" v-if="userInfoStore.rechargeVal" >
+				<image class="imagssl" :src="userInfoStore.backgRound" mode="scaleToFill"></image>
 				<view class="vip_box">
 					<view class="left" @click="openVip">
-						<view class="line1">VIP会员
-							<view class="kaitong" v-if="iosIsPay">未开通</view>
-							<view class="kaitong" v-else>已开通</view>
+						<view class="line1">
+							<!-- <image class="backgLogo" :src="userInfoStore.backgLogo" mode="aspectFill"></image> -->
+							<view class="kaitong">{{userInfoStore.activate}}</view>
 						</view>
-
-						<view class="line2">每天不到1毛钱开通会员<u-icon name="arrow-right" color="#000" size="14"></u-icon>
+						<view class="line2">{{userInfoStore.remarks || ''}}<u-icon name="arrow-right" color="$uni-text-color-vip" size="14"></u-icon>
 						</view>
 					</view>
 				</view>
 			</view>
-			<view class="integral_box" @click="jumpView('/pages/user/integral/index')">
+			<view class="integral_box" v-if="userInfoStore.rechargeVal" >
 				<view class="right">
 					<text class="text">帐户余额:</text>
-					<image class="image" src="/static/icons/integral.png" mode="widthFix"></image>
-					<text class="text">{{ userInfoStore.usable || 0 }}</text>
+					<!-- <image class="image" src="/static/icons/integral.png" mode=""></image> -->
+					<text class="text usable">{{ userInfoStore.totalBalance || 0 }}</text>
+					<text class="text">{{userInfoStore.currencyName || '' }}</text>
 				</view>
-				<view class="left">充值</view>
+				<view class="left" @click="recharbtn">充值</view>
 			</view>
 			<view class="moinublock">
 				<view class="oinuntlist">
 					历史记录
-					<image src="../../static/hunjiaotoa.png" mode=""></image>
+					<!-- <image src="../../static/hunjiaotoa.png" mode=""></image> -->
 				</view>
-				<view class="der-title-Images">
-					<view class="der-title-Images-swrist">
-						<view class="liwecint" v-for="(lItem, lIndex) in mounList" :key="lItem.id">
-							<view class="item item1" @click="openVideoDetail(lItem)">
-								<view class="img">
-									<image class="image" :src="lItem.image" mode="aspectFill"></image>
-									<view class="count">
-										<u-icon name="play-right-fill" color="#fff" size="14"></u-icon>{{lItem.number}}万
-									</view>
-								</view>
-								<view class="info">
-									<view class="title u-line-1">{{ lItem.name }}</view>
-									<!-- <view class="text u-line-1">{{lItem.description}} · {{ lItem.es}}</view> -->
+				<view class="list">
+					<u-scroll-list :indicator="false" @right="handleToRight" :indicatorActiveColor="'#f2f5f7'">
+						<view v-for="(item, index) in mounList" :key="index" style="position: relative;" @click="abunbtn(item)">
+							<view class="mouns">
+								<view class="count">
+									<u-icon name="play-right-fill" color="#fff" size="14"></u-icon>{{item.totalPlay || '0'}}
 								</view>
 							</view>
+							<image class="img" :src="item.dramaPoster"></image>
+							<view class="title">
+								<u--text :lines="1" size="24rpx" align="left" :text="item.dramaName || '剧目名称'"></u--text>
+							</view>
 						</view>
-					</view>
+						<!-- <view class="" style="width: 20px;">
+							查看更多
+						</view> -->
+					</u-scroll-list>
 				</view>
 			</view>
 			<view class="card_box">
@@ -91,12 +99,12 @@
 					<!-- <image src="../../static/hunjiaotoa.png" mode=""></image> -->
 				</view>
 				<view class="dalisewier">
-					<view class="item" @click="jumpView('/pages/video/record')" v-for="(item,index) in videoList">
+					<view class="item" @click="jumpView(`/${item.url}`)" v-for="(item,index) in videoList" v-if="item.functionStatus == 1">
 						<!-- <view class="icon">
 							<image class="image" :src="item.img" mode="aspectFill"></image>
 						</view> -->
 						<!-- <view class="text">{{ item.text }}</view> -->
-						<view class="vlist" :key="item.id">
+						<view class="vlist" :key="item.id" >
 							<image class="video-pic" :src="item.img" mode="widthFix"></image>
 							<view style="color: #000;" class="text">{{ item.text }}</view>
 						</view>
@@ -104,7 +112,6 @@
 				</view>
 
 			</view>
-
 			<view class="menu_box">
 				<view class="item" v-for="(item, index) in menuList" :key="item.id"
 					@click="menuItemClick(item.rid, item.text, item.path)">
@@ -153,6 +160,8 @@
 </template>
 
 <script>
+	const PlayerManager = require("../../utils/playerManager.js");
+	const playletPlugin = requirePlugin("playlet-plugin");
 	import {
 		mapState,
 		mapGetters,
@@ -162,6 +171,11 @@
 	export default {
 		data() {
 			return {
+				allocatProgram:{},
+				tenantId: null,
+				sysOrgCode: null,
+				memberId: null,
+				memberName: null,
 				buttonStyle: {
 					width: '100%',
 					height: '100%',
@@ -255,7 +269,7 @@
 				copyrightData: this.$store.state.app.copyright || [], // 版权说明
 				platform: this.$utils.platforms(),
 				configStore: this.$store.state.app.config,
-				userInfoStore: this.$store.state.user.userInfo,
+				userInfoStore: {},
 				debug: {
 					count: 0,
 					timer: null
@@ -265,76 +279,38 @@
 					title: '卡密兑换',
 					value: '',
 				},
+				VipListmu:{},
 				inputStyle: {},
-				videoList: [{
-						id: 4,
-						img: '../../static/icons/wx.png',
-						width: '28rpx',
-						text: '账户详情',
-						rid: ''
-					},
-					{
-						id: 5,
-						img: '../../static/icons/wx.png',
-						width: '32rpx',
-						text: '关于我们',
-						rid: ''
-					},
-					{
-						id: 6,
-						img: '../../static/icons/wx.png',
-						width: '28rpx',
-						text: '联系我们',
-						rid: ''
-					},
-					{
-						id: 7,
-						img: '../../static/icons/wx.png',
-						width: '28rpx',
-						text: '系统设置',
-						rid: ''
-					},
-					{
-						id: 8,
-						img: '../../static/icons/wx.png',
-						width: '28rpx',
-						text: '异常反馈',
-						rid: ''
-					},
-				],
+				videoList: [],
 				mounList: [{
-						id: 1,
-						image: '../../static/01.jpg',
-						name: '测试测试测试',
-						es: '100集',
-						description: '穿越',
-						number: '1000'
-					},
-					{
-						id: 2,
-						image: '../../static/01.jpg',
-						name: '测试测试测试',
-						es: '100集',
-						description: '穿越',
-						number: '1000'
-					},
-					{
-						id: 3,
-						image: '../../static/01.jpg',
-						name: '测试测试测试',
-						es: '100集',
-						description: '穿越',
-						number: '1000'
-					},
-					{
-						id: 4,
-						image: '../../static/01.jpg',
-						name: '测试测试测试',
-						es: '100集',
-						description: '穿越',
-						number: '1000'
-					},
-				]
+					id: 1,
+					image: '../../static/01.jpg',
+					name: '测试',
+					es: '100集',
+					description: '穿越',
+					number: '1000'
+				}, {
+					id: 1,
+					image: '../../static/01.jpg',
+					name: '测试',
+					es: '100集',
+					description: '穿越',
+					number: '1000'
+				}, {
+					id: 1,
+					image: '../../static/01.jpg',
+					name: '测试测试测试',
+					es: '100集',
+					description: '穿越',
+					number: '1000'
+				}, {
+					id: 1,
+					image: '../../static/01.jpg',
+					name: '测试测试测试测试测试测试测试测试测试',
+					es: '100集',
+					description: '穿越',
+					number: '1000'
+				}]
 			}
 		},
 		computed: {
@@ -351,7 +327,7 @@
 			userInfo: {
 				deep: true,
 				handler: function(newValue, oldValue) {
-					this.userInfoStore = newValue
+					// this.userInfoStore = newValue
 				}
 			},
 			copyright(newValue, oldValue) {
@@ -376,17 +352,32 @@
 			uni.$on('updateUserInfo', () => {
 				// this.getUserInfo()
 			})
-
+			this.tenantId = uni.getStorageSync('tenantId')
+			this.sysOrgCode = uni.getStorageSync('sysOrgCode')
+			this.memberId = uni.getStorageSync('id')
+			this.id = uni.getStorageSync('id')
+			this.handleTovideoList()
 			this.richtext && this.initMenuList(this.richtext)
+			this.getAllocatProgram()
 		},
 		onShow() {
-			// this.token && this.getUserInfo()
+			this.handleToFilmDramaMember()
+			this.handleToFilmViewHistoryList()
 		},
 		onUnload() {
 			uni.$off('updateUserInfo')
 		},
 		methods: {
 			...mapActions('user', ['getUserInfo']),
+			recharbtn(){
+				uni.navigateTo({
+					url:'../user/recharge/recharge'
+				})
+			},
+			abunbtn(item){
+				
+				this.$myGlobalMethod(item.dramaId); // 调用全局方法
+			},
 			// 调试
 			debugClick() {
 				// #ifdef MP-WEIXIN
@@ -429,133 +420,147 @@
 					}
 				});
 			},
-			// 富文本ID
-			initMenuList(data) {
-				this.menuList.map(item => {
-					switch (item.id) {
-						case 2:
-							item.rid = data.user_protocol
-							break;
-						case 3:
-							item.rid = data.privacy_protocol
-							break;
-						case 4:
-							item.rid = data.legal_notice
-							break;
-						case 5:
-							item.rid = data.contact_us
-							break;
-						case 6:
-							item.rid = data.about_us
-							break;
-					}
-				})
-			},
-			// 菜单列表点击
-			menuItemClick(id, title, url) {
-				if (url) {
-					if (!this.token) return this.$u.toast('请先登录!')
-					this.jumpView(url)
-				} else {
-					if (!id) return this.$u.toast('功能正在开发中')
-					const obj = {
-						id,
-						title
-					}
-					this.jumpView(`/pages/user/info/richtext?d=${encodeURIComponent(JSON.stringify(obj))}`)
-				}
-			},
-			// 会员中心
+			// 充值会员中心
 			openVip() {
-				// #ifdef MP-WEIXIN
-				if (!this.iosIsPay) return this.jumpView('/pages/user/info/contact')
-				// #endif
-
-				if (!this.token) return this.$u.toast('请先登录!')
-				this.jumpView('/pages/user/member/index')
+				 uni.navigateTo({
+				        url: "/pages/user/activate/activate"
+				    })
+				
 			},
-			// 输入框验证
-			inputChange() {
-				let result = false
-				if (!this.cdkey.value) {
-					this.inputStyle = {
-						borderColor: 'red !important'
-					}
-				} else {
-					this.inputStyle = {}
-					result = true
-				}
-				return result
-			},
-			// 卡密兑换
-			cdkeyConfirm() {
-				if (!this.inputChange()) return
-				uni.showLoading({
-					title: '兑换中'
-				})
-
-				this.$request('user.cdkey', {
-					crypto: this.cdkey.value,
-					platform: this.$utils.platforms()
+			// 小程序信息查询
+			getAllocatProgram() {
+				this.$request('common.allocatProgram', {
+					tenantId: uni.getStorageSync('tenantId'),
+					sysOrgCode: uni.getStorageSync('sysOrgCode'),
+					appId: uni.getStorageSync('srcAppid'),
 				}).then(res => {
-					if (res.code === 1) {
-						this.getUserInfo()
-						this.$u.toast(res.msg)
+					if (res != 200 && res.message != "") {
+						uni.showToast({
+							title: res.message,
+							icon: 'error',
+							duration: 2000,
+							position: 'top'
+						});
 					}
-					this.cdkey.value = ''
-					this.cdkey.show = false
-					// uni.hideLoading()
-				}).catch(err => {
-					this.$u.toast('兑换失败')
-					this.cdkey.value = ''
-					this.cdkey.show = false
-					uni.hideLoading()
+					this.allocatProgram = res.result
+					console.log('小程序信息查询:', res);
 				})
 			},
-			// 功能区点击
-			cardItemClick(item) {
-				if (!item.path) {
-					if (item.id === 4) {
-						if (!this.token) return this.$u.toast('请先登录!')
-						this.cdkey.show = true
-					} else {
-						this.$u.toast('暂未开放')
+			//功能列表
+			handleTovideoList() {
+				this.$request('wchatapi.allocatFunctionList', {
+					tenantId: this.tenantId,
+					sysOrgCode: this.sysOrgCode
+				}).then(res => {
+					console.log("功能列表",res);
+					if (res.code == 200) {
+						this.videoList = res.result.map(it => ({
+							id: it.id,
+							img: it.functionLogo,
+							width: '28rpx',
+							text: it.functionName,
+							url: it.functionUrl,
+							functionStatus:it.functionStatus
+						}))
+						console.log(this.videoList);
 					}
-				} else {
-					if (item.id === 2) {
-						// #ifdef MP-WEIXIN
-						if (!this.iosIsPay) return this.jumpView('/pages/user/info/contact')
-						// #endif
+				}).catch(res => {
+					console.log(res);
+				})
+			},
+			//会员信息
+			handleToFilmDramaMember() {
+				this.$request('wchatapi.filmDramaMember', {
+					memberId: this.memberId
+				}).then(res => {
+					if (res.code == 200) {
+						this.memberName = res.result.memberName
+						this.VipListmu = res.result
+						this.userInfoStore = res.result
 					}
-					if (!this.token) return this.$u.toast('请先登录!')
-					this.jumpView(item.path)
-				}
+					console.log("会员信息",res);
+				}).catch(res => {
+					console.log(res);
+				})
+			},
+			//历史记录
+			handleToFilmViewHistoryList() {
+				this.$request('wchatapi.filmViewHistoryList', {
+					memberId: this.memberId
+				}).then(res => {
+					if (res.code == 200) {
+						console.log(res);
+						this.mounList = res.result
+					}
+				}).catch(res => {
+					console.log(res);
+				})
+			},
+			//向左滑触发right
+			handleToRight() {
+				console.log('11111111111111111111111')
 			},
 		}
 	}
 </script>
 
 <style lang="scss" scoped>
+	.mouns {
+		width: 100%;
+		// height: 282rpx;
+		border-radius: 16rpx;
+		// overflow: hidden;
+		position: absolute;
+		left: 10rpx;
+		bottom: 50rpx;
+	
+		.image {
+			width: 100%;
+			height: 100%;
+		}
+	
+		.count {
+			// position: absolute;
+			left: 24rpx;
+			bottom: 24rpx;
+			color: #fff;
+			display: flex;
+			align-items: center;
+			font-size: 24rpx;
+		}
+	}
 	.page_content {
 		position: relative;
-
+		overflow-y: auto;
 		// .head_content {
 		// 	padding: 88rpx 40rpx 0 40rpx;
 
 		// }
 		.infoBox {
-			padding: 88rpx 40rpx 40rpx 40rpx;
-			background-color: red;
-
+			padding: 108rpx 32rpx 48rpx 32rpx;
+			background-color: #62472A;
+			position: relative;
+			.imagess{
+				width: 100%;
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				bottom: 0;
+				z-index: 1;
+			}
 			.navbar {
 				font-size: 48rpx;
 				font-weight: bold;
-				margin-bottom: 16rpx;
+				margin-bottom: 46rpx;
 				color: #fff;
+				position: relative;
+				z-index: 2;
 			}
 
 			.userinfo_box {
-
+				position: relative;
+				z-index: 2;
 				display: flex;
 				align-items: center;
 				position: relative;
@@ -573,12 +578,21 @@
 					height: 104rpx;
 					border-radius: 50%;
 					border: 2rpx solid #fff;
-					overflow: hidden;
+					// overflow: hidden;
+					position: relative;
 
 					.image {
 						width: 100%;
 						height: 100%;
 						border-radius: 50%;
+					}
+					.imageloog{
+						position: absolute;
+						top: -8rpx;
+						right: 0;
+						width: 40rpx;
+						height: 40rpx;
+						
 					}
 				}
 
@@ -602,11 +616,17 @@
 					}
 
 					.msg {
-						margin-top: 20rpx;
-						font-size: 24rpx;
-
-						.text {
+						.membername{
+							font-size: 36rpx;
+							margin-top: 20rpx;
 							color: #fff;
+							font-weight: bold;
+						}
+						
+						.text {
+							color: $uni-text-color-inverse;
+							font-size: 24rpx;
+							margin-top: 0;
 						}
 
 						.copy {
@@ -621,28 +641,41 @@
 		}
 
 		.main_content {
-			padding: 0 40rpx 152rpx 40rpx;
-			overflow-y: auto;
-			background-color: #f2f5f7;
+			padding: 0 32rpx 152rpx 32rpx;
 			
+			background-color: #f2f5f7;
+
 
 			.vip_card {
 				border-radius: 8rpx;
 				overflow: hidden;
-				margin: 16rpx 0;
-
-				.vip_box {
+				margin-top: 24rpx;
+				position: relative;
+				height: 104rpx;
+				.imagssl{
 					width: 100%;
-					padding: 32rpx;
+					height: 104rpx;
+					position: absolute;
+					top: 0;
+					left: 0;
+					right: 0;
+					bottom: 0;
+					z-index: 1;
+				}
+				.vip_box {
+					position: relative;
+					z-index: 2;
+					width: 100%;
+					padding: 32rpx 24rpx;
 					box-sizing: border-box;
-					background: #DF9B45;
-					background-image: url('~@/static/images/vip_bg.png');
+					// background: #DF9B45;
+					// background-image: url('~@/static/images/vip_bg.png');
 					background-size: 100% 100%;
 					background-repeat: no-repeat;
 					display: flex;
 					align-items: center;
 					justify-content: space-between;
-
+					
 					.left {
 						color: #fff;
 						display: flex;
@@ -655,24 +688,29 @@
 							font-weight: bold;
 							display: flex;
 							align-items: center;
+							.backgLogo{
+								width: 30rpx;
+								height: 40rpx;
+							}
+							.kaitong {
+								font-size: 24rpx;
+								margin-left: 124rpx;
+								padding: 0 16rpx;
+								background-color: #FDE1CB;
+								color: #62472A;
+								font-weight: 400;
+								border-radius: 8rpx;
+								line-height: 40rpx;
+								text-align: center;
+							}
 						}
-
-						.kaitong {
-							font-size: 20rpx;
-							margin-left: 32rpx;
-							padding: 8rpx 16rpx;
-							font-weight: 300;
-							background-color: #F2F5F7;
-							color: #333333;
-							border-radius: 8rpx;
-						}
-
-
+						
 						.line2 {
 							font-size: 28rpx;
 							display: flex;
 							align-items: center;
-							color: #4D4D4D;
+							color: $uni-text-color-vip;
+
 							/deep/.u-icon {
 								margin-top: 6rpx;
 							}
@@ -689,25 +727,26 @@
 			}
 
 			.integral_box {
-				margin-bottom: 16rpx;
-				height: 92rpx;
+				margin-top: 24rpx;
+				height: 112rpx;
 				background: #fff;
 				display: flex;
 				align-items: center;
 				justify-content: space-between;
 				color: #4D4D4D;
-				padding: 0 20rpx;
+				padding: 0 24rpx;
 				font-size: 28rpx;
 				font-weight: 600;
 				border-radius: 8rpx;
 
 				.left {
 					color: #fff;
-					border-radius: 50rpx;
-					width: 100rpx;
-					height: 50rpx;
+					border-radius: 68rpx;
+					width: 144rpx;
+					height: 68rpx;
+					font-size: 28rpx;
 					background-color: #FF0066;
-					line-height: 50rpx;
+					line-height: 68rpx;
 					text-align: center;
 				}
 
@@ -721,7 +760,16 @@
 						margin-left: 12rpx;
 					}
 
-					.text {}
+					.text {
+						font-size: 28rpx;
+						font-weight: bold;
+					}
+					.usable{
+						margin-left: 12rpx;
+						margin-right: 8rpx;
+						font-size: 36rpx;
+						color: #000;
+					}
 				}
 			}
 
@@ -742,131 +790,59 @@
 			}
 
 			.moinublock {
-				// display: flex;
-				// flex-wrap: wrap;
-
 				border-radius: 8rpx;
-				padding: 20rpx;
+				padding: 36rpx 24rpx 0 24rpx;
 				background: #fff;
-				margin-bottom: 20rpx;
+				margin-top: 24rpx;
 
-				.der-title-Images {
+				.list {
+					margin-top: 15rpx;
+				}
+
+				.img {
+					width: 164rpx;
+					height: 218rpx;
+					border-radius: 12rpx;
+					margin-right: 16rpx;
+				}
+
+				.title {
 					width: 100%;
-					// padding: 0 24rpx;
-					overflow: hidden;
-					margin-top: 24rpx;
-
-					.der-title-Images-swrist {
-						width: 100%;
-						overflow: auto;
-						white-space: nowrap;
-
-						// padding: 0 24rpx;
-						.liwecint {
-							// width: 200rpx;
-							// height: 200rpx;
-							// background: #1F1F1F;
-							border-radius: 12rpx 12rpx 12rpx 12rpx;
-							// width: 100%;
-							margin-right: 20rpx;
-							display: inline-block;
-						}
-
-						.item {
-							width: 100%;
-
-							&.item1 {
-
-								&:nth-child(10n),
-								&:nth-child(10n-3),
-								&:nth-child(10n-6) {
-									margin-right: 0;
-								}
-							}
-
-							&.item2 {
-								&:nth-child(3n) {
-									margin-right: 0;
-								}
-							}
-
-							.img {
-								width: 164rpx;
-								height: 218rpx;
-								border-radius: 16rpx;
-								overflow: hidden;
-								position: relative;
-
-								.image {
-									width: 100%;
-									height: 100%;
-								}
-
-								.count {
-									position: absolute;
-									left: 24rpx;
-									bottom: 24rpx;
-									color: #fff;
-									display: flex;
-									align-items: center;
-									font-size: 28rpx;
-								}
-							}
-
-							.info {
-								margin-top: 16rpx;
-
-								.title {
-									font-size: 28rpx;
-									color: #111;
-									// font-weight: 700;
-								}
-
-								.text {
-									font-size: 24rpx;
-									color: #666;
-									margin-top: 4rpx;
-								}
-							}
-						}
-					}
-
-					.der-title-Images-swrist::-webkit-scrollbar {
-
-						display: none;
-
-					}
+					margin-top: 8rpx;
+					
 				}
 			}
 
 			.card_box {
-
-				border-radius: 16rpx;
-				padding-top: 20rpx;
+				border-radius: 8rpx;
+				padding-top: 32rpx;
 				background: #fff;
-				padding-left: 30rpx;
-
+				padding-left: 24rpx;
+				min-height: 200rpx;
+				margin-top: 24rpx;
+				padding-bottom: 32rpx;
 				.dalisewier {
 					display: flex;
 					padding-top: 20rpx;
 					flex-wrap: wrap;
+					margin-left: 20rpx;
 				}
-
+				
 				.vlist {
 					// margin-right: 64rpx;
+					image {
+						width: 60rpx;
+						height: 60rpx;
+						display: block;
+						margin: auto;
+						overflow: hidden;
+					}
 				}
-
-				.video-pic {
-					width: 60rpx;
-					height: 60rpx;
-					display: block;
-					margin: auto;
-				}
-
+				
 				.item {
 					margin-right: 72rpx;
 					margin-bottom: 20rpx;
-
+					
 					.icon {
 						width: 84rpx;
 						height: 84rpx;
