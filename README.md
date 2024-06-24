@@ -11,17 +11,12 @@
 
 #### 1.介绍
 
-林风社交论坛uniapp**小程序/H5/APP版本**是基于SpringBoot，MybatisPlus，Shiro，Quartz，jwt，Websocket，Redis，Vue，Uniapp的前后端分离的社交论坛问答发帖/BBS，SNS项目。 项目分为Uniapp用户端（**兼容H5、微信小程序、APP端**）和Vue后台管理端（包括完整的权限处理）， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
+林风社交论坛uniapp**小程序/H5/APP版本**是基于SpringBoot，MybatisPlus，Shiro，Quartz，jwt，Websocket，Redis，Vue，Uniapp的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端（包括完整的权限处理）， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
 
-包括：图文帖，长文贴，短视频，圈子，私聊，微信支付（小程序/H5/app），付费贴，积分签到，钱包充值，积分余额兑换，话题标签，抽奖大转盘，手机号邮箱登录，虚拟用户发帖，举报，第三方广告，会员模块，即时通讯IM ，好友模块，投票，打赏，用户经验等级等丰富功能，直接看演示更直观↓↓↓↓↓
-
-***后台前端的代码在 src\main\resources\static\linfeng-community-vue目录下！***
-
-***用户端的前端代码在 src\main\resources\static\linfeng-community-uniapp-ky 目录下！***
 
 代码三端均提供开源版供学习（**SQL文件在群文件中**）
 
-**官网**：[林风社交论坛官网](https://net.linfeng.tech)     
+**官网**：[柏萱科技官网](http://www.baixuu.com)     
 
 
 
@@ -29,17 +24,13 @@
 
 ##### 2.1用户端演示版本
 
-演示站点为标准版（h5、app端输入任意手机号即可注册登录体验）
 
-![移动端H5二维码](https://gitee.com/virus010101/linfeng-community/raw/master/images/er.jpg)
-
-或者  H5端访问：https://h5.linfeng.tech      微信小程序:  搜索”林风bbs“
 
 微信公众号：“柏萱剧场”
 
-| 官网/备用官网                              | https://net.linfeng.tech                                                                              https://www.linfengtech.cn |
+| 官网                           | [官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 管理后台演示地址：                         | https://dev.linfeng.tech                                     |
+| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
 | 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
 | 关注公众号"柏萱剧场"体验微信公众号版本演示 | ![输入图片说明](https://gitee.com/virus010101/linfeng-community/raw/master/images/gongzhonghao.jpg) |
 
@@ -49,23 +40,17 @@
 
 
 
-##### 2.2移动端效果截图
+##### 2.2微信小程序功能介绍及效果图
 
 <img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic11.png"/>
+| 功能名称 | 功能介绍 | 演示图片 |
+| ------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 剧场                         |  展示分类相关业务数据  | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
+| 精选                         |  视频流播放业务剧集  | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
+| 剧场                         |  展示分类相关业务数据  | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
+| 精选                         |  视频流播放业务剧集  | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|| 剧场                         |  展示分类相关业务数据  | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
+| 精选                         |  视频流播放业务剧集  | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
 
-
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic12.png)
-
-
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic13.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic14.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic15.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic16.png)
 
 ##### 2.3后台管理端效果截图
 
@@ -73,25 +58,9 @@
 
 https://dev.linfeng.tech
 
-演示账号：自带
+演示账号：请使用默认账号密码进行登录
 
-（**注意**：如果多人同时登录同一账号，已登录在线用户会被挤出）
 
-开源版技术栈：Vue2+ElementUI
-
-标准版技术栈：Vue3+Element-Plus
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic05.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic25.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic06.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic08.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic10.png)
-
-![](https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic23.png)
 
 
 
@@ -133,7 +102,7 @@ https://net.linfeng.tech/version/version.html
 
 了解更多请查看：
 
-[林风社交论坛官网](https://net.linfeng.tech) 
+[柏萱科技官网](https://net.linfeng.tech) 
 
 或关注微信公众号：【柏萱剧场】【柏萱奇迹】
 
