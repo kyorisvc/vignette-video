@@ -43,7 +43,7 @@
 ##### 2.2微信小程序功能介绍及效果图
 
 <img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic11.png"/>
-| 功能名称 | 功能介绍  |
+| 功能名称                           |  功能介绍  |
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 剧场                        | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
 | 精选                        | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
