@@ -44,11 +44,14 @@
 
 <img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic11.png"/>
 
-| 官网                           | [官网](http://www.baixuu.com/#/homes) |
+| 柏萱官网                           | [官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
-| 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
-| 关注公众号"柏萱剧场"体验微信公众号版本演示 | ![输入图片说明](https://gitee.com/virus010101/linfeng-community/raw/master/images/gongzhonghao.jpg) |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
 
 
 ##### 2.3后台管理端效果截图
