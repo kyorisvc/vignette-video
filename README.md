@@ -28,9 +28,9 @@
 
 微信公众号：“柏萱剧场”
 
-| 官网                           | [官网](http://www.baixuu.com/#/homes) |
+| 官网                           | [官网](http://www.baixuu.com/#/homes) | [官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
+| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |[演示地址](http://47.120.46.16)                          |
 | 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
 | 关注公众号"柏萱剧场"体验微信公众号版本演示 |![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
 
