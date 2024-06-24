@@ -32,7 +32,7 @@
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
 | 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
-| 关注公众号"柏萱剧场"体验微信公众号版本演示 |![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
+| 关注公众号"柏萱剧场"体验微信公众号版本演示 | ![输入图片说明](https://gitee.com/virus010101/linfeng-community/raw/master/images/gongzhonghao.jpg) |
 
 
 
@@ -40,15 +40,14 @@
 
 
 
-##### 2.2微信小程序功能介绍及效果图
+##### 2.2微信小程序功能介绍效果图
 
 <img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic11.png"/>
-| 功能名称                           |  功能介绍  |
+| 官网                           | [官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 剧场                        | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
-| 精选                        | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
-| 剧场                        | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)|
-| 精选                        | ![精选](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)|
+| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
+| 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
+| 关注公众号"柏萱剧场"体验微信公众号版本演示 | ![输入图片说明](https://gitee.com/virus010101/linfeng-community/raw/master/images/gongzhonghao.jpg) |
 
 
 ##### 2.3后台管理端效果截图
