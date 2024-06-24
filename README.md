@@ -3,16 +3,17 @@
 | 平台简称                           | 盼盼短剧 |
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 平台全称 | 柏萱科技短剧SAAS管理平台 |
-| 项目类目 | 微短剧类目 |
+| 项目类型 | 微短剧 |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
-| uniApp版本 | V1.1.8 |
+| 当前版本 | V1.1.8 |
 
 #### 1.项目介绍
 
 ##### 1.1技术框架介绍
-盼盼短剧uniapp**目前支持微信小程序版本**是基于SpringBoot，MybatisPlus，Shiro，Quartz，jwt，Websocket，Redis，Vue，Uniapp的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端包括完整的权限管理系统， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
 
-##### 1.1产品项目介绍
+盼盼短剧uniapp**目前支持微信小程序版本**是基于SpringBoot、MybatisPlus、Vue、Webpack、DCloud的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端包括完整的权限管理系统， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
+
+##### 1.2产品项目介绍
 
 1.  盼盼短剧小程序是一种基于JAVA后端和UNI-APP开发的移动互联网的应用程序，旨在提供工作闲暇之余观看微短剧视频应用服务
 2.  主要核心功能为微短剧视频流及短剧剧集播放，我们集成了微信虚拟支付、微信支付、短剧播放器、媒资管理系统
@@ -90,10 +91,6 @@
 
 **开源版文档**：盼盼短剧项目交流QQ群号获取详细资料:977704805,请加群后领取
 
-| 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
-| ------------------------------------------ | ------------------------------------------------------------ |
-| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
-| 柏萱科技短剧SAAS管理平台体验地址：                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 
 
@@ -116,8 +113,7 @@
 
 | 商用请联系客服企业微信                           | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
-| 柏萱科技短剧SAAS管理平台体验地址：                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
+| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |                     |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 
 
