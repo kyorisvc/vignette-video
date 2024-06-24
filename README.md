@@ -42,17 +42,25 @@
 
 ##### 2.2微信小程序功能介绍效果图
 
-<img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/showPic11.png"/>
 
-| 柏萱官网                           | [官网](http://www.baixuu.com/#/homes) |
+| 柏萱官网                           | [点击跳转官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
-| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
-| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
-| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
-| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
-| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类刷新                          | ![剧场](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
-
+| 后台管理                         |  [柏萱科技短剧SAAS管理平台](http://47.120.46.16)                          |
+| 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类查询                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
+| 【剧场-分类】：支持按照频道以及剧目分类进行筛选查询，支持重置筛选条件                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA%E5%88%86%E7%B1%BB.jpg)                |
+| 【精选】：视频流展示并播放短剧第一集数据，支持分享至微信好友                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)                |
+| 【追剧-在追】：记录用户在追短剧信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%BF%BD%E5%89%A7-%E5%9C%A8%E8%BF%BD.jpg)                |
+| 【追剧-历史】：记录用户观看历史短剧信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%BF%BD%E5%89%A7-%E5%8E%86%E5%8F%B2.jpg)       
+| 【我的】：主要功能为用户基本信息、VIP会员、账户充值、历史记录和功能列表                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E6%88%91%E7%9A%84.jpg)                |
+| 【开通会员】：已对接虚拟支付和微信支付，但如果使用短剧播放器则只能使用虚拟支付，对应虚拟支付道具                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%BC%80%E9%80%9A%E4%BC%9A%E5%91%98.jpg)                |
+| 【账户充值】：已对接虚拟支付和微信支付，但如果使用短剧播放器则只能使用虚拟支付，对应虚拟支付充值                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%85%85%E5%80%BC.jpg)                |
+| 【关于我们】：后台管理可以动态设置，主要上传相关协议及说明类文档                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BB%AC.jpg)                |
+| 【协议详情】：富文本相关展示内容                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%8D%8F%E8%AE%AE%E8%AF%A6%E6%83%85.jpg)                |
+| 【账户详情-充值记录】：主要功能为账户余额详情、充值记录                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%B4%A6%E6%88%B7%E8%AF%A6%E6%83%85.jpg)                |
+| 【账户详情-消费记录】：主要功能为账户余额详情、消费记录                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%B4%A6%E6%88%B7%E8%AF%A6%E6%83%85-%E6%B6%88%E8%B4%B9%E8%AE%B0%E5%BD%95.jpg)                |
+| 【解锁剧集-充值弹窗】：用户滑动或主动点击到未解锁的剧集时，自动弹出充值弹窗，分为账号充值和开通VIP                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%A7%A3%E9%94%81%E5%89%A7%E9%9B%86-%E5%85%85%E5%80%BC%E5%BC%B9%E7%AA%97.png)               |
+| 【剧目详情】：查询剧目详细信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E8%AF%A6%E6%83%85.jpg)                |
+| 【剧目详情-演员信息】：查询演员信息详细信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E6%BC%94%E5%91%98%E4%BF%A1%E6%81%AF.jpg)               |
 
 ##### 2.3后台管理端效果截图
 
