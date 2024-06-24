@@ -62,14 +62,21 @@
 | 【剧目详情】：查询剧目详细信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E8%AF%A6%E6%83%85.jpg)                |
 | 【剧目详情-演员信息】：查询演员信息详细信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E6%BC%94%E5%91%98%E4%BF%A1%E6%81%AF.jpg)               |
 
-##### 2.3后台管理端效果截图
+##### 2.3柏萱科技短剧SAAS管理平台效果截图
 
-后台管理系统标准版演示站点：
-
-https://dev.linfeng.tech
-
-演示账号：请使用默认账号密码进行登录
-
+| 官网                           | [官网](http://www.baixuu.com/#/homes) |
+| ------------------------------------------ | ------------------------------------------------------------ |
+| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
 
 
 
