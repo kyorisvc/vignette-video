@@ -36,10 +36,6 @@
 
 
 
-  [查看开源版功能清单](https://net.linfeng.tech/version/version.html)
-
-
-
 ##### 2.2微信小程序功能介绍效果图
 
 
@@ -67,16 +63,23 @@
 | 官网                           | [官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
-| 【系统配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置-基础配置】：配置阿里云存储OSS基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置-平台配置】：配置小程序访问配置基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%B9%B3%E5%8F%B0%E9%85%8D%E7%BD%AE.jpg) |
+| 【系统配置-支付配置】：配置微信支付和虚拟支付基本参数，配置即用 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E6%94%AF%E4%BB%98%E9%85%8D%E7%BD%AE.jpg) |
+| 【影片管理-视频管理】：上传管理视频，上传之后支持同步至媒资管理 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%BD%B1%E7%89%87%E7%AE%A1%E7%90%86-%E8%A7%86%E9%A2%91%E7%AE%A1%E7%90%86.jpg) |
+| 【影片管理-剧目提审】：剧目提审新增之后支持将媒资管理中的剧目同步至管理平台，支持从平台提交至媒资管理审核 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%BD%B1%E7%89%87%E7%AE%A1%E7%90%86-%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1.jpg) |
+| 【剧目提审-剧集编辑】：剧目可编辑的信息为剧目基本信息、剧目设置、短剧详情设置 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1-%E5%89%A7%E9%9B%86%E7%BC%96%E8%BE%91.jpg) |
+| 【剧目提审-剧集管理】：主要功能为替换审核剧集、设置剧集单价、播放、收藏、转发、点赞相关数据 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1-%E5%89%A7%E9%9B%86%E7%AE%A1%E7%90%86.jpg) |
+| 【影片分类】：配置剧目分类 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%BD%B1%E7%89%87%E5%88%86%E7%B1%BB.jpg) |
+| 【协议管理】：配置协议相关资料信息 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%8D%8F%E8%AE%AE%E7%AE%A1%E7%90%86.jpg) |
+| 【功能管理】：配置功能管理列表相关功能 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%8A%9F%E8%83%BD%E7%AE%A1%E7%90%86.jpg) |
+| 【订单管理-充值管理】：查询账户充值记录 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%85%85%E5%80%BC%E7%AE%A1%E7%90%86.jpg) |
+| 【订单管理-VIP充值】：VIP充值记录查询 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F%E9%85%8D%E7%BD%AE-%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE.jpg) |
+| 【订单管理-消费订单】：用户充值账户余额之后，看剧消费产生的消费的订单 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E6%B6%88%E8%B4%B9%E8%AE%A2%E5%8D%95.jpg) |
+| 【充值套餐】：配置账户充值基本参数，支持设置金额，充值比例由虚拟支付处配置 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%85%85%E5%80%BC%E5%A5%97%E9%A4%90.jpg) |
+| 【会员管理】：查询会员基本详细信息，如账户余额，消费相关数据 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E4%BC%9A%E5%91%98%E7%AE%A1%E7%90%86.jpg) |
+| 【VIP套餐-权益设置】：配置VIP用户可以获得的相关权益 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/VIP%E5%A5%97%E9%A4%90-%E6%9D%83%E7%9B%8A%E8%AE%BE%E7%BD%AE.jpg) |
+| 【VIP套餐-套餐管理】：配置道具列表参数，配置后支持推送至虚拟支付道具管理 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/VIP%E5%A5%97%E9%A4%90-%E5%A5%97%E9%A4%90%E7%AE%A1%E7%90%86.jpg) |
 
 
 
