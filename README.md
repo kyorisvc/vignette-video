@@ -1,38 +1,36 @@
-# 名称：盼盼短剧
-# 平台：微信小程序
-# 演示扫左侧小程序，商务合作或开发交流扫右侧微信
-![随时](README_files/1.png)![](README_files/2.png)
-![](README_files/1.jpg)![](README_files/2.jpg)![](README_files/3.jpg)![](README_files/4.jpg)
+### 平台信息
 
-<h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">linfeng-community 开源版</h1>
-<h4 align="center">基于SpringBoot+MybatisPlus+Shiro+Quartz+WebSocket+jwt+Redis+Vue+Uniapp的前后端分离的社交论坛问答发帖/BBS项目</h4>
-
- [官网](https://net.linfeng.tech) |[用户端演示](https://gitee.com/virus010101/linfeng-community/raw/master/images/er.jpg) | [后台演示](https://dev.linfeng.tech) | [交流群](https://gitee.com/virus010101/linfeng-community/raw/master/images/qrcode.jpg) | [文档](https://www.kancloud.cn/linfengkj/linfeng_community/2754703) | [版本区别](https://net.linfeng.tech/version/version.html) | [Github](https://github.com/virus010101/linfeng-community) 
-
-#### 1.介绍
-
-林风社交论坛uniapp**小程序/H5/APP版本**是基于SpringBoot，MybatisPlus，Shiro，Quartz，jwt，Websocket，Redis，Vue，Uniapp的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端（包括完整的权限处理）， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
-
-
-代码三端均提供开源版供学习（**SQL文件在群文件中**）
-
-**官网**：[柏萱科技官网](http://www.baixuu.com)     
-
-
-
-#### 2.软件演示
-
-##### 2.1用户端演示版本
-
-
-
-微信公众号：“柏萱剧场”
-
-| 官网                           | [官网](http://www.baixuu.com/#/homes) |
+| 平台简称                           | 盼盼短剧 |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 管理后台演示地址：                         |  [演示地址](http://47.120.46.16)                          |
-| 开源版功能清单：                           | https://net.linfeng.tech/version/version.html                |
-| 关注公众号"柏萱剧场"体验微信公众号版本演示 | ![输入图片说明](https://gitee.com/virus010101/linfeng-community/raw/master/images/gongzhonghao.jpg) |
+| 平台全称 | 柏萱科技短剧SAAS管理平台 |
+| 项目类目 | 微短剧类目 |
+| 开源模式 | uniApp前端个人开源，商用请联系客服 |
+| uniApp版本 | V1.1.8 |
+
+#### 1.项目介绍
+
+##### 1.1技术框架介绍
+盼盼短剧uniapp**目前支持微信小程序版本**是基于SpringBoot，MybatisPlus，Shiro，Quartz，jwt，Websocket，Redis，Vue，Uniapp的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端包括完整的权限管理系统， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue、Uniapp、MySQL。
+
+##### 1.1产品项目介绍
+
+1.  盼盼短剧小程序是一种基于JAVA后端和UNI-APP开发的移动互联网的应用程序，旨在提供工作闲暇之余观看微短剧视频应用服务
+2.  主要核心功能为微短剧视频流及短剧剧集播放，我们集成了微信虚拟支付、微信支付、短剧播放器、媒资管理系统
+3.  实现了用户进入小程序后观看剧集、充值、消费解锁剧集等完整的业务流程线
+
+#### 2.软件演示体验
+
+##### 2.1小程序以及后台管理演示
+
+| 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
+| ------------------------------------------ | ------------------------------------------------------------ |
+| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
+| 柏萱科技短剧SAAS管理平台体验地址：                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
+| 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
+| 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
+| 柏萱剧场-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%89%A7%E5%9C%BA%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
+| 柏萱奇迹-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%A5%87%E8%BF%B9%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
+| 迅捷剧场-小程序，扫码可直接查看社区论坛项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E8%BF%85%E6%8D%B7%E5%89%A7%E5%9C%BA%E5%B0%8F%E7%A8%8B%E5%BA%8F.png) |
 
 
 
@@ -41,7 +39,7 @@
 
 | 柏萱官网                           | [点击跳转官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 后台管理                         |  [柏萱科技短剧SAAS管理平台](http://47.120.46.16)                          |
+| 后台管理                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
 | 【剧场】：在剧目列表中显示具体的剧目名称、播放数量以及剧目类型和剧集总数，明确告知用户详细信息、可按照对应分类查询                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA.jpg)                |
 | 【剧场-分类】：支持按照频道以及剧目分类进行筛选查询，支持重置筛选条件                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%89%A7%E5%9C%BA%E5%88%86%E7%B1%BB.jpg)                |
 | 【精选】：视频流展示并播放短剧第一集数据，支持分享至微信好友                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)                |
@@ -86,71 +84,47 @@
 
 #### 3.安装教程 
 
-1.  配置数据库和redis。先启动redis，再启动后端api服务
-2.  数据库请使用MySQL5.7或以上版本。sql文件请点个star后再加群获取
-3.  配置后台前端  先npm install 下载依赖后，再npm run dev即可
-4.  用户端代码先utils/config.js下配置后端接口 再npm install 安装依赖，然后在HbuilderX中启动项目
-5.  具体配置可以参考文档
+1.  如果是自己的小程序，则需要配置基础信息后才可以运行
+2.  可以使用我们的小程序配置进行演示
+3.  操作手册及相关文档说明请加群获取
 
-**林风社交论坛项目标准版文档地址**：https://www.kancloud.cn/linfengkj/linfeng_community/2754703
+**开源版文档**：盼盼短剧项目交流QQ群号获取详细资料:977704805,请加群后领取
 
-**开源版文档**：QQ群文档
+| 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
+| ------------------------------------------ | ------------------------------------------------------------ |
+| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
+| 柏萱科技短剧SAAS管理平台体验地址：                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
+| 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 
-项目地址：
-
-https://gitee.com/virus010101/linfeng-community
-
-https://github.com/virus010101/linfeng-community
-
-另一个新项目：**婚恋交友系统**（linfeng-love）开源版仓库：https://gitee.com/yuncoder001/linfeng-love
 
 #### 4.必看说明
 
-1.**后台前端的代码**在 **src\main\resources\static\linfeng-community-vue** 目录下！
-
-2.**用户端的前端代码**在 **src\main\resources\static\linfeng-community-uniapp-ky** 目录下！
-
-3.**代码三端均发布了开源版**。**演示站点的是标准版，不是开源版。**
-
-**标准版和开源版的区别**：
-
-https://net.linfeng.tech/version/version.html
-
-开源版效果：
-
- [查看开源版移动端效果图](https://pic.linfeng.tech/test/20230724/7bace9859cef4e2ca4a23a4a687a248e.gif)
-
-了解更多请查看：
-
-[柏萱科技官网](https://net.linfeng.tech) 
-
-或关注微信公众号：【柏萱剧场】【柏萱奇迹】
-
-或关注微信小程序：【盼盼短剧】【迅捷剧场】
-
-4.SQL文件开源的，在QQ群，开源不易，**请左上角star后备注gitee的用户名加QQ群（640700429）获取**
-
-<img src="https://gitee.com/virus010101/linfeng-community/raw/master/images/qrcode.jpg" style="zoom:25%;" />
-
-
+1.  前端微信小程序需要配置基本参数后才可以运行
+2.  如果是自己的小程序需要运行后播放视频，需要具备微短剧类目，已审核通过的剧目信息才可以
+3.  操作手册及相关文档说明请加群获取
 
 
 #### 5.开源须知
 
-- 开源版仅允许用于个人学习研究使用.
+- 开源版uniApp源码仅允许用于个人学习研究使用.
 
 
 - 禁止将本开源的代码和资源进行任何形式任何名义的改造或出售.
 
 
-- 本产品已申请软件著作权，限制商用，如果需要商业使用请联系我们，二维码如上.
+- 本产品已申请软件著作权，限制商用，如果需要商业使用请联系我们，添加企业客服微信或者加入QQ群，商用可提供uniApp源码、后台管理端源码、后台源码
 
+| 商用请联系客服企业微信                           | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
+| ------------------------------------------ | ------------------------------------------------------------ |
+| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
+| 柏萱科技短剧SAAS管理平台体验地址：                         |  [柏萱科技短剧SAAS管理平台体验地址](http://47.120.46.16)                          |
+| 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 
 
 
 #### 6.标准版更新记录
 
-**当前版本V1.15.0**
+**当前版本V1.1.8**
 
 <u>2024.06.23</u>
 
