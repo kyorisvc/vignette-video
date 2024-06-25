@@ -9456,35 +9456,9 @@ internalMixin(Vue);
   !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/utils/config.js ***!
   \***********************************************************/
 /*! no static exports found */
-/***/ (function(module, exports, __webpack_require__) {
+/***/ (function(module, exports) {
 
-"use strict";
-
-
-Object.defineProperty(exports, "__esModule", {
-  value: true
-});
-exports.default = void 0;
-var apis = {
-  tenantId: 1002,
-  'MPWEIXIN': 'http://47.120.46.16',
-  //线上测试
-  // 'MPWEIXIN': 'http://bxduanju.natapp1.cc', //勇哥
-  // 'MPWEIXIN': 'https://www.bxduanju.com', //正式
-
-  // 盼盼短剧
-  sysOrgCode: "A03A01",
-  appId: 'wxda2c3eef7d7e3413',
-  //盼盼短剧
-  srcAppid: 'wxda2c3eef7d7e3413' //盼盼短剧
-
-  // 迅捷剧场
-  // sysOrgCode: "A03A02",
-  // appId: 'wxd5208bc6883761bd',
-  // srcAppid : 'wxd5208bc6883761bd'
-};
-var _default = apis;
-exports.default = _default;
+throw new Error("Module build failed (from ./node_modules/babel-loader/lib/index.js):\nSyntaxError: E:\\柏萱\\项目管理\\盼盼短剧\\开源版本\\vignette-video\\utils\\config.js: Unexpected token, expected \",\" (7:1)\n\n  5 | \tappId: '小程序Appid',//盼盼短剧\n  6 | \tsrcAppid : '小程序Appid'//盼盼短剧\n> 7 | \t'MPWEIXIN': '服务器地址', //线上测试\n    | \t^\n  8 | }\n  9 | export default apis;\n    at instantiate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:67:32)\n    at constructor (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:364:12)\n    at JSXParserMixin.raise (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3365:19)\n    at JSXParserMixin.unexpected (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3398:16)\n    at JSXParserMixin.expect (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3761:28)\n    at JSXParserMixin.parseObjectLike (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11982:14)\n    at JSXParserMixin.parseExprAtom (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11464:23)\n    at JSXParserMixin.parseExprAtom (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:7239:20)\n    at JSXParserMixin.parseExprSubscripts (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11171:23)\n    at JSXParserMixin.parseUpdate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11153:21)\n    at JSXParserMixin.parseMaybeUnary (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11127:23)\n    at JSXParserMixin.parseMaybeUnaryOrPrivate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10956:61)\n    at JSXParserMixin.parseExprOps (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10962:23)\n    at JSXParserMixin.parseMaybeConditional (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10937:23)\n    at JSXParserMixin.parseMaybeAssign (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10895:21)\n    at E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10863:39\n    at JSXParserMixin.allowInAnd (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12635:16)\n    at JSXParserMixin.parseMaybeAssignAllowIn (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10863:17)\n    at JSXParserMixin.parseVar (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13639:91)\n    at JSXParserMixin.parseVarStatement (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13458:10)\n    at JSXParserMixin.parseStatementContent (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13039:23)\n    at JSXParserMixin.parseStatementLike (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12952:17)\n    at JSXParserMixin.parseModuleItem (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12933:17)\n    at JSXParserMixin.parseBlockOrModuleBlockBody (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13558:36)\n    at JSXParserMixin.parseBlockBody (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13550:10)\n    at JSXParserMixin.parseProgram (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12842:10)\n    at JSXParserMixin.parseTopLevel (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12832:25)\n    at JSXParserMixin.parse (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:14740:10)\n    at parse (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:14761:26)\n    at parser (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\parser\\index.js:41:34)\n    at parser.next (<anonymous>)\n    at normalizeFile (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transformation\\normalize-file.js:66:38)\n    at normalizeFile.next (<anonymous>)\n    at run (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transformation\\index.js:21:50)\n    at run.next (<anonymous>)\n    at transform (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transform.js:22:41)\n    at transform.next (<anonymous>)\n    at step (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:261:32)\n    at E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:273:13\n    at async.call.result.err.err (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:223:11)\n    at runMicrotasks (<anonymous>)\n    at processTicksAndRejections (node:internal/process/task_queues:96:5)");
 
 /***/ }),
 /* 31 */
@@ -10992,12 +10966,10 @@ var proto = {
 
     uni.request({
       url: MYurl + '/api/wxApi/filmDramaSeriesSecond',
-      // url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
       method: 'POST',
       header: {
         'content-type': 'application/json',
         // 添加 content-type
-        // 'X-Access-Token': 1002, // 将 X-Access-Token 添加到请求头部
         "X-Tenant-Id": uni.getStorageSync('tenantId')
       },
       data: datas,
@@ -11352,7 +11324,7 @@ function normalizeComponent (
 // 			title: '域名信息有误，请联系管理员'
 // 		})
 // 	}
-// 	BASE_URL = 'http://47.120.46.16' + extConfig.domain
+// 	BASE_URL = '' + extConfig.domain
 // 	SIGN = extConfig.sign
 // }
 
@@ -21136,43 +21108,7 @@ var api = {
       method: 'GET',
       desc: '微信小程序登录'
     }
-    // accountLogin: {
-    // 	url: '/addons/drama/user/accountLogin',
-    // 	method: 'POST',
-    // 	desc: '账号密码登录'
-    // },
-    // codeLogin: {
-    // 	url: '/addons/drama/user/smsLogin',
-    // 	method: 'POST',
-    // 	desc: '验证码登录/注册'
-    // },
-    // register: {
-    // 	url: '/addons/drama/user/smsRegister',
-    // 	method: 'POST',
-    // 	desc: '注册'
-    // },
-    // forgotPassword: {
-    // 	url: '/addons/drama/user/forgotPwd',
-    // 	method: 'POST',
-    // 	desc: '找回密码'
-    // },
-    // sendCode: {
-    // 	url: '/addons/drama/sms/send',
-    // 	method: 'POST',
-    // 	desc: '发送验证码'
-    // },
-    // wxBind: {
-    // 	url: '/addons/drama/user/register',
-    // 	method: 'POST',
-    // 	desc: '微信授权后绑定手机号'
-    // },
-    // getWxMobile: {
-    // 	url: '/addons/drama/user/getWxPhone',
-    // 	method: 'POST',
-    // 	desc: '获取微信手机号'
-    // }
   },
-
   // 用户
   user: {
     info: {
@@ -21373,139 +21309,6 @@ var api = {
       url: '/api/wxApi/virtualPaymentVip',
       method: 'POST',
       desc: '虚拟支付-充值会员'
-    }
-  },
-  // 案例
-  case: {
-    classify: {
-      url: '/addons/drama/archives/cotegory',
-      method: 'GET',
-      desc: '分类'
-    },
-    list: {
-      url: '/addons/drama/archives/index',
-      method: 'GET',
-      desc: '列表'
-    },
-    detail: {
-      url: '/addons/drama/archives/show',
-      method: 'GET',
-      desc: '详情'
-    }
-  },
-  // 订单 (vip)
-  order: {
-    list: {
-      url: '/addons/drama/vip_order/index',
-      method: 'GET',
-      desc: '列表'
-    },
-    detail: {
-      url: '/addons/drama/vip_order/detail',
-      method: 'GET',
-      desc: '详情'
-    },
-    create: {
-      url: '/addons/drama/vip_order/recharge',
-      method: 'POST',
-      desc: '生成订单'
-    }
-  },
-  // 分销商
-  dealer: {
-    info: {
-      url: '/addons/drama/user/userData',
-      method: 'GET',
-      desc: '分销商信息'
-    },
-    level: {
-      url: '/addons/drama/reseller/index',
-      method: 'GET',
-      desc: '等级'
-    },
-    orderList: {
-      url: '/addons/drama/reseller/order_list',
-      method: 'GET',
-      desc: '订单记录'
-    },
-    orderDetail: {
-      url: '/addons/drama/reseller/order_detail',
-      method: 'GET',
-      desc: '订单详情'
-    },
-    createOrder: {
-      url: '/addons/drama/reseller/recharge',
-      method: 'POST',
-      desc: '创建订单'
-    },
-    superior: {
-      url: '/addons/drama/share/add',
-      method: 'GET',
-      desc: '添加上级'
-    }
-  },
-  // 积分
-  integral: {
-    list: {
-      url: '/addons/drama/usable/index',
-      method: 'get',
-      desc: '积分套餐'
-    },
-    record: {
-      url: '/addons/drama/user_wallet_log/index',
-      method: 'GET',
-      desc: '积分流水记录'
-    },
-    create: {
-      url: '/addons/drama/usable/recharge',
-      method: 'post',
-      dessc: '创建订单'
-    }
-  },
-  // 分享
-  share: {
-    record: {
-      url: '/addons/drama/share/index',
-      method: 'GET',
-      desc: '分享记录'
-    },
-    team: {
-      url: '/addons/drama/reseller/user',
-      method: 'GET',
-      desc: '团队'
-    },
-    brokerage: {
-      url: '/addons/drama/reseller/log',
-      method: 'GET',
-      desc: '佣金'
-    }
-  },
-  // 提现
-  withdraw: {
-    account: {
-      url: '/addons/drama/user_bank/info',
-      method: 'GET',
-      desc: '提现账户'
-    },
-    addAccount: {
-      url: '/addons/drama/user_bank/edit',
-      method: 'POST',
-      desc: '添加提现账户'
-    },
-    record: {
-      url: '/addons/drama/user_wallet_apply/index',
-      method: 'GET',
-      desc: '提现记录'
-    },
-    apply: {
-      url: '/addons/drama/user_wallet_apply/apply',
-      method: 'POST',
-      desc: '提现申请'
-    },
-    rule: {
-      url: '/addons/drama/user_wallet_apply/rule',
-      method: 'GET',
-      desc: '提现规则'
     }
   },
   // 播放会员充值购买

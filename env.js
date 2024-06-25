@@ -28,7 +28,7 @@
 // 			title: '域名信息有误，请联系管理员'
 // 		})
 // 	}
-// 	BASE_URL = 'http://47.120.46.16' + extConfig.domain
+// 	BASE_URL = '' + extConfig.domain
 // 	SIGN = extConfig.sign
 // }
 // #endif

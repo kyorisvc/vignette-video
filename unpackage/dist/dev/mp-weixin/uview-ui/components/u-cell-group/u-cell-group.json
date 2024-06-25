@@ -1,6 +1,6 @@
 {
-  "component": true,
   "usingComponents": {
     "u-line": "/uview-ui/components/u-line/u-line"
-  }
+  },
+  "component": true
 }

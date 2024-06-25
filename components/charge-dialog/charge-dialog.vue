@@ -95,7 +95,6 @@
 <script>
 	import PlayletManager from '../../utils/playerManager.js'
 	var plugin = requirePlugin("playlet-plugin");
-	var MYurl = 'http://bxduanju.natapp1.cc'
 	export default {
 		data() {
 			return {
@@ -417,7 +416,6 @@
 					dramaSeries: this.serialNos,
 					sysOrgCode: uni.getStorageSync('sysOrgCode'),
 					tenantId: uni.getStorageSync('tenantId'),
-					// tenantId:'1002',
 					id: uni.getStorageSync('id')
 				}
 				this.$request('player.rechargePackageList', data).then(res => {
@@ -539,7 +537,7 @@
 			// 		rechargeId:item.id,//充值id 即是套餐id
 			// 		memberId: this.falishui.id,//会员id
 			// 		sysOrgCode:uni.getStorageSync('sysOrgCode'),
-			// 		tenantId:'1002',
+			// 		tenantId:'',
 			// 	}
 			// 	const pm = this.getPlayerManager()
 			// 	this.$request('player.rechargePackage',data).then(res => {
@@ -669,7 +667,6 @@
 					});
 					uni.request({
 						url: MYurl + '/api/wxApi/buyDramaSeries',
-						// url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
 						method: 'POST',
 						header: {
 							'content-type': 'application/json', // 添加 content-type

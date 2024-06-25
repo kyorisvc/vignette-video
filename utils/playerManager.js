@@ -219,11 +219,9 @@ const proto = {
 
 		uni.request({
 			url: MYurl + '/api/wxApi/filmDramaSeriesSecond',
-			// url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
 			method: 'POST',
 			header: {
 				'content-type': 'application/json', // 添加 content-type
-				// 'X-Access-Token': 1002, // 将 X-Access-Token 添加到请求头部
 				"X-Tenant-Id": uni.getStorageSync('tenantId')
 			},
 			data: datas,

@@ -231,7 +231,7 @@ var _default = {
       // var data = {
       // 	sysOrgCode:uni.getStorageSync('sysOrgCode'),
       // 	// tenantId:uni.getStorageSync('tenantId'),
-      // 	tenantId:'1002',
+      // 	tenantId:'',
       // 	id:uni.getStorageSync('id')
       // }
       // this.$request('player.rechargePackageList',data).then(res => {
@@ -254,7 +254,7 @@ var _default = {
       var data = {
         sysOrgCode: uni.getStorageSync('sysOrgCode'),
         // tenantId:uni.getStorageSync('tenantId'),
-        tenantId: '1002',
+        tenantId: '',
         id: uni.getStorageSync('id')
       };
       this.$request('player.rechargePackageList', data).then(function (res) {

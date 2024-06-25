@@ -136,7 +136,6 @@ var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/r
 var _playerManager = _interopRequireDefault(__webpack_require__(/*! ../../utils/playerManager.js */ 32));
 var _methods;
 var plugin = requirePlugin("playlet-plugin");
-var MYurl = 'http://bxduanju.natapp1.cc';
 var _default = {
   data: function data() {
     return {
@@ -487,7 +486,6 @@ var _default = {
         dramaSeries: this.serialNos,
         sysOrgCode: uni.getStorageSync('sysOrgCode'),
         tenantId: uni.getStorageSync('tenantId'),
-        // tenantId:'1002',
         id: uni.getStorageSync('id')
       };
       this.$request('player.rechargePackageList', data).then(function (res) {
@@ -699,7 +697,6 @@ var _default = {
 
       uni.request({
         url: MYurl + '/api/wxApi/buyDramaSeries',
-        // url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
         method: 'POST',
         header: {
           'content-type': 'application/json',

@@ -178,7 +178,7 @@ var _default = {
   data: function data() {
     return {
       dramaId: '100149',
-      srcAppid: 'wxda2c3eef7d7e3413' // 推荐的测试剧集 - 开局3000块
+      srcAppid: '' // 推荐的测试剧集 - 开局3000块
       // srcAppid: '100001' // 推荐的测试剧集 - 开局3000块
     };
   },
@@ -248,7 +248,7 @@ var _default = {
       var codes = code;
       // GET请求示例
       uni.request({
-        url: 'http://47.120.46.16/api/noauth/encrypt/demo',
+        url: '/api/noauth/encrypt/demo',
         // 你的API接口地址
         method: 'GET',
         // header: {
@@ -257,7 +257,6 @@ var _default = {
         data: {
           code: code
           // openid:openid,
-          // src_appid:'wxda2c3eef7d7e3413',
           // drama_id:'100149',
         },
 
@@ -275,7 +274,6 @@ var _default = {
         method: 'GET',
         url: 'https://api.weixin.qq.com/sns/jscode2session',
         data: {
-          appid: 'wxda2c3eef7d7e3413',
           secret: '90c74aae689afea712c2c68df3bdec0c',
           js_code: codes,
           grant_type: 'authorization_code'
@@ -290,7 +288,7 @@ var _default = {
     moinunbo: function moinunbo(code, openid) {
       // GET请求示例
       uni.request({
-        url: 'http://47.120.46.16/api/noauth/encrypt/demo',
+        url: '/api/noauth/encrypt/demo',
         // 你的API接口地址
         method: 'GET',
         // header: {
@@ -299,7 +297,7 @@ var _default = {
         data: {
           code: code
           // openid:openid,
-          // src_appid:'wxda2c3eef7d7e3413',
+          // src_appid:'',
           // drama_id:'100149',
         },
 

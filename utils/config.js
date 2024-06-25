@@ -1,17 +1,9 @@
 const apis = {
-	tenantId: 1002,
-	'MPWEIXIN': 'http://47.120.46.16', //线上测试
-	// 'MPWEIXIN': 'http://bxduanju.natapp1.cc', //勇哥
-	// 'MPWEIXIN': 'https://www.bxduanju.com', //正式
-	
-	// 盼盼短剧
-	sysOrgCode: "A03A01",
-	appId: 'wxda2c3eef7d7e3413',//盼盼短剧
-	srcAppid : 'wxda2c3eef7d7e3413'//盼盼短剧
-	
-	// 迅捷剧场
-	// sysOrgCode: "A03A02",
-	// appId: 'wxd5208bc6883761bd',
-	// srcAppid : 'wxd5208bc6883761bd'
+	// 配置信息请联系客服，加入qq群：977704805 获取谢谢
+	sysOrgCode: "部门小程序ID",
+	tenantId: "主体编号ID",
+	appId: '小程序Appid',//盼盼短剧
+	srcAppid : '小程序Appid'//盼盼短剧
+	'MPWEIXIN': '服务器地址', //线上测试
 }
 export default apis;
