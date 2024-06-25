@@ -5,6 +5,7 @@
 | 平台全称 | 柏萱科技短剧SAAS管理平台 |
 | 项目类型 | 微短剧 |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
+| 开发语言 | 主Vue.js，后端JAVA |
 | 当前版本 | V1.1.8 |
 
 #### 1.项目介绍
@@ -108,12 +109,12 @@
 - 禁止将本开源的代码和资源进行任何形式任何名义的改造或出售.
 
 
-- 本产品已申请软件著作权，限制商用，如果需要商业使用请联系我们，添加企业客服微信或者加入QQ群，商用可提供uniApp源码、后台管理端源码、后台源码
+- 本产品已申请软件著作权，限制商用，如果需要商业使用请联系我们，添加企业客服微信或者加入QQ群，商用可提供uniApp源码、后台管理端源码、后台源码或者是其他产品服务类型皆可
 
 | 商用请联系客服企业微信                           | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |                     |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
+| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |                     |
 
 
 
