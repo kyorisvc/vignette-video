@@ -6,7 +6,7 @@
 				<swiper-item class="swiper_item" v-for="(item, index) in videoData" :key="index">
 					<view class="videos" v-if="videoIndex == index" @click="videoClick">
 						<!-- #ifdef H5 -->
-						<video class="video" :id="'video' + item.id" :ref="'video' + item.id"
+						<video class="video" :id="'video' + item.dramaId" :ref="'video' + item.id"
 							:loop="false" :controls="false" :autoplay="false" :object-fit="isLandscape ? 'contain' : 'cover'"
 							:enable-progress-gesture="true" :show-center-play-btn="false" :src="item.url" :poster="item.image"
 							@play="isPlaying = true, isPlayError = false" @pause="isPlaying = false" @timeupdate="videoTimeUpdate"
@@ -14,7 +14,7 @@
 						</video>
 						<!-- #endif -->
 						<!-- #ifdef MP-WEIXIN -->
-						<video class="video" :id="'video' + item.id" :ref="'video' + item.id"
+						<video class="video" :id="'video' + item.dramaId" :ref="'video' + item.id"
 							:loop="false" :controls="false" :autoplay="videoIndex == index" :object-fit="isLandscape ? 'contain' : 'cover'"
 							:enable-progress-gesture="true" :show-center-play-btn="false" :src="item.playLink"
 							@play="isPlaying = true, isPlayError = false" @timeupdate="videoTimeUpdate"
@@ -437,7 +437,7 @@
 			},
 			// 获取video标签上下文
 			getVideoCtx() {
-				return uni.createVideoContext('video'+ this.originData[this.originIndex].id, this)
+				return uni.createVideoContext('video'+ this.originData[this.originIndex].dramaId, this)
 			},
 			// 点赞
 			handleLikes(dramaId, index) {
