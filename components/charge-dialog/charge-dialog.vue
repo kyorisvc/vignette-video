@@ -1,12 +1,10 @@
 <template>
 	<view class="centert-lsty">
 		<view class="c-top">
-			<view class="color-az">支持作者创作，当前内容需要解锁后观看</view>
-			<!-- <view class="">
-				<uni-icons @click="closePopup" type="closeempty" size="24" color="#FF0066"></uni-icons>
-			</view> -->
+			<view class="color-az" v-if="platform === 'Android'">支持作者创作，当前内容需要解锁后观看</view>
+			<view class="color-az" v-if="platform === 'iOS'">IOS苹果用户暂不支持付费解锁功能</view>
 		</view>
-		<view class="c-yminsoer">
+		<view class="c-yminsoer" v-if="platform == 'Android'">
 			<view class="solonun">余额：{{falishui.totalBalance || 0}}</view>
 			<view class="moinun">
 				解锁本集:<span>{{mainList.price || 0}}</span>{{falishui.currencyName}}，解锁整部剧
@@ -14,7 +12,7 @@
 			</view>
 		</view>
 		<!-- 充值虚拟币 -->
-		<view class="mon-list">
+		<view class="mon-list" v-if="platform == 'Android'">
 			<view class="moinuns-view" v-for="(item,index) in mainList.list" @click="matbBtotton(index,item)">
 				<view class="mv-ones">
 					<view class="">
@@ -28,7 +26,7 @@
 			</view>
 		</view>
 		<!-- 开通VIP -->
-		<view class="mon-list">
+		<view class="mon-list" v-if="platform == 'Android'">
 			<view class="moinuns-view" v-for="(items,index) in memberList" @click="handleToActive(index,items)">
 				<view class="mv-ones">
 					<view class="">
@@ -51,7 +49,7 @@
 				<view>微信支付</view>
 			</view>
 		</view> -->
-		<view class="act_prompt">
+		<view class="act_prompt" v-if="platform == 'Android'">
 			<view class="pro_title">
 				温馨提示
 			</view>
@@ -95,9 +93,11 @@
 <script>
 	import PlayletManager from '../../utils/playerManager.js'
 	var plugin = requirePlugin("playlet-plugin");
+	var MYurl = 'http://bxduanju.natapp1.cc'
 	export default {
 		data() {
 			return {
+				// 当前平台信息
 				memberList: [],
 				equityList: [],
 				ativoeIndex: -1,
@@ -120,7 +120,8 @@
 					dramaClassify: "", //短剧分类
 					dramaChannel: "", //频道分类
 				},
-				videoList:[]
+				videoList: [],
+				platform: ''
 			}
 		},
 		components: {},
@@ -155,6 +156,7 @@
 		},
 		watch: {
 			serialNo(serialNo) {
+				this.getSystemInfo()
 				// 当集数发生改变的时候，触发此函数
 				this.serialNos = serialNo
 				this.certerList()
@@ -172,6 +174,7 @@
 			}
 		},
 		onLoad() {
+			this.getSystemInfo()
 			this.filmDramaMember()
 			this.getAllocatRechargeList()
 			this.buySkit()
@@ -180,6 +183,21 @@
 			this.getVideoList()
 		},
 		methods: {
+			// 获取平台信息
+			getSystemInfo(){
+				const systemInfo = uni.getSystemInfoSync();
+				let platform;
+				
+				if (systemInfo.platform === 'android') {
+					this.platform = 'Android';
+				} else if (systemInfo.platform === 'ios') {
+					this.platform = 'iOS';
+				}else if (systemInfo.platform === 'devtools'){
+					this.platform = 'iOS';
+				}
+				console.log("输出设备平台信息systemInfo",systemInfo); // 输出设备平台信息
+				console.log("输出设备平台信息",this.platform); // 输出设备平台信息
+			},
 			// 获取视频列表的长度
 			getVideoList() {
 				this.$request('video.filmDramaList', this.videoQuery).then(res => {
@@ -416,6 +434,7 @@
 					dramaSeries: this.serialNos,
 					sysOrgCode: uni.getStorageSync('sysOrgCode'),
 					tenantId: uni.getStorageSync('tenantId'),
+					// tenantId:'1002',
 					id: uni.getStorageSync('id')
 				}
 				this.$request('player.rechargePackageList', data).then(res => {
@@ -537,7 +556,7 @@
 			// 		rechargeId:item.id,//充值id 即是套餐id
 			// 		memberId: this.falishui.id,//会员id
 			// 		sysOrgCode:uni.getStorageSync('sysOrgCode'),
-			// 		tenantId:'',
+			// 		tenantId:'1002',
 			// 	}
 			// 	const pm = this.getPlayerManager()
 			// 	this.$request('player.rechargePackage',data).then(res => {
@@ -667,6 +686,7 @@
 					});
 					uni.request({
 						url: MYurl + '/api/wxApi/buyDramaSeries',
+						// url: 'http://47.120.46.16/api/wxApi/buyDramaSeries',
 						method: 'POST',
 						header: {
 							'content-type': 'application/json', // 添加 content-type

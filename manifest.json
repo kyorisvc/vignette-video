@@ -91,7 +91,7 @@
     },
     "quickapp" : {},
     "mp-weixin" : {
-        "appid" : "",
+        "appid" : "wxda2c3eef7d7e3413",
         "setting" : {
             "urlCheck" : false,
             "minified" : true

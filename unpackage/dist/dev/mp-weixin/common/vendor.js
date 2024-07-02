@@ -9456,9 +9456,33 @@ internalMixin(Vue);
   !*** E:/柏萱/项目管理/盼盼短剧/开源版本/vignette-video/utils/config.js ***!
   \***********************************************************/
 /*! no static exports found */
-/***/ (function(module, exports) {
+/***/ (function(module, exports, __webpack_require__) {
 
-throw new Error("Module build failed (from ./node_modules/babel-loader/lib/index.js):\nSyntaxError: E:\\柏萱\\项目管理\\盼盼短剧\\开源版本\\vignette-video\\utils\\config.js: Unexpected token, expected \",\" (7:1)\n\n  5 | \tappId: '小程序Appid',//盼盼短剧\n  6 | \tsrcAppid : '小程序Appid'//盼盼短剧\n> 7 | \t'MPWEIXIN': '服务器地址', //线上测试\n    | \t^\n  8 | }\n  9 | export default apis;\n    at instantiate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:67:32)\n    at constructor (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:364:12)\n    at JSXParserMixin.raise (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3365:19)\n    at JSXParserMixin.unexpected (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3398:16)\n    at JSXParserMixin.expect (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:3761:28)\n    at JSXParserMixin.parseObjectLike (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11982:14)\n    at JSXParserMixin.parseExprAtom (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11464:23)\n    at JSXParserMixin.parseExprAtom (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:7239:20)\n    at JSXParserMixin.parseExprSubscripts (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11171:23)\n    at JSXParserMixin.parseUpdate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11153:21)\n    at JSXParserMixin.parseMaybeUnary (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:11127:23)\n    at JSXParserMixin.parseMaybeUnaryOrPrivate (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10956:61)\n    at JSXParserMixin.parseExprOps (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10962:23)\n    at JSXParserMixin.parseMaybeConditional (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10937:23)\n    at JSXParserMixin.parseMaybeAssign (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10895:21)\n    at E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10863:39\n    at JSXParserMixin.allowInAnd (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12635:16)\n    at JSXParserMixin.parseMaybeAssignAllowIn (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:10863:17)\n    at JSXParserMixin.parseVar (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13639:91)\n    at JSXParserMixin.parseVarStatement (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13458:10)\n    at JSXParserMixin.parseStatementContent (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13039:23)\n    at JSXParserMixin.parseStatementLike (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12952:17)\n    at JSXParserMixin.parseModuleItem (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12933:17)\n    at JSXParserMixin.parseBlockOrModuleBlockBody (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13558:36)\n    at JSXParserMixin.parseBlockBody (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:13550:10)\n    at JSXParserMixin.parseProgram (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12842:10)\n    at JSXParserMixin.parseTopLevel (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:12832:25)\n    at JSXParserMixin.parse (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:14740:10)\n    at parse (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\parser\\lib\\index.js:14761:26)\n    at parser (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\parser\\index.js:41:34)\n    at parser.next (<anonymous>)\n    at normalizeFile (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transformation\\normalize-file.js:66:38)\n    at normalizeFile.next (<anonymous>)\n    at run (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transformation\\index.js:21:50)\n    at run.next (<anonymous>)\n    at transform (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\@babel\\core\\lib\\transform.js:22:41)\n    at transform.next (<anonymous>)\n    at step (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:261:32)\n    at E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:273:13\n    at async.call.result.err.err (E:\\软件下载\\Hbx\\HBuilderX\\plugins\\uniapp-cli\\node_modules\\gensync\\index.js:223:11)\n    at runMicrotasks (<anonymous>)\n    at processTicksAndRejections (node:internal/process/task_queues:96:5)");
+"use strict";
+
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var apis = {
+  // 配置信息请联系客服，加入qq群：977704805 获取谢谢
+  // sysOrgCode: "部门小程序ID",
+  // tenantId: "主体编号ID",
+  // appId: '小程序Appid',//盼盼短剧
+  // srcAppid : '小程序Appid'//盼盼短剧
+  // 'MPWEIXIN': '服务器地址', //线上测试
+
+  sysOrgCode: "A03A01",
+  tenantId: "1002",
+  appId: 'wxda2c3eef7d7e3413',
+  //盼盼短剧
+  srcAppid: 'wxda2c3eef7d7e3413',
+  //盼盼短剧
+  'MPWEIXIN': 'http://admin.devzone.vip' //线上测试
+};
+var _default = apis;
+exports.default = _default;
 
 /***/ }),
 /* 31 */

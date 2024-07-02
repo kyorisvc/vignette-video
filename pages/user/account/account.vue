@@ -1,6 +1,6 @@
 <template>
 	<view class="acc">
-		<view class="acc_top">
+		<view class="acc_top"  v-if="platform == 'Android'">
 			<view class="top_core">
 				<view class="top_rech">
 					<view class="top_number">
@@ -30,7 +30,7 @@
 			</view>
 		</view>
 
-		<view class="acc_bot">
+		<view class="acc_bot"  v-if="platform == 'Android'">
 			<view class="bot_sub">
 				<zy-segmented :values="items" :current="current" @onClickItem="onClickItem" activeColor="#e30806">
 				</zy-segmented>
@@ -134,6 +134,9 @@
 				</u-list>
 			</view>
 		</view>
+		<view class="acc" v-if="platform == 'iOS'">
+			IOS苹果用户暂不支持
+		</view>
 	</view>
 </template>
 
@@ -151,6 +154,7 @@
 				orderVipRechargeList: [], //充值记录
 				orderPayRechargeList: [], //消费记录
 				allocatRechargeList: {}, //充值设置信息
+				platform: ''
 			};
 		},
 		onLoad() {
@@ -161,8 +165,24 @@
 			this.getOrderVipRechargeList()
 			this.getOrderPayRechargeList()
 			this.getAllocatRechargeList()
+			this.getSystemInfo()
 		},
 		methods: {
+			// 获取平台信息
+			getSystemInfo(){
+				const systemInfo = uni.getSystemInfoSync();
+				let platform;
+				
+				if (systemInfo.platform === 'android') {
+					this.platform = 'Android';
+				} else if (systemInfo.platform === 'ios') {
+					this.platform = 'iOS';
+				}else if (systemInfo.platform === 'devtools'){
+					this.platform = 'iOS';
+				}
+				console.log("输出设备平台信息systemInfo",systemInfo); // 输出设备平台信息
+				console.log("输出设备平台信息",this.platform); // 输出设备平台信息
+			},
 			onClickItem(e) {
 				this.current = e
 				console.log("this.current", this.current);

@@ -47,7 +47,7 @@
 		</view>
 		<view class="main_content">
 			<!-- VIP充值 -->
-			<view class="vip_card" v-if="userInfoStore.rechargeVal" >
+			<view class="vip_card" v-if="userInfoStore.rechargeVal && platform == 'Android'" >
 				<image class="imagssl" :src="userInfoStore.backgRound" mode="scaleToFill"></image>
 				<view class="vip_box">
 					<view class="left" @click="openVip">
@@ -60,7 +60,7 @@
 					</view>
 				</view>
 			</view>
-			<view class="integral_box" v-if="userInfoStore.rechargeVal" >
+			<view class="integral_box" v-if="userInfoStore.rechargeVal && platform == 'Android'" >
 				<view class="right">
 					<text class="text">帐户余额:</text>
 					<!-- <image class="image" src="/static/icons/integral.png" mode=""></image> -->
@@ -281,6 +281,7 @@
 				},
 				VipListmu:{},
 				inputStyle: {},
+				platform:'',
 				videoList: [],
 				mounList: [{
 					id: 1,
@@ -349,6 +350,16 @@
 			// }
 		},
 		onLoad() {
+			const systemInfo = uni.getSystemInfoSync();
+			let platform;
+			 
+			if (systemInfo.platform === 'android') {
+			  this.platform = 'Android';
+			} else if (systemInfo.platform === 'ios') {
+			  this.platform = 'iOS';
+			}
+			 
+			console.log(this.platform); // 输出设备平台信息
 			uni.$on('updateUserInfo', () => {
 				// this.getUserInfo()
 			})

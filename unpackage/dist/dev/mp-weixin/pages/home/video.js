@@ -612,7 +612,7 @@ var _default = {
     },
     // 获取video标签上下文
     getVideoCtx: function getVideoCtx() {
-      return uni.createVideoContext('video' + this.originData[this.originIndex].id, this);
+      return uni.createVideoContext('video' + this.originData[this.originIndex].dramaId, this);
     },
     // 点赞
     handleLikes: function handleLikes(dramaId, index) {
