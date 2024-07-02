@@ -27,7 +27,9 @@
 
 | 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| 柏萱科技短剧SAAS平台：账号：sangzang，密码：x123456+   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
+| 柏萱科技短剧SAAS平台：   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
+| 账号：   | sanzang |
+| 密码：   | x123456+ |
 | 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
