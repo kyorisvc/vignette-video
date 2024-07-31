@@ -4,11 +4,11 @@
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 平台全称 | 柏萱科技短剧SAAS管理平台 |
 | 项目类型 | 微短剧 |
-| 支持平台 | 微信小程序丨H5 |
+| 支持平台 | 微信小程序丨抖音小程序丨H5 |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
-| 开发语言 | 主Vue.js，后端JAVA |
-| 当前版本 | V1.2.1 |
-| 最后更新 | 2024.7.1 |
+| 开发语言 | 主Vue.js，前端uniapp、后端JAVA |
+| 当前版本 | V1.2.2 |
+| 最后更新 | 2024.7.31 |
 
 #### 1.项目介绍
 
@@ -19,8 +19,9 @@
 ##### 1.2产品项目介绍
 
 1.  盼盼短剧小程序是一种基于JAVA后端和UNI-APP开发的移动互联网的应用程序，旨在提供工作闲暇之余观看微短剧视频应用服务
-2.  主要核心功能为微短剧视频流及短剧剧集播放，我们集成了微信虚拟支付、微信支付、短剧播放器、媒资管理系统
+2.  主要核心功能为微短剧视频流及短剧剧集播放，我们集成了微信虚拟支付、微信支付、短剧播放器、媒资管理系统、分销管理系统
 3.  实现了用户进入小程序后观看剧集、充值、消费解锁剧集等完整的业务流程线
+4.  该开源版本为基础版本，非标准版，获取全部功能请联系客服
 
 #### 2.软件演示体验
 
@@ -31,6 +32,7 @@
 | 柏萱科技短剧SAAS平台：   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
 | 账号：   | sanzang |
 | 密码：   | x123456+ |
+| H5访问地址，用微信浏览器打开：   | [H5访问地址](https://www.bxduanju.com) |
 | 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
@@ -50,7 +52,13 @@
 | 【精选】：视频流展示并播放短剧第一集数据，支持分享至微信好友                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E7%B2%BE%E9%80%89.jpg)                |
 | 【追剧-在追】：记录用户在追短剧信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%BF%BD%E5%89%A7-%E5%9C%A8%E8%BF%BD.jpg)                |
 | 【追剧-历史】：记录用户观看历史短剧信息                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E8%BF%BD%E5%89%A7-%E5%8E%86%E5%8F%B2.jpg)       
-| 【我的】：主要功能为用户基本信息、VIP会员、账户充值、历史记录和功能列表                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E6%88%91%E7%9A%84.jpg)                |
+| 【我的】：主要功能为用户基本信息、VIP会员、账户充值、历史记录和功能列表    | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E6%88%91%E7%9A%84.jpg)  |
+| 【分销管理-分销任务】：分销任务列表查询     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E5%88%86%E9%94%80%E4%BB%BB%E5%8A%A1.jpg) |
+| 【分销管理-我的任务】：在分销任务点击参与任务后添加至我的任务     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E6%88%91%E7%9A%84%E4%BB%BB%E5%8A%A1.jpg) |
+| 【分销管理-任务详情】：任务详情基本信息，支持分享给微信好友     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E4%BB%BB%E5%8A%A1%E8%AF%A6%E6%83%85.jpg) |
+| 【分销管理-分销数据】：分销数据查询，包含团队记录、分成记录、提现记录查询     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E5%88%86%E9%94%80%E6%95%B0%E6%8D%AE.jpg) |
+| 【分销管理-分销主页】：分销主页可设置相关的提现账户级查看团队记录、分成记录、提现记录     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E5%88%86%E9%94%80%E4%B8%BB%E9%A1%B5.jpg) |
+| 【分销管理-我的团队】：可查看我的一二级团队详情     | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/CPS/%E6%88%91%E7%9A%84%E5%9B%A2%E9%98%9F.jpg) |
 | 【开通会员】：已对接虚拟支付和微信支付，但如果使用短剧播放器则只能使用虚拟支付，对应虚拟支付道具                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%BC%80%E9%80%9A%E4%BC%9A%E5%91%98.jpg)                |
 | 【账户充值】：已对接虚拟支付和微信支付，但如果使用短剧播放器则只能使用虚拟支付，对应虚拟支付充值                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%85%85%E5%80%BC.jpg)                |
 | 【关于我们】：后台管理可以动态设置，主要上传相关协议及说明类文档                          | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BB%AC.jpg)                |
@@ -72,6 +80,11 @@
 | 【影片管理-剧目提审】：剧目提审新增之后支持将媒资管理中的剧目同步至管理平台，支持从平台提交至媒资管理审核 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%BD%B1%E7%89%87%E7%AE%A1%E7%90%86-%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1.jpg) |
 | 【剧目提审-剧集编辑】：剧目可编辑的信息为剧目基本信息、剧目设置、短剧详情设置 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1-%E5%89%A7%E9%9B%86%E7%BC%96%E8%BE%91.jpg) |
 | 【剧目提审-剧集管理】：主要功能为替换审核剧集、设置剧集单价、播放、收藏、转发、点赞相关数据 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%89%A7%E7%9B%AE%E6%8F%90%E5%AE%A1-%E5%89%A7%E9%9B%86%E7%AE%A1%E7%90%86.jpg) |
+| 【推广任务】：创建维护需要分销推广的剧目 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/PCCPS/%E6%8E%A8%E5%B9%BF%E4%BB%BB%E5%8A%A1.png) |
+| 【推广数据】：查看推广相关的业务数据 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/PCCPS/%E6%8E%A8%E5%B9%BF%E6%95%B0%E6%8D%AE.png) |
+| 【推广记录】：查看用户的推广记录 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/PCCPS/%E6%8E%A8%E5%B9%BF%E8%AE%B0%E5%BD%95.png) |
+| 【提现记录】：用户提现后可从后台给用户提现 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/PCCPS/%E6%8F%90%E7%8E%B0%E8%AE%B0%E5%BD%95.png) |
+| 【分成记录】：分销产生的分成记录 |![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/PCCPS/%E5%88%86%E6%88%90%E8%AE%B0%E5%BD%95.png) |
 | 【影片分类】：配置剧目分类 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%BD%B1%E7%89%87%E5%88%86%E7%B1%BB.jpg) |
 | 【协议管理】：配置协议相关资料信息 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%8D%8F%E8%AE%AE%E7%AE%A1%E7%90%86.jpg) |
 | 【功能管理】：配置功能管理列表相关功能 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/PC%E7%AE%A1%E7%90%86%E7%AB%AF%E6%88%AA%E5%9B%BE/%E5%8A%9F%E8%83%BD%E7%AE%A1%E7%90%86.jpg) |
@@ -124,6 +137,23 @@
 
 
 #### 6.标准版更新记录
+###### **V1.2.3发布**
+
+<u>2024.07.31</u>
+
+1.【抖音小程序】支持运行至抖音小程序，优化视频组件播放功能
+4.【微信小程序】新增分销管理功能、分销任务、数据、主页、推广相关功能
+5.【PC管理端】新增CPS分销管理功能、分销任务、数据、主页、推广相关功能
+
+###### **V1.2.2发布**
+
+<u>2024.07.25</u>
+
+1.【H5】更新支持微信支付
+2.【H5】剧集解锁优化
+3.【H5】视频播放优化
+4.【微信小程序】首页新增轮播图功能
+5.【微信小程序】界面UI优化
 
 ###### **V1.2.1发布**
 
