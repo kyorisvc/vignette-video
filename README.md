@@ -7,7 +7,7 @@
 | 支持平台 | 微信小程序丨抖音小程序丨H5 |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
 | 开发语言 | 主Vue.js，前端uniapp、后端JAVA |
-| 当前版本 | V1.2.2 |
+| 当前版本 | V1.2.3 |
 | 最后更新 | 2024.7.31 |
 
 #### 1.项目介绍
@@ -32,7 +32,7 @@
 | 柏萱科技短剧SAAS平台：   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
 | 账号：   | sanzang |
 | 密码：   | x123456+ |
-| H5访问地址，用微信浏览器打开：   | [H5访问地址](https://www.bxduanju.com) |
+| H5访问地址，用微信扫码打开：   |![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E4%BA%8C%E7%BB%B4%E7%A0%81.png) |
 | 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
