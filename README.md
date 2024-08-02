@@ -30,6 +30,8 @@
 
 | 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
+| H5开源地址：   | [小程序开源地址](https://gitee.com/baixuu/bai-xuans-short-play) |
+| 微信小程序开源地址：   | [微信小程序开源地址](https://gitee.com/baixuu/vignette-video) |
 | 柏萱科技短剧SAAS平台：   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
 | 账号：   | sanzang |
 | 密码：   | x123456+ |
