@@ -30,7 +30,27 @@
 ##### 2.0安卓APP介绍
 ![](README_files/1.png)
 ![](README_files/2.png)
-
+![](README_files/3.png)
+![](README_files/4.png)
+![](README_files/5.png)
+![](README_files/20.png)
+![](README_files/21.png)
+![](README_files/22.png)
+![](README_files/23.png)
+![](README_files/6.png)
+![](README_files/7.png)
+![](README_files/8.png)
+![](README_files/9.png)
+![](README_files/10.png)
+![](README_files/11.png)
+![](README_files/12.png)
+![](README_files/13.png)
+![](README_files/14.png)
+![](README_files/15.png)
+![](README_files/15.png)
+![](README_files/16.png)
+![](README_files/17.png)
+![](README_files/18.png)
 ##### 2.1小程序以及后台管理演示
 
 | 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
