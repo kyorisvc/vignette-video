@@ -11,6 +11,8 @@
 | 当前版本 | V3.0 |
 | 最后更新 | 2025.1.1 |
 | 联系我们 | QQ群：977704805 |
+| 企业微信 | ![](README_files/2.jpg) |
+| 项目演示 | ![](README_files/3.jpg) |
 
 #### 1.项目介绍
 
@@ -27,7 +29,7 @@
 
 #### 2.软件演示体验
 
-##### 2.0安卓APP介绍
+##### 2.0盼盼短剧系统介绍
 ![](README_files/1.png)
 ![](README_files/2.png)
 ![](README_files/3.png)
@@ -64,8 +66,6 @@
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
 | 柏萱剧场-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%89%A7%E5%9C%BA%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
 | 柏萱奇迹-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%A5%87%E8%BF%B9%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
-| H5访问地址，用微信扫码打开：   |![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E4%BA%8C%E7%BB%B4%E7%A0%81.png) |
-
 
 
 ##### 2.2微信小程序功能介绍效果图
@@ -130,7 +130,7 @@
 
 #### 3.安装教程 
 
-1.  如果是自己的小程序，则需要配置基础信息后才可以运行
+1.  如果是自己的小程序，或安卓APP则需要配置基础信息后才可以运行
 2.  可以使用我们的小程序配置进行演示
 3.  操作手册及相关文档说明请加群获取
 
@@ -148,6 +148,7 @@
 3.  操作手册及相关文档说明请加群获取
 4.  微信小程序版本是早期的版本，不是最新的，且要运行项目需要授权，请联系客服
 5.  H5版本属于早期版本不包含分销等相关功能，下载后直接运行即可，均只是前端开源
+6.  安卓APP配置项较多，详情请联系客服
 
 
 #### 5.开源须知
@@ -163,11 +164,29 @@
 | 商用请联系客服企业微信                           | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
-| 盼盼短剧-小程序，扫码可直接查看微短剧项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |                     |
-
 
 
 #### 6.标准版更新记录
+
+###### **V3.0安卓APP发布**
+
+<u>2025.1.1</u>
+
+1.【新增】剧集自动播放
+
+2.【新增】自研短剧播放器
+
+3.【新增】接入广告平台穿山甲、优量汇、快手、百度
+
+4.【新增】微信、支付宝支付以及提现到账功能
+
+5.【新增】VIP充值、解锁剧集、去广告
+
+6.【新增】签到功能
+
+7.【新增】分享至朋友圈微信功能
+
+
 ###### **V2.1发布**
 
 <u>2024.11.11</u>
