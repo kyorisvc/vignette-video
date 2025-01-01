@@ -4,28 +4,32 @@
 | ------------------------------------------ | ------------------------------------------------------------ |
 | 平台全称 | 柏萱科技短剧SAAS管理平台 |
 | 项目类型 | 微短剧 |
-| 支持平台 | 微信小程序丨抖音小程序丨快手小程序丨H5 |
+| 支持平台 | 微信小程序丨抖音小程序丨快手小程序丨H5 丨安卓APP |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
 | 开发语言 | 主Vue.js，前端uniapp、后端JAVA |
 | 活动通知 | 限时活动，超低折扣、欢迎咨询 |
-| 当前版本 | V2.1 |
-| 最后更新 | 2024.11.11 |
+| 当前版本 | V3.0 |
+| 最后更新 | 2025.1.1 |
 | 联系我们 | QQ群：977704805 |
 
 #### 1.项目介绍
 
 ##### 1.1技术框架介绍
 
-盼盼短剧uniapp**目前支持微信小程序版本**是基于SpringBoot、MybatisPlus、Vue2、Webpack、DCloud的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端包括完整的权限管理系统， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue2、Uniapp、MySQL。
+盼盼短剧目前支持抖、微、快小程序、H5和安卓APP是基于SpringBoot、MybatisPlus、Vue2、Webpack、DCloud的前后端分离的微短剧项目。 项目分为Uniapp用户端（**兼容微信小程序**）和Vue后台管理端包括完整的权限管理系统， 基于以下技术栈开发：SpringBoot、MybatisPlus、Shiro、Quartz、jwt、websocket、Redis、Vue2、Uniapp、MySQL。
 
 ##### 1.2产品项目介绍
 
-1.  盼盼短剧小程序是一种基于JAVA后端和UNI-APP开发的移动互联网的应用程序，旨在提供工作闲暇之余观看微短剧视频应用服务
+1.  盼盼短剧是一种基于JAVA后端和UNI-APP及安卓原生开发的移动互联网的应用程序，旨在提供工作闲暇之余观看微短剧视频应用服务
 2.  主要核心功能为微短剧视频流及短剧剧集播放，我们集成了微信虚拟支付、微信支付、短剧播放器、媒资管理系统、分销管理系统
 3.  实现了用户进入小程序后观看剧集、充值、消费解锁剧集等完整的业务流程线
 4.  该开源版本为基础版本，非标准版，获取全部功能请联系客服
 
 #### 2.软件演示体验
+
+##### 2.0安卓APP介绍
+![](README_files/1.png)
+![](README_files/2.png)
 
 ##### 2.1小程序以及后台管理演示
 
@@ -33,10 +37,7 @@
 | ------------------------------------------ | ------------------------------------------------------------ |
 | H5开源地址：   | [小程序开源地址](https://gitee.com/baixuu/bai-xuans-short-play) |
 | 微信小程序开源地址：   | [微信小程序开源地址](https://gitee.com/baixuu/vignette-video) |
-| 柏萱科技短剧SAAS平台：   | [柏萱科技短剧SAAS平台PC演示地址](http://admin.devzone.vip) |
-| 账号：   | sanzang |
-| 密码：   | x123456+ |
-| 完整版体验   | PC管理端、抖音、快手小程序完整版全功能体验请联系客服 |
+| 完整版体验   | PC管理端、抖音、快手小程序安卓app完整版全功能体验请联系客服 |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | 盼盼短剧-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 迅捷剧场-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E8%BF%85%E6%8D%B7%E5%89%A7%E5%9C%BA%E5%B0%8F%E7%A8%8B%E5%BA%8F.png) |
@@ -44,6 +45,7 @@
 | 柏萱剧场-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%89%A7%E5%9C%BA%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
 | 柏萱奇迹-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%A5%87%E8%BF%B9%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
 | H5访问地址，用微信扫码打开：   |![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%88%AA%E5%9B%BE/%E4%BA%8C%E7%BB%B4%E7%A0%81.png) |
+
 
 
 ##### 2.2微信小程序功能介绍效果图
