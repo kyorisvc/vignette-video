@@ -14,7 +14,8 @@
 | 联系我们 | QQ交流群：977704805 |
 | 企业微信 | ![](README_files/2.jpg) |
 | 项目演示 | ![](README_files/4.jpg) |
-| PC管理端体验   | PC地址：[](http://test.bxduanju.com/dashboard/analysis) 账号：panpan000 密码：panpan000@124 |
+| 应用管理   | [PC管理端体验地址，账号密码如下↓](http://test.bxduanju.com/dashboard/analysis) |
+| 账号密码   | PC管理端账号：panpan000 密码：panpan000@124  |
 
 #### 1.项目介绍
 
