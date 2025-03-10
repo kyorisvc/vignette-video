@@ -14,6 +14,7 @@
 | 联系我们 | QQ交流群：977704805 |
 | 企业微信 | ![](README_files/2.jpg) |
 | 项目演示 | ![](README_files/4.jpg) |
+| PC管理端体验   | PC地址：[](http://test.bxduanju.com/dashboard/analysis) 账号：panpan000 密码：panpan000@124 |
 
 #### 1.项目介绍
 
@@ -58,7 +59,6 @@
 | H5开源地址：   | [小程序开源地址](https://gitee.com/baixuu/bai-xuans-short-play) |
 | 微信小程序开源地址：   | [微信小程序开源地址](https://gitee.com/baixuu/vignette-video) |
 | 完整版体验   | PC管理端、抖音、快手小程序安卓app完整版全功能体验请联系客服 |
-| PC管理端体验   | PC地址：[](http://test.bxduanju.com/dashboard/analysis) 账号：panpan000 密码：panpan000@124 |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | 盼盼短剧-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 迅捷剧场-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E8%BF%85%E6%8D%B7%E5%89%A7%E5%9C%BA%E5%B0%8F%E7%A8%8B%E5%BA%8F.png) |
