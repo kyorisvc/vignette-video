@@ -9,13 +9,13 @@
 | 开发语言 | 主Vue.js，前端uniapp、后端JAVA、安卓原生开发 |
 | 活动通知 | 限时活动，超低折扣、欢迎咨询 |
 | 软件版权 | 盼盼短剧小程序：2025SR0027477；微影软件(Android版):2025SR0224146 |
-| 当前版本 | V3.1 |
-| 最后更新 | 2025.3.10 |
+| 当前版本 | V3.2 |
+| 最后更新 | 2025.7.7 |
 | 联系我们 | QQ交流群：977704805 |
 | 企业微信 | ![](README_files/2.jpg) |
 | 项目演示 | ![](README_files/4.jpg) |
 | 应用管理   | [PC管理端体验地址，账号密码如下↓](http://test.bxduanju.com/dashboard/analysis) |
-| 账号密码   | PC管理端账号：panpan000 密码：panpan000@124  |
+| 账号密码   | PC管理端账号：panpan000 密码：panpan000@125  |
 
 #### 1.项目介绍
 
@@ -64,9 +64,6 @@
 | 盼盼短剧-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 迅捷剧场-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E8%BF%85%E6%8D%B7%E5%89%A7%E5%9C%BA%E5%B0%8F%E7%A8%8B%E5%BA%8F.png) |
 | 盼盼短剧项目交流QQ群号获取详细资料:977704805 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/QQ%E7%BE%A4.png) |
-| 柏萱剧场-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%89%A7%E5%9C%BA%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
-| 柏萱奇迹-公众号 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E6%9F%8F%E8%90%B1%E5%A5%87%E8%BF%B9%E5%85%AC%E4%BC%97%E5%8F%B7.jpg) |
-
 
 ##### 2.2微信小程序功能介绍效果图
 
@@ -167,7 +164,18 @@
 
 
 #### 6.标准版更新记录
-#### **V3.1功能更新**
+###### **V3.2达人入驻版本更新**
+
+<u>2025.7.7</u>
+
+1.【新增】管理端达人入驻注册功能
+
+2.【新增】达人管理、财务中心，平台与达人可按照比例对应进行分成
+
+3.【新增】安卓app微信新版提现
+
+4.【优化】优化BUG及用户体验
+###### **V3.1功能更新**
 
 <u>2025.3.10</u>
 
