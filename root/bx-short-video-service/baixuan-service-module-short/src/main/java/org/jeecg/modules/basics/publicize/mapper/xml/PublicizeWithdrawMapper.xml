@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.publicize.mapper.PublicizeWithdrawMapper">
+
+    <select id="withdrawList" resultType="org.jeecg.modules.basics.publicize.entity.PublicizeWithdraw">
+        SELECT
+            *
+        FROM
+            bx_publicize_withdraw
+        WHERE
+            del_flag = 0
+          AND member_id = #{memberId}
+        ORDER BY
+            withdraw_time DESC
+    </select>
+
+</mapper>

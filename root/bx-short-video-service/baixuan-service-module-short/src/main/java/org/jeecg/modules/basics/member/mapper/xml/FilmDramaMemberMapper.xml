@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.member.mapper.FilmDramaMemberMapper">
+
+    <select id="listFilmDramaMember" resultType="org.jeecg.modules.basics.member.entity.FilmDramaMember">
+        SELECT * FROM bx_film_drama_member WHERE del_flag = 0
+        <if test="memberName != '' and memberName != null">
+            AND member_name LIKE concat('%', #{memberName}, '%')
+        </if>
+        <if test="tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+    </select>
+
+    <update id="delFilmDramaMemberById">
+        update bx_film_drama_member set del_flag = 1
+        where id = #{id}
+    </update>
+
+    <update id="delFilmDramaMemberByIds">
+        update bx_film_drama_member set del_flag = 1
+        where id in
+        <foreach collection="asList" index="index" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+    <select id="memberByWeixinOpenid"  resultType="org.jeecg.modules.basics.member.entity.FilmDramaMember">
+        SELECT * FROM bx_film_drama_member WHERE del_flag = 0 and weixin_openid = #{weixinOpenid}
+    </select>
+
+    <select id="selectFilmDramaMemberVo" resultType="org.jeecg.modules.basics.member.vo.FilmDramaMemberVo">
+        SELECT * FROM bx_film_drama_member WHERE del_flag = 0
+        <if test="weixinOpenid != '' and weixinOpenid != null">
+            AND weixin_openid = #{weixinOpenid}
+        </if>
+        <if test="tenantId != '' and tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code = #{sysOrgCode}
+        </if>
+        <if test="accountNumber != '' and accountNumber != null">
+            and account_number = #{accountNumber}
+        </if>
+        <if test="id != '' and id != null">
+            AND id = #{id}
+        </if>
+    </select>
+
+</mapper>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.film.mapper.FilmDramaMapper">
+
+    <update id="deleteMainById" parameterType="java.lang.String">
+        update bx_film_drama
+        set del_flag = 1
+        where id = #{id}
+    </update>
+
+    <select id="handpickList" resultType="org.jeecg.modules.wxApi.film.vo.FilmDramaSeries4AppVo">
+        select t1.*,
+               ifnull(bfdss.play_second,0) as play_second ,
+               ifnull(bfdss.like_second,0) as like_second ,
+               ifnull(bfdss.collect_second,0) as collect_second ,
+               ifnull(bfdss.transmit_second,0) as transmit_second
+        from (select
+                  bfd.drama_name ,
+                  bfd.recommendation_language ,
+                  bfd.drama_describe,
+                  bfd.sys_org_code,
+                  bfd.tenant_id,
+                  bfd.total_episodes ,
+                  bfd.drama_id ,
+                  bfd.drama_poster ,
+                  bfds.media_id,
+                  bfds.like_unreal ,
+                  bfds.collect_unreal  ,
+                  bfds.transmit_unreal  ,
+                  bfds.play_unreal ,
+                  bfds.video_url ,
+                  bfds.id as series_id
+              from bx_film_drama bfd ,bx_film_drama_series bfds
+              where bfd.id  = bfds.foreign_key and bfd.sys_org_code = #{sysOrgCode}
+                and bfd.drama_status = 1 and bfd.auditing_status = 2 and bfd.del_flag = 0
+                and bfds.drama_status = 1 and bfds.drama_series =  1) t1 left join bx_film_drama_series_second bfdss
+                                                                                   on t1.series_id = bfdss.series_id
+    </select>
+
+    <select id="listFilmDrama" resultType="org.jeecg.modules.wxApi.film.vo.FilmDramaVo">
+        SELECT
+        bfd.*,
+        bfc.classify_name as classifyName
+        FROM
+            bx_film_drama bfd LEFT JOIN bx_film_classify bfc ON bfd.drama_classify = bfc.id
+        WHERE
+            bfd.del_flag = 0
+        <if test="tenantId != null">
+            and bfd.tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and bfd.sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+        <if test="dramaName != '' and dramaName != null">
+            and bfd.drama_name like concat('%', #{dramaName}, '%')
+        </if>
+        <if test="searchValue != '' and searchValue != null">
+            and (bfd.recommendation_language like concat('%', #{searchValue}, '%')
+            or bfd.drama_name like concat('%', #{searchValue}, '%')
+            or bfd.drama_describe like concat('%', #{searchValue}, '%')
+            or bfd.producer_name like concat('%', #{searchValue}, '%'))
+        </if>
+        <if test="dramaStatus != null">
+            and bfd.drama_status = #{dramaStatus}
+        </if>
+        <if test="auditingStatus != null">
+            and bfd.auditing_status = #{auditingStatus}
+        </if>
+        <if test="unlockMode != null">
+            and bfd.unlock_mode = #{unlockMode}
+        </if>
+        <if test="dramaClassifyList != null and dramaClassifyList.size()>0 ">
+            and bfd.drama_classify in
+            <foreach collection="dramaClassifyList" index="index" item="dramaClassify" open="(" separator="," close=")">
+                #{dramaClassify}
+            </foreach>
+        </if>
+        <if test="totalEpisodesStart != null and totalEpisodesEnd != null">
+            and bfd.total_episodes BETWEEN #{totalEpisodesStart} AND #{totalEpisodesEnd}
+        </if>
+        <if test="totalEpisodesStart != null and totalEpisodesEnd == null">
+            and bfd.total_episodes > #{totalEpisodesStart}
+        </if>
+        <if test="dramaAuthTimeEnd != '' and dramaAuthTimeEnd != null">
+            AND bfd.drama_auth_time_end >= #{dramaAuthTimeEnd}
+            AND #{dramaAuthTimeEnd} >= bfd.drama_auth_time_start
+        </if>
+        <if test="regionClassify != null">
+            and bfd.region_classify = #{regionClassify}
+        </if>
+        <if test="dramaSignList != null and dramaSignList.size()>0 ">
+            and bfd.drama_sign in
+            <foreach collection="dramaSignList" index="index" item="dramaSign" open="(" separator="," close=")">
+                #{dramaSign}
+            </foreach>
+        </if>
+        <if test="dramaChannel != '' and dramaChannel != null">
+            and bfd.drama_channel = #{dramaChannel}
+        </if>
+        <if test="dramaMode != null">
+            and bfd.drama_mode = #{dramaMode}
+        </if>
+        order by bfd.sort asc
+    </select>
+
+</mapper>

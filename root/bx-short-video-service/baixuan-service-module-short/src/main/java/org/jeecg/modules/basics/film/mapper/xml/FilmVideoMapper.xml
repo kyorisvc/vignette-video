@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.film.mapper.FilmVideoMapper">
+
+
+    <select id="filmVideos" resultType="org.jeecg.modules.basics.film.vo.FilmVideoVo">
+        select t1.video_name,
+        t1.poster as videoPoster,
+        t1.link as video_url,
+        t1.size,
+        t1.create_time,
+        t1.create_by,
+        t1.update_by,
+        t1.update_time,
+        t2.base_video_name as dramaName
+        from bx_film_video t1,bx_film_video_base t2
+        where t1.belong_id = t2.id and t1.sys_org_code = #{vo.sysOrgCode} and t1.del_flag = 0
+        <if test="vo.dramaName != null and vo.dramaName != ''">
+            and t2.base_video_name like concat(#{vo.dramaName},'%')
+        </if>
+        <if test="vo.videoName != null and vo.videoName != ''">
+            and t1.video_name like concat(#{vo.videoName},'%')
+        </if>
+    </select>
+</mapper>

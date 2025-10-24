@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.film.mapper.FilmLikeCollectMapper">
+
+    <select id="selectViewHistory" resultType="org.jeecg.modules.wxApi.film.entity.FilmLikeCollect">
+        SELECT * FROM  bx_film_like_collect WHERE del_flag = 0
+        <if test="memberId != '' and memberId != null">
+            and member_id = #{memberId}
+        </if>
+        <if test="dataId != '' and dataId != null">
+            and data_id = #{dataId}
+        </if>
+    </select>
+
+    <update id="delLikeCollectById">
+         update bx_film_like_collect set del_flag = 1 where id = #{id}
+    </update>
+
+    <select id="selectLikeCollectByMemberId" resultType="org.jeecg.modules.wxApi.vo.ViewHistoryVo">
+        SELECT
+	      a.id AS collectId,
+	      a.member_id AS memberId,
+	      c.drama_id AS dramaId,
+	      c.drama_name AS dramaName,
+	      c.drama_poster AS dramaPoster,
+	      d.id AS seriesId ,
+	      d.drama_series AS dramaSeries
+        FROM
+	       `bx_film_like_collect` a
+	       LEFT JOIN bx_film_drama c ON a.data_id = c.drama_id AND c.del_flag = 0
+           LEFT JOIN bx_film_view_history b ON c.drama_id = b.drama_id AND a.member_id = b.member_id
+	       LEFT JOIN bx_film_drama_series d ON b.series_id = d.id AND d.del_flag = 0
+        WHERE
+            a.del_flag = 0 AND a.data_type = 2  AND a.member_id = #{memberId}
+    </select>
+
+</mapper>

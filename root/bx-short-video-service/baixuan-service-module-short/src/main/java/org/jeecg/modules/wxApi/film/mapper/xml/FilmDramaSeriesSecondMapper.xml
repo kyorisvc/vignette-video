@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.film.mapper.FilmDramaSeriesSecondMapper">
+
+    <select id="selectByDramaIdId" resultType="org.jeecg.modules.wxApi.film.entity.FilmDramaSeriesSecond">
+        SELECT * FROM  bx_film_drama_series_second WHERE series_id = #{seriesId} AND operate_type = 1
+    </select>
+
+    <select id="selectBySeriesId" resultType="org.jeecg.modules.wxApi.film.entity.FilmDramaSeriesSecond">
+        SELECT
+           a.*,
+           b.film_drama_id dramaId
+        FROM
+	       bx_film_drama_series_second a
+	       LEFT JOIN bx_film_drama_series b ON a.series_id = b.id
+        WHERE
+	       a.series_id = #{seriesId} AND a.operate_type = 2
+    </select>
+
+    <!-- 根据剧目id查询剧目转发量总和 真实 + 虚拟 -->
+    <select id="selectTransmitTotal" resultType="org.jeecg.modules.wxApi.film.vo.DramaSeriesSecondVo">
+        SELECT SUM(t.ww + t.ee) transmitTotal FROM
+          (SELECT
+	       a.transmit_unreal AS ww,
+		   IFNULL(0,b.transmit_second) AS ee
+           FROM
+	       `bx_film_drama` a LEFT JOIN `bx_film_drama_series_second` b on a.drama_id = b.series_id AND b.operate_type = 1
+           WHERE
+	       a.del_flag = 0
+	         AND a.drama_id = #{dramaId}) t
+    </select>
+
+    <!-- 根据剧目id查询剧集播放、点赞、收藏量总和 真实 + 虚拟 -->
+    <select id="selectSonTotal" resultType="org.jeecg.modules.wxApi.film.vo.DramaSeriesSecondVo">
+        SELECT
+	      SUM( t.ww + t.qq ) playTotal,
+	      SUM( t.ss + t.aa ) likeTotal,
+	      SUM( t.xx + t.zz ) collectTotal
+        FROM
+	      (
+	        SELECT
+	         SUM( a.play_unreal ) AS ww,
+	         SUM( a.like_unreal ) AS ss,
+	         SUM( a.collect_unreal ) AS xx,
+			 SUM( IF(b.play_second IS NULL,0,b.play_second) ) AS qq,
+			 SUM( IF(b.like_second IS NULL,0,b.like_second) ) AS aa,
+			 SUM( IF(b.collect_second IS NULL,0,b.collect_second) ) AS zz
+			FROM
+	          `bx_film_drama_series` a LEFT JOIN `bx_film_drama_series_second` b ON a.id = b.series_id and b.operate_type = 2
+	        WHERE
+	           a.del_flag = 0
+	           AND a.id IN ( SELECT id FROM `bx_film_drama_series` WHERE del_flag = 0 AND film_drama_id = #{dramaId})
+          ) t
+    </select>
+
+    <!-- 根据剧目id查询剧集播放、点赞、收藏虚拟/真实量总和 -->
+    <select id="selectSon" resultType="org.jeecg.modules.wxApi.film.vo.DramaSeriesSecondVo">
+        SELECT
+	         SUM( a.play_unreal ) AS playUnrealSum,
+	         SUM( a.like_unreal ) AS likeUnrealSum,
+	         SUM( a.collect_unreal ) AS collectUnrealSum,
+			 SUM( IF(b.play_second IS NULL,0,b.play_second) ) AS playSecondSum,
+			 SUM( IF(b.like_second IS NULL,0,b.like_second) ) AS likeSecondSum,
+			 SUM( IF(b.collect_second IS NULL,0,b.collect_second) ) AS collectSecondSum
+	        FROM
+	          `bx_film_drama_series` a LEFT JOIN `bx_film_drama_series_second` b ON a.id = b.series_id and b.operate_type = 2
+	        WHERE
+	           a.del_flag = 0
+	           AND a.id IN ( SELECT id FROM `bx_film_drama_series` WHERE del_flag = 0 AND film_drama_id = #{dramaId})
+    </select>
+
+</mapper>

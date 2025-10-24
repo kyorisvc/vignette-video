@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.film.mapper.FilmDramaActorMapper">
+
+    <insert id="selfSaveBatch" parameterType="java.util.List">
+        insert into bx_film_drama_actor (`id`,`del_flag`,`sys_org_code`,`tenant_id`,
+        `actor_avatar`,`actor_Name`,`actor_role`,
+        `actor_introduce`,`drama_id`,`create_by`,`foreign_key`,
+        `create_time`) values
+        <foreach collection="list" item="item" separator=",">
+            (#{item.id},#{item.delFlag},#{item.sysOrgCode},#{item.tenantId},
+            #{item.actorAvatar},#{item.actorName},#{item.actorRole},
+            #{item.actorIntroduce},#{item.dramaId},#{item.createBy},#{item.foreignKey},now())
+        </foreach>
+    </insert>
+
+    <delete id="selfRemoveByForeignKey" parameterType="java.lang.String">
+        delete
+        from bx_film_drama_actor
+        where foreign_key = #{foreignKey}
+    </delete>
+
+    <update id="loginDelByForeignKey" parameterType="java.lang.String">
+        update bx_film_drama_actor
+        set del_flag = 1
+        where foreign_key = #{foreignKey}
+    </update>
+
+
+</mapper>

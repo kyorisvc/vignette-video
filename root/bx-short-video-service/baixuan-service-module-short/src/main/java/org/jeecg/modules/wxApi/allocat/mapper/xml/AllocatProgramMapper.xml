@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.allocat.mapper.AllocatProgramMapper">
+
+    <select id="selectAllocatProgram" resultType="org.jeecg.modules.wxApi.allocat.entity.AllocatProgram">
+        SELECT * FROM bx_allocat_program WHERE del_flag = 0
+        <if test="appId != '' and appId != null">
+            and app_id = #{appId}
+        </if>
+        <if test="tenantId != '' and tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code = #{sysOrgCode}
+        </if>
+    </select>
+</mapper>

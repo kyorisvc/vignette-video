@@ -1,0 +1,14 @@
+${AnsiColor.BRIGHT_BLUE}
+   ___     ___     ___            __  __   _   _    ___    _  _
+  | _ )   /   \   |_ _|     o O O \ \/ /  | | | |  /   \  | \| |
+  | _ \   | - |    | |     o       >  <   | |_| |  | - |  | .` |
+  |___/   |_|_|   |___|   TS__[O] /_/\_\   \___/   |_|_|  |_|\_|
+_|"""""|_|"""""|_|"""""| {======|_|"""""|_|"""""|_|"""""|_|"""""|
+"`-0-0-'"`-0-0-'"`-0-0-'./o--000'"`-0-0-'"`-0-0-'"`-0-0-'"`-0-0-'
+
+
+${AnsiColor.BRIGHT_GREEN}
+Jeecg  Boot Version: 3.6.3
+Spring Boot Version: ${spring-boot.version}${spring-boot.formatted-version}
+版权所属： 贵阳柏萱科技有限责任公司
+${AnsiColor.BLACK}

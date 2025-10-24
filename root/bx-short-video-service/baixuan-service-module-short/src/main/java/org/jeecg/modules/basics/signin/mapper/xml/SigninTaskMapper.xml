@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.signin.mapper.SigninTaskMapper">
+
+    <select id="selectTaskList" resultType="org.jeecg.modules.basics.signin.entity.SigninTask">
+      SELECT
+        a.*,
+        (
+          SELECT
+            COUNT( b.id )
+          FROM
+            bx_signin_welfare b
+          WHERE
+            b.sign_in_id = a.id
+            AND b.task_key = a.task_key
+            AND b.member_id = #{memberId}
+            AND DATE ( b.welfare_time ) = CURDATE()
+          ) AS ledFrequency
+      FROM
+        bx_signin_task a
+      WHERE
+        a.del_flag = 0
+        AND a.sys_org_code = #{sysOrgCode}
+      <if test="owningPlatform != '' and owningPlatform != null ">
+        AND a.owning_platform = #{owningPlatform}
+      </if>
+      <if test="signInId != '' and signInId != null ">
+        AND a.id = #{signInId}
+      </if>
+        ORDER BY a.sort ASC
+    </select>
+
+</mapper>

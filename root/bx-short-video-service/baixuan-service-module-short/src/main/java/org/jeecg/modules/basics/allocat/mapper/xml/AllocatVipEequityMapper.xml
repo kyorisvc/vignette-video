@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.allocat.mapper.AllocatVipEequityMapper">
+
+    <select id="listAllVipEequity" resultType="org.jeecg.modules.basics.allocat.entity.AllocatVipEequity">
+        SELECT * FROM bx_allocat_vip_equity WHERE del_flag = 0
+        <if test="equityName != '' and equityName != null">
+            AND equity_name LIKE concat('%', #{equityName}, '%')
+        </if>
+        <if test="equityStatus != '' and equityStatus != null" >
+            AND equity_status = #{equityStatus}
+        </if>
+        <if test="tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+        ORDER BY sort ASC
+    </select>
+
+    <update id="deleteVipEequityById">
+        update bx_allocat_vip_equity set del_flag = 1
+        where id = #{id}
+    </update>
+
+    <update id="deleteVipEequityByIds">
+        update bx_allocat_vip_equity set del_flag = 1
+        where id in
+        <foreach collection="idsList" index="index" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+</mapper>

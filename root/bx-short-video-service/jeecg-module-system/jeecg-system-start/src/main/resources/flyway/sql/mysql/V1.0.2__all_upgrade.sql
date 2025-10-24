@@ -1,0 +1,146 @@
+CREATE TABLE `bx_publicize_task` (
+    `id` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+    `task_name` VARCHAR ( 64 ) NULL COMMENT '任务名称',
+    `task_type` BIGINT NULL COMMENT '任务类型（1.热门，2.推荐，3.精选）',
+    `drama_id` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目ID',
+    `drama_name` VARCHAR ( 256 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目名称',
+    `drama_poster` varchar ( 256 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目海报',
+    `one_level_ratio` DECIMAL ( 10, 2 ) NULL COMMENT '一级佣比',
+    `two_level_ratio` DECIMAL ( 10, 2 ) NULL COMMENT '二级佣比',
+    `link_url` VARCHAR ( 255 ) NULL COMMENT '网盘链接',
+    `state` BIGINT NULL COMMENT '分销状态（1.启用，2.禁用）',
+    `remarks` tinytext CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '备注',
+    `del_flag` TINYINT ( 1 ) NULL DEFAULT NULL COMMENT '删除状态(0-正常,1-删除)',
+    `create_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+    `create_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '创建日期',
+    `update_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+     `update_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '更新日期',
+     `tenant_id` INT NULL DEFAULT NULL COMMENT '租户ID',
+     `sys_org_code` VARCHAR ( 64 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+     PRIMARY KEY ( `id` )
+) ENGINE = INNODB CHARACTER
+SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '推广任务' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_record`  (
+     `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+     `task_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL COMMENT '任务id',
+     `task_name` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '任务名称',
+     `drama_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目ID',
+     `drama_name` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目名称',
+     `drama_poster` varchar ( 256 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目海报',
+     `bind_state` bigint NULL DEFAULT NULL COMMENT '绑定状态（1.已绑定，2.已解绑）',
+     `bind_member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '绑定会员ID',
+     `bind_member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '绑定会员昵称',
+     `member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员ID',
+     `member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员昵称',
+     `bind_time` datetime(0) NULL DEFAULT NULL COMMENT '绑定时间',
+     `unbind_time` datetime(0) NULL DEFAULT NULL COMMENT '解绑时间',
+     `del_flag` tinyint(1) NULL DEFAULT NULL COMMENT '删除状态(0-正常,1-删除)',
+     `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+     `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+     `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+     `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+     `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+     `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+     PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '推广记录' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_divide`  (
+     `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+     `task_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '任务id',
+     `task_name` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '任务名称',
+     `drama_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目ID',
+     `drama_name` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目名称',
+     `drama_poster` varchar ( 256 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目海报',
+     `settle_accounts_state` bigint NULL DEFAULT NULL COMMENT '结算状态（1.已结算，2.未结算）',
+     `bind_member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '绑定会员ID',
+     `bind_member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '绑定会员昵称',
+     `task_ratio` decimal(10, 2) NULL COMMENT '推广比例',
+     `divide_amount` decimal(10, 2) NULL COMMENT '分成金额',
+     `divide_type` bigint NULL COMMENT '推广分类(1.一级,2.二级)',
+     `member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员ID',
+     `member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员昵称',
+     `order_sn` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '订单编号',
+     `unreal_money` decimal(10, 2) NULL DEFAULT NULL COMMENT '充值金额',
+     `pay_method` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '支付方式',
+     `pay_time` datetime(0) NULL DEFAULT NULL COMMENT '支付时间',
+     `del_flag` tinyint(1) NULL DEFAULT NULL COMMENT '删除状态(0-正常,1-删除)',
+     `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+     `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+     `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+     `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+     `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+     `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+     PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '分成记录' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_withdraw`  (
+      `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+      `member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员ID',
+      `member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员昵称',
+      `withdraw_state` bigint NULL DEFAULT NULL COMMENT '提现状态（1.待审核，2.提现成功）',
+      `withdraw_amount` decimal(10, 2) NULL COMMENT '提现金额',
+      `withdraw_time` datetime(0) NULL DEFAULT NULL COMMENT '提现时间',
+      `real_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '真实姓名',
+      `phone` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '联系电话',
+      `payment_code` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '收款码',
+      `withdraw_annex` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '提现附件',
+      `remarks` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '提现备注',
+      `del_flag` tinyint(1) NULL DEFAULT NULL COMMENT '删除状态(0-正常,1-删除)',
+      `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+      `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+      `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+      `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+      `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+      `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+      PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '提现记录' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_data`  (
+      `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+      `member_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员ID',
+      `member_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '会员昵称',
+      `state` bigint NULL DEFAULT NULL COMMENT '推广状态（1.启用，2.禁用）',
+      `real_name` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '真实姓名',
+      `phone` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '联系电话',
+      `payment_code` varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '收款码',
+      `del_flag` tinyint(1) NULL DEFAULT 0 COMMENT '删除状态(0-正常,1-删除)',
+      `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+      `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+      `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+      `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+      `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+      `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+      PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '推广数据' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_data_record`  (
+       `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+       `data_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL COMMENT '数据id',
+       `task_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL COMMENT '任务id',
+       `task_name` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '任务名称',
+       `drama_id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目ID',
+       `drama_name` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目名称',
+       `drama_poster` varchar ( 256 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '剧目海报',
+       `del_flag` tinyint(1) NULL DEFAULT 0 COMMENT '删除状态(0-正常,1-删除)',
+       `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+       `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+       `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+       `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+       `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+       `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+       PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '推广数据记录' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_publicize_illustrate`  (
+       `id` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+       `publicize_illustrate` tinytext CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '推广说明',
+       `del_flag` tinyint(1) NULL DEFAULT 0 COMMENT '删除状态(0-正常,1-删除)',
+       `create_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人登录名称',
+       `create_time` datetime(0) NULL DEFAULT NULL COMMENT '创建日期',
+       `update_by` varchar(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人登录名称',
+       `update_time` datetime(0) NULL DEFAULT NULL COMMENT '更新日期',
+       `tenant_id` int NULL DEFAULT NULL COMMENT '租户ID',
+       `sys_org_code` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+       PRIMARY KEY (`id`)
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '推广说明' ROW_FORMAT = DYNAMIC;

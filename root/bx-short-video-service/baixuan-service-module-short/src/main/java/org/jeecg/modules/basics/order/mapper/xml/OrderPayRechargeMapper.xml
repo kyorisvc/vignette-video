@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.order.mapper.OrderPayRechargeMapper">
+    <select id="queryList" resultType="org.jeecg.modules.basics.order.entity.OrderPayRecharge">
+        SELECT * from bx_order_pay_recharge WHERE del_flag = 0
+        <if test="searchValue != '' and searchValue != null">
+            and order_sn LIKE concat('%', #{searchValue}, '%')
+            or member_name LIKE concat('%', #{searchValue}, '%')
+        </if>
+        <if test="tenantId != '' and tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+        order by create_time asc
+    </select>
+
+
+    <select id="orderPayRechargeList" resultType="org.jeecg.modules.basics.order.entity.OrderPayRecharge">
+        SELECT *
+        from bx_order_pay_recharge
+        WHERE del_flag = 0
+          and member_id = #{memberId}
+          AND pay_status = 1
+        ORDER BY create_time DESC
+    </select>
+
+    <select id="queryRecord4Admin" resultType="org.jeecg.modules.basics.order.vo.OrderPayRechargeVo">
+        select
+        bopr.id,
+        bopr.order_sn ,
+        bopr.pay_money ,
+        bopr.pay_method ,
+        bopr.pay_status ,
+        bopr.generate_time ,
+        bopr.pay_time ,
+        bopr.member_id ,
+        bopr.member_name ,
+        bopr.create_time,
+        bopr.drama_name ,
+        bopr.depart_name producer_name,
+        bopr.drama_series_name drama_series
+        from bx_order_pay_recharge bopr
+        where bopr.del_flag = '0'
+        and bopr.sys_org_code = #{vo.sysOrgCode}
+        <if test="vo.memberName != null and vo.memberName != ''">
+            and bopr.member_name like concat(#{vo.memberName},'%')
+        </if>
+        <if test="vo.orderSn != null and vo.orderSn != ''">
+            and bopr.order_sn like concat('%',#{vo.orderSn},'%')
+        </if>
+        <if test="vo.dramaName != null and vo.dramaName != ''">
+            and bopr.drama_name like concat('%',#{vo.dramaName},'%')
+        </if>
+        order by bopr.create_time desc
+    </select>
+
+    <select id="getUnlockUpperLimit" resultType="org.jeecg.modules.basics.order.entity.OrderPayRecharge">
+        SELECT COUNT(id)
+        FROM bx_order_pay_recharge
+        WHERE del_flag = '0'
+          AND sys_org_code = #{sysOrgCode}
+          AND member_id = #{memberId}
+          AND pay_status = #{payStatus}
+          AND pay_type = #{payType}
+          AND DATE (generate_time) = CURDATE()
+    </select>
+</mapper>

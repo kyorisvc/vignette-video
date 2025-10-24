@@ -1,0 +1,40 @@
+CREATE TABLE `bx_allocat_kwai` (
+                                   `id` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+                                   `program_name` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '小程序名称',
+                                   `domain_url` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '配置域名',
+                                   `app_id` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT 'AppID',
+                                   `app_secret` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT 'AppSecret',
+                                   `version` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '版本编号',
+                                   `theme_type` TINYINT ( 1 ) NULL DEFAULT 1 COMMENT '首页主题(1-默认,2-其他)',
+                                   `brand_logo` VARCHAR ( 255 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '品牌标志',
+                                   `theme_logo` VARCHAR ( 255 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '默认头像',
+                                   `avatar_logo` VARCHAR ( 255 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '头像背景',
+                                   `del_flag` TINYINT ( 1 ) NULL DEFAULT 0 COMMENT '删除状态(0-正常,1-已删除)',
+                                   `create_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人',
+                                   `create_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '创建时间',
+                                   `update_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人',
+                                   `update_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '更新时间',
+                                   `tenant_id` INT NULL DEFAULT NULL COMMENT '租户ID',
+                                   `sys_org_code` VARCHAR ( 64 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+                                   `play_plugin` TINYINT ( 1 ) NULL DEFAULT NULL COMMENT '播放插件(1.短剧播放器,2.自研播放器)',
+                                   `unlock_state` TINYINT ( 1 ) NULL DEFAULT 0 COMMENT '广告解锁剧集(1-启用,0-禁用)',
+                                   `unlock_upper_limit` INT NULL DEFAULT NULL COMMENT '解锁上限',
+                                   `login_settings` TINYINT ( 1 ) NULL DEFAULT NULL COMMENT '登录设置(1.授权登录,2.密码登录,3.验证码登录,4.手机快捷登录)',
+                                   PRIMARY KEY ( `id` )
+) ENGINE = INNODB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '快手小程序配置表' ROW_FORMAT = DYNAMIC;
+
+CREATE TABLE `bx_allocat_kwai_payment` (
+                                           `id` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL COMMENT '主键id',
+                                           `app_id` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT 'AppID',
+                                           `app_secret` VARCHAR ( 100 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT 'AppSecret',
+                                           `pay_status` TINYINT ( 1 ) NULL DEFAULT 1 COMMENT '支付开关(1-启动,2-禁用)',
+                                           `notify_url` VARCHAR ( 255 ) CHARACTER  SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '支付回调URL',
+                                           `del_flag` TINYINT ( 1 ) NULL DEFAULT 0 COMMENT '删除状态(0-正常,1-已删除)',
+                                           `create_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '创建人',
+                                           `create_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '创建时间',
+                                           `update_by` VARCHAR ( 32 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '更新人',
+                                           `update_time` DATETIME ( 0 ) NULL DEFAULT NULL COMMENT '更新时间',
+                                           `tenant_id` INT NULL DEFAULT NULL COMMENT '租户ID',
+                                           `sys_org_code` VARCHAR ( 64 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NULL DEFAULT NULL COMMENT '所属部门',
+                                           PRIMARY KEY ( `id` )
+) ENGINE = INNODB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_general_ci COMMENT = '快手支付配置表' ROW_FORMAT = DYNAMIC;

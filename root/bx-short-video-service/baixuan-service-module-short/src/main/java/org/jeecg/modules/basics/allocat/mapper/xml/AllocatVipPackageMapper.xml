@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.allocat.mapper.AllocatVipPackageMapper">
+
+    <select id="listAllVipPackage" resultType="org.jeecg.modules.basics.allocat.entity.AllocatVipPackage">
+        SELECT * FROM bx_allocat_vip_package WHERE del_flag = 0
+        <if test="packageName != '' and packageName != null">
+            AND package_name LIKE concat('%', #{packageName}, '%')
+        </if>
+        <if test="packageType != null" >
+            AND package_type = #{packageType}
+        </if>
+        <if test="packageStatus != null" >
+            AND package_status = #{packageStatus}
+        </if>
+        <if test="publishStatus != null" >
+            AND publish_status = #{publishStatus}
+        </if>
+        <if test="uploadStatus != null" >
+            AND upload_status = #{uploadStatus}
+        </if>
+        <if test="tenantId != null">
+            and tenant_id = #{tenantId}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+        ORDER BY sort ASC
+    </select>
+
+    <update id="deleteVipPackageById">
+        update bx_allocat_vip_package set del_flag = 1
+        where id = #{id}
+    </update>
+
+    <update id="deleteVipPackageByIds">
+        update bx_allocat_vip_package set del_flag = 1
+        where id in
+        <foreach collection="idsList" index="index" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+    <update id="changeUploadStatusBatch">
+        update bx_allocat_vip_package set upload_status = #{status},upload_errmsg = ''
+        where id in
+        <foreach collection="list" index="index" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+    <update id="changePublishStatusBatch">
+        update bx_allocat_vip_package set publish_status = #{status},publish_errmsg = ''
+        where id in
+        <foreach collection="list" index="index" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+
+
+</mapper>

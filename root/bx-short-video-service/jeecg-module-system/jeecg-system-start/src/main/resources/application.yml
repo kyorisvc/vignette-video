@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: baixuu
+  profiles:
+    active: '@profile.name@'

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.wxApi.film.mapper.FilmDramaSeriesMapper">
+
+    <update id="deleteByMainId" parameterType="java.lang.String">
+        update bx_film_drama_series
+        set del_flag = 1
+        where foreign_key = #{id}
+    </update>
+
+    <update id="updateAfterMeiziSync" parameterType="org.jeecg.modules.wxApi.film.entity.FilmDramaSeries">
+        UPDATE bx_film_drama_series
+        SET upload_status = #{uploadStatus},
+            media_id      = #{mediaId},
+            update_time   = now(),
+            update_by     = -1
+        WHERE id = #{id}
+    </update>
+
+    <update id="updateFilmDramaIdAfterAss">
+        UPDATE bx_film_drama_series
+        SET film_drama_id = #{dramaId}
+        WHERE foreign_key = #{foreignKey}
+    </update>
+
+    <update id="changeStatusAfterCheckTask" parameterType="java.util.List">
+        <foreach collection="list" item="item" separator=";">
+            update bx_film_drama_series
+            set upload_status = #{item.uploadStatus},
+            error_msg = #{item.errorMsg},
+            media_id = #{item.mediaId},
+            update_time = now(),
+            where id = #{item.id}
+        </foreach>
+    </update>
+
+    <insert id="selfSaveBatch" parameterType="java.util.List">
+        insert into bx_film_drama_series (`id`,`film_drama_id`,`del_flag`,`media_id`,`sys_org_code`,`drama_series`,
+        `video_url`,`total_episodes`,`foreign_key`,
+        `auditing_status`,`name`,`cover`,`size`,`upload_status`,
+        `create_by`,`create_time`,`video_id`) values
+        <foreach collection="list" item="item" separator=",">
+            (#{item.id},#{item.filmDramaId},0,#{item.mediaId},#{item.sysOrgCode},#{item.dramaSeries},
+            #{item.videoUrl},#{item.totalEpisodes},#{item.foreignKey},#{item.auditingStatus},
+            #{item.name},#{item.cover},#{item.size},#{item.uploadStatus},#{item.createBy},now(),#{item.videoId})
+        </foreach>
+    </insert>
+
+    <select id="queryList" resultType="org.jeecg.modules.wxApi.film.entity.FilmDramaSeries">
+        SELECT
+        a.*,
+        IF(b.play_second IS NULL,0,b.play_second) AS playSecond,
+        IF(b.like_second IS NULL,0,b.like_second) AS likeSecond,
+        IF(c.collect_second IS NULL,0,c.collect_second) AS collectSecond
+        FROM
+        bx_film_drama_series a
+        LEFT JOIN bx_film_drama_series_second b ON a.id = b.series_id and b.del_flag = 0
+        LEFT JOIN bx_film_drama_series_second c ON a.film_drama_id = c.series_id and c.del_flag = 0
+        WHERE
+        a.del_flag = 0
+        <if test="filmDramaId != '' and filmDramaId != null">
+            and a.film_drama_id = #{filmDramaId}
+        </if>
+        <if test="dramaStatus != null">
+            and a.drama_status = #{dramaStatus}
+        </if>
+        <if test="tenantId != null">
+            and a.tenant_id = #{tenantId}
+        </if>
+        <if test="foreignKey != null and foreignKey != ''">
+            and a.foreign_key = #{foreignKey}
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            and a.sys_org_code like concat( #{sysOrgCode}, '%')
+        </if>
+        order by
+        (a.drama_series + 0) ASC
+    </select>
+
+    <update id="editAuditStatus2WaitBatch" parameterType="java.util.List">
+        update bx_film_drama_series set auditing_status = 1 where media_id in (
+        <foreach collection="list" separator="," item="item">
+            #{item}
+        </foreach>
+        )
+    </update>
+
+    <select id="selectDramaSeriesById" resultType="org.jeecg.modules.wxApi.film.entity.FilmDramaSeries">
+        SELECT a.*,
+               b.drama_name    AS dramaName,
+               b.producer_name AS producerName,
+               b.unlock_mode   AS unlockMode,
+               b.unlock_number AS unlockNumber
+        FROM bx_film_drama_series a
+                 LEFT JOIN bx_film_drama b ON a.film_drama_id = b.id
+        WHERE a.del_flag = 0
+          AND a.id = #{id}
+
+    </select>
+
+    <select id="getPriceByDramaId" resultType="org.jeecg.modules.wxApi.film.vo.DramaSeriesVo">
+        SELECT (
+                   SELECT SUM(
+                                  IF
+                                      (price IS NULL, 0, price))
+                   FROM `bx_film_drama_series`
+                   WHERE del_flag = 0
+                     AND film_drama_id = #{dramaId}
+                     AND sys_org_code = #{sysOrgCode}
+               ) AS totalPrice,
+               (
+                   SELECT IF
+                              (price IS NULL, 0, price)
+                   FROM `bx_film_drama_series`
+                   WHERE del_flag = 0
+                     AND drama_series = #{dramaSeries}
+                     AND film_drama_id = #{dramaId}
+                     AND sys_org_code = #{sysOrgCode}
+               ) AS price
+    </select>
+
+    <select id="selectByIdAndMemberId" resultType="org.jeecg.modules.wxApi.film.vo.WxDramaSeriesVo">
+        SELECT a.*,
+               IF((SELECT b.id
+                   FROM bx_film_like_collect b
+                   WHERE b.data_id = a.id
+                     AND b.member_id = #{memberId}
+                     AND b.data_type = 1
+                     AND b.del_flag = 0) IS NULL, FALSE, TRUE)   AS likeStatus,
+               IF((SELECT b.id
+                   FROM bx_film_like_collect b
+                   WHERE b.data_id = a.film_drama_id
+                     AND b.member_id = #{memberId}
+                     AND b.data_type = 2
+                     AND b.del_flag = 0) IS NULL, FALSE, TRUE)   AS collectStatus,
+               IF(b.play_second IS NULL, 0, b.play_second)       AS playSecond,
+               IF(b.like_second IS NULL, 0, b.like_second)       AS likeSecond,
+               IF(c.collect_second IS NULL, 0, c.collect_second) AS collectSecond
+        FROM bx_film_drama_series a
+                 LEFT JOIN bx_film_drama_series_second b ON a.id = b.series_id and b.del_flag = 0
+                 LEFT JOIN bx_film_drama_series_second c ON a.film_drama_id = c.series_id and c.del_flag = 0
+        WHERE a.id = #{seriesId}
+    </select>
+
+    <select id="selectSyncVideoList" resultType="org.jeecg.modules.wxApi.film.vo.FilmSyncVideoVo">
+        select bfv.`id`,
+               bfv.`video_name`,
+               bfv.`poster`,
+               bfv.`link`,
+               bfv.`size`,
+               ifnull(bfds.upload_status, 0) as upload_status,
+               bfds.create_time
+        from bx_film_video bfv
+                 left join bx_film_drama_series bfds
+                           on bfv.id = bfds.video_id and bfds.del_flag != 1
+        where bfv.belong_id = #{baseVideoId}
+          and bfv.sys_org_code = #{sysOrgCode}
+          and bfv.del_flag != 1
+        order by bfds.upload_status asc, video_name asc
+    </select>
+
+    <select id="selectSyncVideoListStatistics" resultType="org.jeecg.modules.wxApi.film.vo.FilmSyncVideoVo">
+        select ifnull(bfds.upload_status, 0) as upload_status, bfv.`video_name`
+        from bx_film_video bfv
+                 left join bx_film_drama_series bfds
+                           on bfv.id = bfds.video_id and bfds.del_flag != 1
+        where bfv.belong_id = #{baseVideoId}
+          and bfv.sys_org_code = #{sysOrgCode}
+          and bfv.del_flag != 1
+    </select>
+
+    <update id="changeUploadStatusByForeignKeyAndVideoId">
+        update bx_film_drama_series
+        set upload_status = #{status}
+        where video_id = #{videoId}
+          and foreign_key = #{foreignKey}
+          and sys_org_code = #{sysOrgCode}
+    </update>
+
+</mapper>

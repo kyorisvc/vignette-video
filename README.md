@@ -16,6 +16,10 @@
 | 项目演示 | ![](README_files/4.jpg) |
 | 应用管理   | [PC管理端体验地址，账号密码如下↓](http://test.bxduanju.com/dashboard/analysis) |
 | 账号密码   | PC管理端账号：panpan000 密码：panpan000@125  |
+| 项目路径   | 在root目录下  |
+| 后端文件   | /root/bx-short-video-service  |
+| 管理端文件   | /root/bx-short-video-web  |
+| 前端文件   | /root/short-play-H5  |
 
 #### 1.项目介绍
 
@@ -57,9 +61,8 @@
 
 | 柏萱科技官网                           | [柏萱科技官网](http://www.baixuu.com/#/homes) |
 | ------------------------------------------ | ------------------------------------------------------------ |
-| H5开源地址：   | [小程序开源地址](https://gitee.com/baixuu/bai-xuans-short-play) |
-| 微信小程序开源地址：   | [微信小程序开源地址](https://gitee.com/baixuu/vignette-video) |
-| 完整版体验   | PC管理端、抖音、快手小程序安卓app完整版全功能体验请联系客服 |
+| 微信小程序前端/H5全套开源地址：   | [微信小程序开源地址](https://gitee.com/baixuu/vignette-video) |
+| 完整版体验   | PC管理端、抖音、快手小程序安卓app、苹果APP完整版全功能体验请联系客服 |
 | 客服企业微信 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1.png) |
 | 盼盼短剧-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E7%9B%BC%E7%9B%BC%E7%9F%AD%E5%89%A7.png) |
 | 迅捷剧场-微信小程序，扫码可直接查看项目上线预览效果 | ![](https://baixoss.oss-cn-shenzhen.aliyuncs.com/bx_video/panpan/%E5%90%84%E5%B9%B3%E5%8F%B0%E4%BA%8C%E7%BB%B4%E7%A0%81/%E8%BF%85%E6%8D%B7%E5%89%A7%E5%9C%BA%E5%B0%8F%E7%A8%8B%E5%BA%8F.png) |

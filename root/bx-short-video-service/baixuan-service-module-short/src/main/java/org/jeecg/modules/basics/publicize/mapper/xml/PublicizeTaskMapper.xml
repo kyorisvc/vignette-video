@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.jeecg.modules.basics.publicize.mapper.PublicizeTaskMapper">
+
+    <select id="publicizeTaskList" resultType="org.jeecg.modules.basics.publicize.entity.PublicizeTask">
+        SELECT
+        a.*,
+        c.publicize_illustrate AS publicizeIllustrate,
+        (SELECT
+        SUM( divide_amount )
+        FROM
+        bx_publicize_divide
+        WHERE
+        del_flag = '0'
+        AND task_id = a.id ) AS divideAmount,
+        (SELECT
+        SUM( unreal_money )
+        FROM
+        bx_publicize_divide
+        WHERE
+        del_flag = '0'
+        AND task_id = a.id AND divide_type = 1 ) AS unrealMoney,
+        (SELECT
+        COUNT( id )
+        FROM
+        bx_publicize_divide
+        WHERE
+        del_flag = '0'
+        AND task_id = a.id ) AS consumeNumber,
+        (SELECT
+        COUNT( id )
+        FROM
+        bx_publicize_record
+        WHERE
+        del_flag = '0'
+        AND task_id = a.id ) AS publicizeNumber
+        FROM
+        bx_publicize_task a
+        LEFT JOIN bx_publicize_illustrate c ON c.sys_org_code = a.sys_org_code
+        AND c.del_flag = '0'
+        WHERE
+        a.del_flag = '0'
+        <if test="state != '' and state != null">
+            AND a.`state` = #{state}
+        </if>
+        <if test="taskName != '' and taskName != null">
+            AND a.task_name like concat( '%', #{taskName}, '%')
+        </if>
+        <if test="sysOrgCode != '' and sysOrgCode != null">
+            AND a.sys_org_code = #{sysOrgCode}
+        </if>
+        <if test="dramaId != '' and dramaId != null">
+            AND a.drama_id = #{dramaId}
+        </if>
+        <if test="owningPlatform != '' and owningPlatform != null">
+            AND a.owning_platform = #{owningPlatform}
+        </if>
+        ORDER BY a.create_time DESC
+    </select>
+
+
+    <select id="publicizeTaskById" resultType="org.jeecg.modules.basics.publicize.entity.PublicizeTask">
+        SELECT
+        a.*,
+        c.publicize_illustrate AS publicizeIllustrate
+        FROM
+        bx_publicize_task a
+        LEFT JOIN bx_publicize_illustrate c ON c.sys_org_code = a.sys_org_code AND c.del_flag = '0'
+        WHERE a.del_flag = '0'
+          AND a.id = #{id}
+    </select>
+
+</mapper>
