@@ -20,7 +20,7 @@
 | 后端文件   | /root/bx-short-video-service  |
 | 管理端文件 | /root/bx-short-video-web  |
 | 前端文件   | /root/short-play-H5  |
-| 部署文档   | [](https://doc.weixin.qq.com/doc/w3_AV0AuQYQAM4sfcsCfBSQvKX26w0FR?scode=ACgAVwd5AEwC50NEpfAV0AuQYQAM4)  |
+| 部署文档   | [部署文档](https://doc.weixin.qq.com/doc/w3_AV0AuQYQAM4sfcsCfBSQvKX26w0FR?scode=ACgAVwd5AEwC50NEpfAV0AuQYQAM4)  |
 
 #### 1.项目介绍
 
