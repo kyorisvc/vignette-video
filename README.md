@@ -6,20 +6,21 @@
 | 项目类型 | 微短剧 |
 | 支持平台 | 微信小程序丨抖音小程序丨快手小程序丨H5 丨安卓APP 丨苹果IOS |
 | 开源模式 | uniApp前端个人开源，商用请联系客服 |
-| 开发语言 | 主Vue.js，前端uniapp、后端JAVA、安卓原生开发、苹果原生开发 |
+| 开发语言 | 管理端Vue3，前端uniapp、后端JAVA、安卓原生开发、苹果原生开发 |
 | 活动通知 | 限时活动，超低折扣、欢迎咨询 |
 | 软件版权 | 盼盼短剧小程序：2025SR0027477；微影软件(Android版):2025SR0224146 |
-| 当前版本 | V4.2 |
-| 最后更新 | 2025.12.16 |
+| 当前版本 | V4.3 新版H5上线|
+| 最后更新 | 2025.12.22 |
 | 联系我们 | QQ交流群：977704805 |
 | 企业微信 | ![](README_files/2.jpg) |
-| 项目演示 | ![](README_files/4.jpg) |
+| 项目演示 | ![](README_files/1.jpg)|
 | 应用管理   | [PC管理端体验地址，账号密码如下↓](http://test.bxduanju.com/dashboard/analysis) |
 | 账号密码   | PC管理端账号：panpan000 密码：panpan000@125  |
 | 项目路径   | 在root目录下  |
 | 后端文件   | /root/bx-short-video-service  |
-| 管理端文件   | /root/bx-short-video-web  |
+| 管理端文件 | /root/bx-short-video-web  |
 | 前端文件   | /root/short-play-H5  |
+| 部署文档   | [](https://doc.weixin.qq.com/doc/w3_AV0AuQYQAM4sfcsCfBSQvKX26w0FR?scode=ACgAVwd5AEwC50NEpfAV0AuQYQAM4)  |
 
 #### 1.项目介绍
 
@@ -167,6 +168,18 @@
 
 
 #### 6.标准版更新记录
+
+
+###### **V4.3新版H5上线**
+
+<u>2025.12.22</u>
+
+1.【新增】新版H5上线，打通IOS、安卓、H5三端互通
+
+2.【新增】安卓APP优化登录逻辑，取消自动更新版本功能
+
+3.【新增】优化已知BUG
+
 ###### **V4.2安卓三方版本更新**
 
 <u>2025.12.16</u>
@@ -175,7 +188,7 @@
 
 2.【新增】安卓支付宝登录、微信授权登录
 
-3.【新增】优化一致BUG
+3.【新增】优化已知BUG
 
 ###### **V4.1苹果IOS版本更新**
 

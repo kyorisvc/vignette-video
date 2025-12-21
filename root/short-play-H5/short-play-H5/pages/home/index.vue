@@ -1,9 +1,10 @@
 <template>
 	<view class="page_content">
+		<meta name="tencent-site-verification" content="3594747d6a3729f2995f41fbbce7b0c5"/>
 		<!-- <view class="" @click="ceshi">点一下1</view> -->
-		<view class="head_content">
+	<!-- 	<view class="head_content">
 			<view class="navbar">推荐</view>
-		</view>
+		</view> -->
 		<view class="main_content">
 			<view class="content_box">
 				<view class="tabs">
@@ -23,6 +24,9 @@
 				<scroll-view style="height: 100%" :scroll-y="true" :refresher-enabled="true" :refresher-threshold="100"
 					:refresher-triggered="refreshStatus" @refresherrefresh="refreshHandle" @scrolltolower="bottomHandle"
 					@scroll="scrollHandle">
+					<uv-swiper @click="goLink" showTitle keyName="image" height="160" :list="list" indicator interval="40000"
+						indicatorMode="line" circular indicatorActiveColor="#fff" radius="10"
+						:title-style="{color:'#fff',textAlign: 'left',paddingLeft:'20rpx'}"></uv-swiper>
 					<view class="list" v-if="videoList.length > 0">
 						<block v-for="(lItems, lIndex) in videoList" :key="lItems.id">
 							<view class="item item1" @click="openVideoDetail(lItems)">
@@ -111,6 +115,19 @@
 	export default {
 		data() {
 			return {
+				list: [{
+						image: 'https://baixoss.oss-cn-shenzhen.aliyuncs.com/app/xuanchuan/downloaded-image.png',
+						// title: '打工人走上人生巅峰是什么体验',
+					},
+					{
+						image: 'https://baixoss.oss-cn-shenzhen.aliyuncs.com/app/xuanchuan/downloaded-image.png',
+						// title: '灰姑娘一路逆袭成长记',
+					},
+					{
+						image: 'https://baixoss.oss-cn-shenzhen.aliyuncs.com/app/xuanchuan/downloaded-image.png',
+						// title: '穿越宫廷，卷入皇室争斗如何脱险',
+					},
+				],
 				refreshStatus: true,
 				// 频道筛选状态
 				selectedTabId: "",
@@ -226,6 +243,17 @@
 			// this.ceshi()
 		},
 		methods: {
+			goLink() {
+				console.log('1212222121212')
+			  // 如果是外部H5链接，需要编码
+			  const h5Url = encodeURIComponent('https://www.bxduanju.com');
+			  console.log('222')
+			  // 跳转到web-view页面
+			  uni.navigateTo({
+			    url: `/pages/home/webview?url=${h5Url}&title=H5商业版`
+			  });
+			    console.log('333')
+			},
 			async getWeiXinJsCode(scope = "snsapi_base") {
 				let res = await this.$refs.pay.getProviderAppId({
 					provider: "wxpay",
@@ -578,7 +606,7 @@
 					display: grid;
 					grid-template-columns: 1fr 1fr 1fr;
 					grid-gap: 8px;
-
+					margin-top: 20rpx;
 					.item {
 						width: 100%;
 

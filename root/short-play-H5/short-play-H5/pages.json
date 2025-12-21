@@ -32,6 +32,14 @@
 			}
 		},
 		{
+			"path": "pages/home/webview",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"disableScroll": true
+			}
+		},
+		{
 			"path": "pages/video/videoDetails",
 			"style": {
 				"navigationBarTitleText": "",
@@ -168,7 +176,7 @@
 						"enablePullDownRefresh": false,
 						"navigationStyle": "default"
 					}
-				},{
+				}, {
 					"path": "unipays/unipays",
 					"style": {
 						"navigationBarTitleText": "",
