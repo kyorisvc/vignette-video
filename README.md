@@ -16,6 +16,7 @@
 | 项目演示 | ![](README_files/1.jpg)|
 | 应用管理   | [PC管理端体验地址，账号密码如下↓](http://test.bxduanju.com/dashboard/analysis) |
 | 账号密码   | PC管理端账号：panpan000 密码：panpan000@125  |
+| 前端体验   | [前端开源版H5体验地址，请使用微信浏览器体验](http://wx.bxduanju.com) |
 | 项目路径   | 在root目录下  |
 | 后端文件   | /root/bx-short-video-service  |
 | 管理端文件 | /root/bx-short-video-web  |
